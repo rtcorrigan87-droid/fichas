@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fichas de Ryan</title>
+<meta name="theme-color" content="#c2502e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fichas">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  --bg:#f7f3ec; --card:#ffffff; --ink:#24201b; --muted:#7a7066; --line:#e6ddd0;
+  --accent:#c2502e; --accent-ink:#fff; --soft:#f1e7da;
+  --again:#c0392b; --hard:#c98a1b; --good:#2f8a4f; --easy:#2c6fb3;
+  --shadow:0 2px 10px rgba(60,40,20,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#1b1916; --card:#262320; --ink:#f2ece4; --muted:#a59a8e; --line:#3a3530;
+    --accent:#e0714d; --accent-ink:#1b1916; --soft:#302b26;
+    --again:#e0675a; --hard:#e0a944; --good:#5bbf7c; --easy:#6aa5e6;
+    --shadow:0 2px 10px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:10px;margin:6px 0 16px}
+header h1{font-size:22px;margin:0;flex:1;line-height:1.2}
+.back{background:none;border:0;color:var(--accent);font-size:17px;padding:8px 4px;cursor:pointer}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:12px;padding:12px 16px;font-weight:600}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.small{padding:8px 12px;font-size:15px;border-radius:10px}
+.btn.full{width:100%}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tile{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);
+  display:block;width:100%;text-align:left;border:0;color:inherit}
+.tile h2{margin:0 0 4px;font-size:19px}
+.tile p{margin:0;color:var(--muted);font-size:15px}
+.badge{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
+.section{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 4px 8px}
+.muted{color:var(--muted)}
+/* card */
+.flash{background:var(--card);border-radius:20px;box-shadow:var(--shadow);min-height:46vh;padding:24px 20px;
+  display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;user-select:none}
+.kind{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.big{font-size:30px;font-weight:700;line-height:1.2}
+.sent{font-size:22px;line-height:1.4}
+.ans{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+.ans .tr{font-size:22px;font-weight:600}
+.ex{margin-top:14px;text-align:left;background:var(--soft);border-radius:12px;padding:12px 14px;font-size:16px}
+.ex .en{color:var(--muted);margin-top:4px}
+.notes{margin-top:10px;text-align:left;font-size:15px;color:var(--muted)}
+.hint{margin-top:18px;color:var(--muted);font-size:14px}
+.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.rate button{border:0;border-radius:12px;padding:12px 4px;color:#fff;font-weight:700;font-size:15px}
+.rate small{display:block;font-weight:400;opacity:.9;font-size:12px}
+.r0{background:var(--again)}.r1{background:var(--hard)}.r2{background:var(--good)}.r3{background:var(--easy)}
+.nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.marks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.mark-know{background:var(--good)!important;color:#fff!important}
+.mark-rev{background:var(--hard)!important;color:#fff!important}
+.progress{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:12px}
+.progress i{display:block;height:100%;background:var(--accent)}
+.seg{display:flex;background:var(--soft);border-radius:12px;padding:3px}
+.seg button{flex:1;border:0;background:none;padding:8px;border-radius:10px;color:var(--ink);font-size:15px}
+.seg button.on{background:var(--card);box-shadow:var(--shadow);font-weight:600}
+/* forms */
+label{display:block;font-size:14px;color:var(--muted);margin:12px 0 4px}
+input,textarea,select{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+.list{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.li{display:flex;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.li:last-child{border-bottom:0}
+.li .t{flex:1;min-width:0}
+.li .t b{display:block}
+.li .t span{color:var(--muted);font-size:14px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.li input[type=checkbox]{width:22px;height:22px;flex:none}
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);
+  padding:10px 16px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.dock>div{max-width:560px;margin:0 auto}
+.dock .rate,.dock .nav{margin-top:0}
+.dock .marks{margin:0 0 8px}
+.has-dock{padding-bottom:180px}
+.dock .rate button,.dock .nav button,.dock .marks button,.dock .reveal{min-height:56px}
+.toast{position:fixed;left:50%;top:calc(16px + env(safe-area-inset-top));transform:translateX(-50%);
+  background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;opacity:0;transition:.25s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+.toast{z-index:10}
+.done{text-align:center;padding:40px 10px}
+.done .big{margin-bottom:8px}
+em{font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+<script>
+// ===== Built-in words (Ryan's word list). New words can also be added inside the app. =====
+const BUILTIN_WORDS = [{"id": "w01-el-entorno", "front": "el entorno", "back": "environment, surroundings", "example": "Los niños que crecen en un entorno estable suelen tener más confianza en sí mismos.", "exampleEn": "Children who grow up in a stable environment tend to be more self-confident.", "practice": "Cambiar de entorno me vino genial: en la ciudad nueva empecé a escribir otra vez.", "practiceEn": "Changing my surroundings did me a world of good: in the new city I started writing again.", "notes": "One word, a noun. Don't mix it up with *en torno a*."}, {"id": "w02-en-torno-a", "front": "en torno a", "back": "around (a place); about (a number); centred on (a topic)", "example": "Los lóbulos de las orejas se arrugan en torno a los agujeros de los pendientes, aunque no los lleva puestos.", "exampleEn": "Her earlobes wrinkle around the earring holes, even though she isn't wearing any.", "practice": "Llegaremos en torno a las ocho, si no hay mucho tráfico.", "practiceEn": "We'll get there around eight, if there isn't much traffic.", "notes": "Sentence is from Ryan's book. Also: *había en torno a cien personas* (there were about a hundred people)."}, {"id": "w03-sollozar", "front": "sollozar", "back": "to sob", "example": "Cuando por fin la encontraron, la niña sollozaba tanto que apenas podía hablar.", "exampleEn": "When they finally found her, the little girl was sobbing so hard she could barely speak.", "practice": "Se encerró en el baño para que nadie la oyera sollozar.", "practiceEn": "She locked herself in the bathroom so nobody would hear her sobbing.", "notes": "Noun: *el sollozo* (a sob). Spelling change in the preterite: *yo sollocé*."}, {"id": "w04-chivarse", "front": "chivarse", "back": "to tell on someone, snitch (informal, Spain)", "example": "Si te chivas a la profe, no vuelvo a hablarte en la vida.", "exampleEn": "If you tell on me to the teacher, I'm never speaking to you again.", "practice": "Alguien se ha chivado al jefe de que el viernes salimos antes.", "practiceEn": "Someone has told the boss that we left early on Friday.", "notes": "*chivarse a alguien* (to someone) / *de algo* (about something). A snitch is *un chivato / una chivata*. Formal version: *delatar*. In Latin America you'll hear *acusar* or *soplar* (*un soplón*)."}, {"id": "w05-repartir", "front": "repartir", "back": "to hand out, deliver, deal (cards)", "example": "El cartero reparte el correo por la mañana, pero hoy todavía no ha pasado.", "exampleEn": "The postman delivers the post in the morning, but he hasn't come by yet today.", "practice": "Si hubiéramos repartido los folletos ayer, ya tendríamos clientes nuevos.", "practiceEn": "If we'd handed out the leaflets yesterday, we'd already have new customers.", "notes": "Also *repartir las cartas* (deal the cards), *repartir folletos* (hand out leaflets). *El reparto* = delivery / film cast; *el repartidor* = delivery driver. *Estar repartido* = spread out (*Mi familia está repartida por toda España*)."}, {"id": "w06-repartirse", "front": "repartirse", "back": "to split / divide something up among a group", "example": "Nos repartimos la cuenta entre los cuatro para que nadie pagara más de la cuenta.", "exampleEn": "We split the bill four ways so nobody paid more than their share.", "practice": "Los hermanos se repartieron las tareas de casa para dejar de discutir.", "practiceEn": "The siblings split up the housework so they'd stop arguing.", "notes": "Also *se repartieron la herencia* (they divided up the inheritance)."}, {"id": "w07-entornar-los-ojos", "front": "entornar los ojos", "back": "to narrow your eyes, squint", "example": "Marla entorna los ojos. / Entornó los ojos como si no se creyera ni una palabra de lo que le estaba contando.", "exampleEn": "Marla narrows her eyes. / She narrowed her eyes as if she didn't believe a word I was telling her.", "practice": "Cuando le dije el precio, entornó los ojos y me pidió que lo repitiera.", "practiceEn": "When I told him the price, he narrowed his eyes and asked me to say it again.", "notes": "First sentence is from Ryan's book. Same family as *el entorno* and *en torno a* (*torno* = a turn)."}, {"id": "w08-entornar-la-puerta-la-ventana", "front": "entornar (la puerta / la ventana)", "back": "to leave ajar, half-close", "example": "Deja la puerta entornada, que entre un poco de aire. / Entornó las persianas para que no entrara tanto sol.", "exampleEn": "Leave the door ajar so a bit of air gets in. / She half-closed the blinds so less sun would come in.", "practice": "¿Te importa entornar la ventana? Entra mucho ruido de la calle.", "practiceEn": "Would you mind pulling the window to? There's loads of noise coming in from the street.", "notes": "*Entornado/a* = ajar."}, {"id": "w09-sorber", "front": "sorber", "back": "to sip, slurp, suck up", "example": "No sorbas la sopa, que hace mucho ruido. / Sorbió el café despacio mientras leía el periódico.", "exampleEn": "Don't slurp your soup, it's really noisy. / He sipped his coffee slowly while he read the paper.", "practice": "Mientras esperaba, sorbía el zumo con una pajita sin decir nada.", "practiceEn": "While she waited, she sipped her juice through a straw without saying a word.", "notes": "Noun: *el sorbo* (a sip). *Dar un sorbo* = take a sip; *beber a sorbos* = drink in sips."}, {"id": "w10-sorberse-los-mocos", "front": "sorberse los mocos", "back": "to sniffle, sniff (a runny nose)", "example": "El niño no paraba de sorberse los mocos, así que le di un pañuelo.", "exampleEn": "The kid wouldn't stop sniffling, so I gave him a tissue.", "practice": "Deja de sorberte los mocos y suénate la nariz, por favor.", "practiceEn": "Stop sniffling and blow your nose, please.", "notes": "Often goes with *sollozar* in books."}, {"id": "w11-olfatear", "front": "olfatear", "back": "to sniff (to smell); to sniff out", "example": "El perro olfateó la maleta y empezó a ladrar.", "exampleEn": "The dog sniffed the suitcase and started barking.", "practice": "La periodista olfateó un escándalo en cuanto vio las cuentas de la empresa.", "practiceEn": "The journalist sniffed out a scandal as soon as she saw the company's accounts.", "notes": "Figurative: *olfatear un buen negocio* (to sniff out a good deal). Compare *husmear* (sniff around, snoop) and *oler* (to smell)."}, {"id": "w12-fallecer", "front": "fallecer", "back": "to pass away (respectful/formal *morir*)", "example": "A lo largo de estos dos años, si alguien pudo haberme descubierto, o bien había fallecido, o se había recuperado y dejado de asistir.", "exampleEn": "Over these two years, anyone who might have found me out had either died, or recovered and stopped coming.", "practice": "Su abuela falleció el año pasado, pero él todavía habla de ella en presente.", "practiceEn": "His grandmother passed away last year, but he still talks about her in the present tense.", "notes": "Sentence from Ryan's book. Yo form: *fallezco*; subjunctive: *fallezca*. *El fallecimiento* = death; *el/la fallecido/a* = the deceased. Also note *o bien… o…* (either… or…)."}, {"id": "w13-el-llavero", "front": "el llavero", "back": "keyring, key chain", "example": "Se me cayó el llavero en el taxi y no me di cuenta hasta que llegué a casa.", "exampleEn": "I dropped my keyring in the taxi and didn't notice until I got home.", "practice": "Cuando estuve en Jaén me regalaron un llavero con forma de aceituna.", "practiceEn": "When I was in Jaén someone gave me an olive-shaped keyring.", "notes": "From *la llave* (key). Note the \"accidental *se*\": *se me cayó* = I (accidentally) dropped it."}, {"id": "w14-tambalearse", "front": "tambalearse", "back": "to wobble, sway", "example": "El edificio empezó a tambalearse como si fuera de papel.", "exampleEn": "The building began to sway as if it were made of paper.", "practice": "Después de tres copas de vino, se levantó tambaleándose y casi tira la mesa.", "practiceEn": "After three glasses of wine, he got up wobbling and nearly knocked the table over.", "notes": "*Como si* + imperfect subjunctive. Noun: *el tambaleo*."}, {"id": "w15-precipitarse-al-vacio", "front": "precipitarse (al vacío)", "back": "to plunge (into the void); to rush, act hastily", "example": "No te precipites: piénsalo bien antes de firmar nada. / Varias personas se precipitaron al vacío desde las ventanas.", "exampleEn": "Don't rush into it: think it over before you sign anything. / Several people plunged into the void from the windows.", "practice": "Creo que me precipité al aceptar la oferta; debería haber esperado un poco.", "practiceEn": "I think I rushed into accepting the offer; I should have waited a bit.", "notes": "Two senses: physically falling, or doing something too hastily. Negative imperative *no te precipites*."}, {"id": "w16-echar-abajo", "front": "echar abajo", "back": "to bring down, demolish", "example": "Si el ayuntamiento hubiera echado abajo ese edificio a tiempo, nadie habría resultado herido.", "exampleEn": "If the council had pulled that building down in time, nobody would have been hurt.", "practice": "El jefe echó abajo nuestro plan en cinco minutos.", "practiceEn": "The boss shot down our plan in five minutes.", "notes": "3rd conditional. Also figurative: *echar abajo un plan* (to scrap a plan)."}, {"id": "w17-afirmado-a", "front": "afirmado/a", "back": "secured, braced", "example": "Los andamios estaban bien afirmados, así que los obreros siguieron trabajando a pesar del viento.", "exampleEn": "The scaffolding was firmly braced, so the workers kept going despite the wind.", "practice": "Antes de subir, asegúrate de que la escalera está bien afirmada.", "practiceEn": "Before you climb up, make sure the ladder is properly braced.", "notes": "*Estar* + participle (result state). Verb: *afirmar* (to secure; also to state, claim)."}, {"id": "w18-los-sacos-terreros", "front": "los sacos terreros", "back": "sandbags", "example": "Los vecinos colocaron sacos terreros delante de las puertas para que el agua no entrara.", "exampleEn": "The neighbours put sandbags in front of the doors so the water wouldn't get in.", "practice": "Durante la guerra, protegían las estatuas del museo con sacos terreros.", "practiceEn": "During the war, they protected the museum's statues with sandbags.", "notes": "*Para que* + imperfect subjunctive."}, {"id": "w19-incidir-sobre-en", "front": "incidir sobre / en", "back": "to strike, impact on; to stress (a point)", "example": "La luz incide sobre el cristal y se refleja en la pared. / El profesor incidió en la importancia de repasar cada día.", "exampleEn": "The light strikes the glass and reflects onto the wall. / The teacher stressed how important it was to review every day.", "practice": "El nuevo impuesto incidirá sobre todo en las familias con menos recursos.", "practiceEn": "The new tax will mainly impact families with fewer resources.", "notes": "Figurative sense is common in news: *esto incide en la economía* (this affects the economy)."}, {"id": "w20-el-sotano", "front": "el sótano", "back": "basement", "example": "Guardamos las bicis en el sótano, aunque allí abajo siempre huele a humedad.", "exampleEn": "We keep the bikes in the basement, although it always smells damp down there.", "practice": "¿Has bajado alguna vez al sótano de esta casa? A mí me da un poco de miedo.", "practiceEn": "Have you ever been down to the basement of this house? It scares me a bit.", "notes": "*Aunque* + indicative (known fact)."}, {"id": "w21-las-inmundicias", "front": "las inmundicias", "back": "filth, muck, garbage", "example": "Las calles estaban llenas de inmundicias después de las fiestas del pueblo.", "exampleEn": "The streets were full of filth after the town festival.", "practice": "Tuvimos que sacar un montón de inmundicias del río antes de poder bañarnos.", "practiceEn": "We had to pull loads of filth out of the river before we could swim.", "notes": "Usually plural. Adjective: *inmundo/a* (filthy)."}, {"id": "w22-desmenuzado-a", "front": "desmenuzado/a", "back": "crumbled, shredded", "example": "Añade el atún desmenuzado y mézclalo todo con la mayonesa.", "exampleEn": "Add the flaked tuna and mix it all with the mayo.", "practice": "La abuela echaba pan desmenuzado a las palomas cada mañana.", "practiceEn": "Grandma used to throw crumbled bread to the pigeons every morning.", "notes": "Imperatives with pronouns. Verb: *desmenuzar* (to crumble, flake; also to break down an argument in detail)."}, {"id": "w23-desplomarse", "front": "desplomarse", "back": "to collapse, topple", "example": "El corredor se desplomó a pocos metros de la meta. / La bolsa se ha desplomado esta mañana.", "exampleEn": "The runner collapsed a few metres from the finish line. / The stock market has plummeted this morning.", "practice": "Si sigues trabajando así, te vas a desplomar de cansancio.", "practiceEn": "If you keep working like this, you're going to collapse from exhaustion.", "notes": "Used for people, buildings and prices."}, {"id": "w24-arbol-va", "front": "¡Árbol va!", "back": "Timber!", "example": "El leñador gritó «¡Árbol va!» justo antes de que el pino cayera.", "exampleEn": "The lumberjack shouted \"Timber!\" just before the pine fell.", "practice": "Mi hermano gritó «¡Árbol va!» en broma cuando se cayó el árbol de Navidad.", "practiceEn": "My brother shouted \"Timber!\" as a joke when the Christmas tree fell over.", "notes": "*Antes de que* + imperfect subjunctive."}, {"id": "w25-el-archivador", "front": "el archivador", "back": "filing cabinet; ring binder", "example": "Las facturas del año pasado deben de estar en el segundo cajón del archivador.", "exampleEn": "Last year's invoices must be in the second drawer of the filing cabinet.", "practice": "Compré un archivador de anillas para ordenar todos los apuntes del curso.", "practiceEn": "I bought a ring binder to organise all my course notes.", "notes": "*Deber de* + infinitive = probability (\"must be\"). Verb: *archivar* (to file)."}, {"id": "w26-la-resma", "front": "la resma", "back": "ream (of paper)", "example": "Se nos ha acabado el papel; ¿puedes pedir un par de resmas?", "exampleEn": "We've run out of paper; can you order a couple of reams?", "practice": "La impresora se tragó media resma antes de que alguien la apagara.", "practiceEn": "The printer swallowed half a ream before someone switched it off.", "notes": "*Acabársele algo a alguien* (accidental *se*)."}, {"id": "w27-la-corriente-ascendente", "front": "la corriente ascendente", "back": "updraft", "example": "Los buitres aprovechan las corrientes ascendentes para planear sin apenas mover las alas.", "exampleEn": "Vultures use updrafts to glide while barely flapping their wings.", "practice": "El parapente subió de golpe al pillar una corriente ascendente.", "practiceEn": "The paraglider shot up suddenly when it caught an updraft.", "notes": "*Sin* + infinitive. *Descendente* = downdraft."}, {"id": "w28-arrebatar", "front": "arrebatar", "back": "to snatch away", "example": "Un chico le arrebató el bolso y salió corriendo. / La enfermedad le arrebató a su hijo.", "exampleEn": "A lad snatched her bag and ran off. / The illness took her son from her.", "practice": "En el último minuto, el otro equipo nos arrebató la victoria.", "practiceEn": "In the last minute, the other team snatched victory from us.", "notes": "Physical or figurative. *Arrebatador/a* = captivating."}, {"id": "w29-desmoronarse", "front": "desmoronarse", "back": "to crumble, fall apart", "example": "Cuando perdió el trabajo, sintió que su vida entera se desmoronaba.", "exampleEn": "When he lost his job, he felt his whole life was falling apart.", "practice": "El castillo de arena se desmoronó en cuanto llegó la primera ola.", "practiceEn": "The sandcastle crumbled as soon as the first wave came in.", "notes": "Imperfect for an ongoing process in the past. Buildings, people, plans."}, {"id": "w30-el-armazon", "front": "el armazón", "back": "framework, frame (of a structure)", "example": "Solo quedó en pie el armazón de acero, que se veía desde varios kilómetros.", "exampleEn": "Only the steel frame was left standing, which could be seen from several kilometres away.", "practice": "Primero montamos el armazón de la tienda de campaña y luego pusimos la lona encima.", "practiceEn": "First we put up the tent frame and then we put the canvas over it.", "notes": "*Que* relative + *se veía* (impersonal *se*)."}, {"id": "w31-ceder", "front": "ceder", "back": "to give way; to give up (a seat, etc.)", "example": "El techo cedió bajo el peso de la nieve. / ¿Le cederías tu asiento a una persona mayor?", "exampleEn": "The roof gave way under the weight of the snow. / Would you give up your seat for an older person?", "practice": "Al final cedí y le dejé elegir la película.", "practiceEn": "In the end I gave in and let her choose the film.", "notes": "*Ceder el paso* = to give way (traffic)."}, {"id": "w32-la-instantanea", "front": "la instantánea", "back": "snapshot", "example": "Esa instantánea, que tomó un turista por casualidad, dio la vuelta al mundo.", "exampleEn": "That snapshot, taken by chance by a tourist, went around the world.", "practice": "Llevo en la cartera una instantánea de mis padres el día de su boda.", "practiceEn": "I keep a snapshot of my parents on their wedding day in my wallet.", "notes": "*Dar la vuelta al mundo* = go viral / go around the world."}, {"id": "w33-los-antepasados", "front": "los antepasados", "back": "ancestors", "example": "Nuestros antepasados vivían de la tierra; nunca se habrían imaginado cómo vivimos hoy.", "exampleEn": "Our ancestors lived off the land; they'd never have imagined how we live today.", "practice": "Según mi tía, uno de nuestros antepasados fue pirata en el Caribe.", "practiceEn": "According to my aunt, one of our ancestors was a pirate in the Caribbean.", "notes": "Imperfect for past habits + conditional perfect."}, {"id": "w34-el-despacho", "front": "el despacho", "back": "office (room), study", "example": "Cuando llegué, el jefe ya me estaba esperando en su despacho.", "exampleEn": "When I arrived, the boss was already waiting for me in his office.", "practice": "Trabajo desde casa, así que he convertido la habitación de invitados en un despacho.", "practiceEn": "I work from home, so I've turned the guest room into a study.", "notes": "Past progressive. *La oficina* = the office (workplace); *el despacho* = a specific room."}, {"id": "w35-el-triangulo-amoroso", "front": "el triángulo amoroso", "back": "love triangle", "example": "La serie gira en torno a un triángulo amoroso entre dos hermanos y la misma mujer.", "exampleEn": "The series revolves around a love triangle between two brothers and the same woman.", "practice": "No quiero meterme en un triángulo amoroso; prefiero que sigamos siendo amigos.", "practiceEn": "I don't want to get caught up in a love triangle; I'd rather we stay friends.", "notes": "Bonus *en torno a* (topic sense)."}, {"id": "w36-plantear", "front": "plantear", "back": "to raise (an issue), propose", "example": "Te planteo una cosa: ¿y si nos mudamos a Valencia el año que viene? / La nueva ley plantea muchas dudas.", "exampleEn": "Here's something to think about: what if we move to Valencia next year? / The new law raises a lot of questions.", "practice": "En la reunión de mañana voy a plantear el problema del horario.", "practiceEn": "At tomorrow's meeting I'm going to raise the problem with the schedule.", "notes": "*Plantearse algo* = to consider something (*me estoy planteando dejar el trabajo*)."}, {"id": "w37-destacar", "front": "destacar", "back": "to stand out; to highlight", "example": "Entre todos los candidatos, ella destacaba por su creatividad. / Me gustaría destacar el trabajo del equipo.", "exampleEn": "Out of all the candidates, she stood out for her creativity. / I'd like to highlight the team's work.", "practice": "Lo que más destaca de esta ciudad es la arquitectura modernista.", "practiceEn": "What stands out most about this city is the modernist architecture.", "notes": "*Destacar por* = stand out for. Polite conditional *me gustaría*."}, {"id": "w38-rendirse", "front": "rendirse", "back": "to give up; to surrender", "example": "Por muy difícil que parezca, no te rindas ahora.", "exampleEn": "However hard it seems, don't give up now.", "practice": "Después de diez intentos, me rendí y llamé a un fontanero.", "practiceEn": "After ten attempts, I gave up and called a plumber.", "notes": "*Por muy* + adj + *que* + subjunctive. Stem change e → i: *me rindo*. Synonyms: *darse por vencido*, *tirar la toalla*."}, {"id": "w39-arrepentirse-de", "front": "arrepentirse (de)", "back": "to regret", "example": "Te arrepentirás si no le dices lo que sientes.", "exampleEn": "You'll regret it if you don't tell her how you feel.", "practice": "Nunca me he arrepentido de haberme venido a vivir a España.", "practiceEn": "I've never regretted moving to Spain.", "notes": "1st conditional with future. Stem change e → ie: *me arrepiento*."}, {"id": "w40-el-ambito", "front": "el ámbito", "back": "field, area (of work or life)", "example": "En el ámbito laboral es muy reservado, pero con los amigos es otra persona.", "exampleEn": "At work he's very reserved, but with his friends he's a different person.", "practice": "Es una de las investigadoras más respetadas en el ámbito de la medicina.", "practiceEn": "She's one of the most respected researchers in the field of medicine.", "notes": "Formal-ish. *En el ámbito de…* = in the field of…"}, {"id": "w41-el-compromiso", "front": "el compromiso", "back": "commitment; engagement; awkward situation", "example": "Me pusieron en un compromiso cuando me pidieron que eligiera entre los dos.", "exampleEn": "They put me in an awkward spot when they asked me to choose between the two.", "practice": "Aprender un idioma exige mucho compromiso y un poco de paciencia.", "practiceEn": "Learning a language takes a lot of commitment and a bit of patience.", "notes": "*Pedir que* + imperfect subjunctive. Also *anillo de compromiso* (engagement ring)."}, {"id": "w42-agradecido-a", "front": "agradecido/a", "back": "grateful", "example": "Te estoy muy agradecido por todo lo que has hecho por mí.", "exampleEn": "I'm really grateful for everything you've done for me.", "practice": "Le quedaríamos muy agradecidos si nos respondiera antes del viernes.", "practiceEn": "We'd be very grateful if you could reply before Friday.", "notes": "*Estar agradecido por*. Verb: *agradecer* (*te lo agradezco*)."}, {"id": "w43-llamativo-a", "front": "llamativo/a", "back": "eye-catching, striking", "example": "Llevaba un abrigo tan llamativo que todo el mundo se giraba a mirarla.", "exampleEn": "She was wearing such a striking coat that everyone turned to look at her.", "practice": "Pintaron la fachada de un amarillo muy llamativo.", "practiceEn": "They painted the front of the building a really striking yellow.", "notes": "*Tan… que*. From *llamar la atención*."}, {"id": "w44-despistado-a", "front": "despistado/a", "back": "absent-minded, scatterbrained", "example": "Soy tan despistado que ayer me fui al trabajo con las zapatillas de casa.", "exampleEn": "I'm so scatterbrained that yesterday I went to work in my slippers.", "practice": "Perdona, estaba despistado y no te he oído entrar.", "practiceEn": "Sorry, I was miles away and didn't hear you come in.", "notes": "*Ser despistado* (personality) vs *estar despistado* (distracted right now). Verb: *despistarse*."}, {"id": "w45-la-lanzadera", "front": "la lanzadera", "back": "shuttle (bus); launch pad", "example": "Hay una lanzadera gratuita que te lleva del aeropuerto al centro cada veinte minutos.", "exampleEn": "There's a free shuttle bus that takes you from the airport to the centre every twenty minutes.", "practice": "La lanzadera espacial despegó a las seis de la mañana.", "practiceEn": "The space shuttle took off at six in the morning.", "notes": "Also *lanzadera espacial* (space shuttle)."}, {"id": "w46-pulir", "front": "pulir", "back": "to polish; to refine", "example": "Todavía tengo que pulir un par de detalles antes de entregar el informe. / Pulió la mesa hasta que brillaba como un espejo.", "exampleEn": "I still need to polish a couple of details before I hand in the report. / He polished the table until it shone like a mirror.", "practice": "Llevo semanas puliendo mi español antes de la entrevista de trabajo.", "practiceEn": "I've been polishing my Spanish for weeks before the job interview.", "notes": "Literal (shine something) and figurative (refine). *Pulido/a* = polished. For shoes you'd usually say *sacar brillo a los zapatos*; nail polish = *el esmalte de uñas*. Don't mix up with *polaco/a* = Polish (nationality/language)."}, {"id": "w47-burlarse-de", "front": "burlarse de (alguien)", "back": "to make fun of, mock (someone)", "example": "En el colegio se burlaban de él por sus gafas, pero ahora es el que mejor se lo pasa.", "exampleEn": "At school they used to make fun of him for his glasses, but now he's the one having the best time.", "practice": "No te burles de mi acento; tú tampoco hablas inglés perfecto.", "practiceEn": "Don't make fun of my accent; your English isn't perfect either.", "notes": "Always reflexive + *de*: *me burlo de*, *no te burles de mí*. Noun: *la burla* (mockery). Also *burlar* (no *se*) = to dodge, outwit: *burlar la vigilancia* (to slip past security)."}, {"id": "w48-encerrar", "front": "encerrar", "back": "to lock (someone) in, shut in", "example": "Cuando era pequeño, mi hermano me encerró en el armario y tiró la llave.", "exampleEn": "When I was little, my brother locked me in the wardrobe and threw away the key.", "practice": "Durante los exámenes me encierro en la biblioteca y apago el móvil.", "practiceEn": "During exams I shut myself away in the library and turn off my phone.", "notes": "*Encerrar a alguien (en)* = to lock someone in. *Encerrarse* = to lock yourself in, shut yourself away (*se encerró en su cuarto*). Just locking a door is *cerrar con llave*. Stem change e → ie: *encierro*. *El encierro* = confinement; also the bull run in Pamplona. Figurative: *esa pregunta encierra una trampa* (that question hides a trap)."}, {"id": "w49-estornudar", "front": "estornudar", "back": "to sneeze", "example": "Cada vez que entro en una casa con gatos, no paro de estornudar.", "exampleEn": "Every time I go into a house with cats, I can't stop sneezing.", "practice": "Si sigues estornudando así, deberías ir al médico.", "practiceEn": "If you keep sneezing like that, you should see a doctor.", "notes": "Noun: *el estornudo* (a sneeze). Bless you = *¡Jesús!* or *¡Salud!* *No parar de* + infinitive = to keep doing something."}];
+const BUILTIN_WEEKS = [
+  {id:"semana-2026-11-10", name:"Semana del 10 de noviembre",
+   words:[...Array.from({length:30},(_,i)=>i+1), 48].map(n=>BUILTIN_WORDS.find(w=>w.id.startsWith('w'+String(n).padStart(2,'0')+'-')).id)}
+];
+
+// ===== Storage (everything is saved on this phone) =====
+const S = {
+  get(k,d){try{const v=localStorage.getItem('fichas.'+k);return v?JSON.parse(v):d}catch(e){return d}},
+  set(k,v){try{localStorage.setItem('fichas.'+k,JSON.stringify(v))}catch(e){toast('No se pudo guardar')}}
+};
+let userWords = S.get('userWords',[]);      // words added in the app (or edited copies)
+let deleted   = S.get('deleted',[]);        // ids hidden by the user
+let userWeeks = S.get('userWeeks',[]);
+let srs       = S.get('srs',{});            // cardKey -> {ef,iv,reps,due}
+let settings  = S.get('settings',{newPerDay:10,reverse:false});
+let daily     = S.get('daily',{day:0,newSeen:0});
+let synced    = S.get('synced',{version:'',at:0,words:[]}); // words from words.json (master list order)
+let pick      = S.get('pick',{});           // wordId -> {e:i,p:i}: which alternative sentence is showing
+// Each word can carry extra sentences (exAlts / prAlts) from words.json; "Otra frase" flips between them.
+function pool(w,k){return k==='e'?[[w.example,w.exampleEn],...(w.exAlts||[])].filter(x=>x[0]):[[w.practice,w.practiceEn],...(w.prAlts||[])].filter(x=>x[0])}
+function cur(w){const pk=pick[w.id];if(!pk)return w;const o={...w};
+  const e=pool(w,'e'),p=pool(w,'p');
+  if(pk.e&&e.length){[o.example,o.exampleEn]=e[pk.e%e.length]}
+  if(pk.p&&p.length){[o.practice,o.practiceEn]=p[pk.p%p.length]}
+  return o}
+function nextSentence(id,k){const w=wordById(id);if(!w)return;const n=pool(w,k).length;
+  if(n<2)return toast('Todavía no hay otra. El domingo llegan frases nuevas.');
+  pick[id]=pick[id]||{};pick[id][k]=((pick[id][k]||0)+1)%n;S.set('pick',pick);toast('Frase nueva ✓');render()}
+function nextAll(){let c=0;words().forEach(w=>['e','p'].forEach(k=>{const n=pool(w,k).length;if(n>1){pick[w.id]=pick[w.id]||{};pick[w.id][k]=((pick[w.id][k]||0)+1)%n;c++}}));
+  S.set('pick',pick);sess=null;toast(c?'Frases cambiadas ✓':'Todavía no hay otras. El domingo llegan nuevas.');render()}
+
+function words(){
+  const map=new Map();
+  (synced.words||[]).forEach(w=>map.set(w.id,w));
+  BUILTIN_WORDS.forEach(w=>{if(!map.has(w.id))map.set(w.id,w)});
+  userWords.forEach(w=>map.set(w.id,{...(map.get(w.id)||{}),...w}));
+  return [...map.values()].filter(w=>!deleted.includes(w.id));
+}
+function wordById(id){return words().find(w=>w.id===id)}
+function weeks(){return [...BUILTIN_WEEKS.filter(w=>!deleted.includes(w.id)),...userWeeks]}
+function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
+
+// ===== helpers =====
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*([^*]+)\*/g,'<em>$1</em>');
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1800)}
+const app=document.getElementById('app');
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function head(title,backTo){return `<header>${backTo?`<button class="back" data-go="${backTo}">‹ Atrás</button>`:''}<h1>${esc(title)}</h1></header>`}
+
+// ===== Sync with words.json (new sentences every week) =====
+// Progress is saved per word id (id|f, id|p...), never per sentence, so new sentences keep your progress.
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[¡!¿?.,;:«»"“”…]/g,'').replace(/\s+/g,' ').trim();
+const normLoose=s=>norm(String(s||'').replace(/\([^)]*\)/g,' '));
+function renameId(from,to){
+  if(from===to)return;
+  Object.keys(srs).forEach(k=>{const i=k.indexOf('|');if(k.slice(0,i)!==from)return;const nk=to+k.slice(i);
+    if(!srs[nk]||(srs[k].reps||0)>(srs[nk].reps||0))srs[nk]=srs[k];delete srs[k]});
+  const fix=a=>(a||[]).map(x=>x===from?to:x).filter((x,i,arr)=>arr.indexOf(x)===i);
+  userWeeks.forEach(wk=>wk.words=fix(wk.words));
+  deleted=fix(deleted);
+  const keys=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('fichas.week.'))keys.push(k)}
+  keys.forEach(k=>{try{const st=JSON.parse(localStorage.getItem(k));
+    Object.keys(st.marks||{}).forEach(mk=>{const i=mk.indexOf('|');if(mk.slice(0,i)===from){st.marks[to+mk.slice(i)]=st.marks[mk];delete st.marks[mk]}});
+    if(st.order)st.order=fix(st.order);localStorage.setItem(k,JSON.stringify(st))}catch(e){}});
+}
+function applySync(data){
+  const file=(data.words||[]).filter(w=>w&&w.id&&w.front);if(!file.length)return false;
+  const ids=new Set(file.map(w=>w.id)),byN=new Map(),byL=new Map();
+  file.forEach(w=>[w.front,...(w.aliases||[])].forEach(f=>{if(!byN.has(norm(f)))byN.set(norm(f),w.id);if(!byL.has(normLoose(f)))byL.set(normLoose(f),w.id)}));
+  // a word you pasted in yourself that is also on the master list: move its progress over to the master list word
+  userWords.forEach(u=>{if(ids.has(u.id))return;const to=byN.get(norm(u.front))||byL.get(normLoose(u.front));if(to){renameId(u.id,to);u.id=to}});
+  const local=new Map();BUILTIN_WORDS.forEach(w=>local.set(w.id,w));(synced.words||[]).forEach(w=>local.set(w.id,w));
+  userWords.forEach(w=>local.set(w.id,{...(local.get(w.id)||{}),...w}));
+  const merged=file.slice().sort((a,b)=>(a.n||1e9)-(b.n||1e9)).map(f=>{const o={...(local.get(f.id)||{})};
+    Object.entries(f).forEach(([k,v])=>{if(v!==''&&v!=null)o[k]=v});return o});
+  userWords=userWords.filter(w=>!ids.has(w.id));
+  const changed=!!synced.version&&synced.version!==data.version;
+  if(changed){pick={};S.set('pick',pick)}
+  synced={version:data.version||'',at:Date.now(),words:merged};
+  S.set('synced',synced);S.set('userWords',userWords);S.set('srs',srs);S.set('userWeeks',userWeeks);S.set('deleted',deleted);
+  return changed;
+}
+let syncing=false;
+async function syncNow(manual){
+  if(syncing||location.protocol==='file:')return;syncing=true;
+  try{const r=await fetch('words.json',{cache:'no-store'});if(!r.ok)throw 0;const changed=applySync(await r.json());
+    if(view.name!=='srs')sess=null;
+    if(manual||changed)toast(changed?'¡Frases nuevas de la semana! ✓':'Ya está todo al día ✓');
+    if(['home','settings','words'].includes(view.name))render();
+  }catch(e){if(manual)toast('No hay conexión. Prueba más tarde.')}
+  syncing=false;
+}
+function fmtDate(iso){if(!iso)return '';const [y,m,d]=iso.split('-').map(Number);const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return d+' '+ms[m-1]}
+
+// ===== Spaced repetition (SM-2) =====
+function srsCards(){
+  const out=[];
+  words().forEach(w=>{
+    out.push({key:w.id+'|f',w,type:'word'});
+    if(settings.reverse) out.push({key:w.id+'|r',w,type:'wordRev'});
+    if(w.practice) out.push({key:w.id+'|p',w,type:'sentence'});
+    if(settings.reverse&&w.practice&&w.practiceEn) out.push({key:w.id+'|pr',w,type:'sentenceRev'});
+  });
+  return out;
+}
+function rollDay(){const t=today();if(daily.day!==t){daily={day:t,newSeen:0};S.set('daily',daily)}}
+function dueInfo(){
+  rollDay();const t=today();const all=srsCards();
+  const due=all.filter(c=>srs[c.key]&&srs[c.key].due<=t);
+  const fresh=all.filter(c=>!srs[c.key]);
+  const newLeft=Math.max(0,Math.min(fresh.length,settings.newPerDay-daily.newSeen));
+  return {due,fresh,newLeft,total:due.length+newLeft};
+}
+function grade(card,q){ // q: 0 again, 1 hard, 2 good, 3 easy
+  const isNew=!srs[card.key];
+  const s=srs[card.key]||{ef:2.5,iv:0,reps:0,due:today()};
+  const quality=[1,3,4,5][q];
+  if(quality<3){s.reps=0;s.iv=0;s.due=today()}
+  else{
+    s.reps+=1;
+    if(s.reps===1) s.iv = q===3?3:1;
+    else if(s.reps===2) s.iv = q===3?6:(q===1?3:4);
+    else s.iv=Math.max(1,Math.round(s.iv*(q===1?1.2:s.ef)*(q===3?1.3:1)));
+    s.due=today()+s.iv;
+  }
+  s.ef=Math.max(1.3,s.ef+(0.1-(5-quality)*(0.08+(5-quality)*0.02)));
+  srs[card.key]=s;S.set('srs',srs);
+  if(isNew){daily.newSeen++;S.set('daily',daily)}
+  return quality<3;
+}
+function nextLabel(card,q){
+  const s=srs[card.key]||{ef:2.5,iv:0,reps:0};
+  if(q===0) return 'otra vez';
+  const reps=s.reps+1; let iv;
+  if(reps===1) iv=q===3?3:1; else if(reps===2) iv=q===3?6:(q===1?3:4);
+  else iv=Math.max(1,Math.round(s.iv*(q===1?1.2:s.ef)*(q===3?1.3:1)));
+  return iv===1?'1 día':iv<30?iv+' días':Math.round(iv/30)+' mes'+(iv>=45?'es':'');
+}
+
+// ===== Card faces =====
+function wordBack(w){
+  return `<div class="tr">${md(w.back)}</div>
+   ${w.example?`<div class="ex">${md(w.example)}<div class="en">${md(w.exampleEn)}</div></div>`:''}
+   ${w.notes?`<div class="notes">${md(w.notes)}</div>`:''}`;
+}
+function faces(c, enFirst){
+  const f=faces0(c,enFirst);const k=c.type.startsWith('sentence')?'p':'e';
+  f.back+=`<div style="text-align:right;margin-top:12px"><button class="btn small ghost" data-alt="${k}" data-id="${c.w.id}">Otra frase ↻</button></div>`;
+  return f;
+}
+function faces0(c, enFirst){
+  const w=cur(c.w);
+  if(c.type==='sentenceRev'){
+    return {kind:'Frase · inglés → español',front:`<div class="sent">${md(w.practiceEn)}</div>`,back:`<div class="sent">${md(w.practice)}</div>`};
+  }
+  if(c.type==='sentence'){
+    return enFirst
+     ? {kind:'Frase',front:`<div class="sent">${md(w.practiceEn)}</div>`,back:`<div class="sent">${md(w.practice)}</div>`}
+     : {kind:'Frase',front:`<div class="sent">${md(w.practice)}</div>`,back:`<div class="sent muted">${md(w.practiceEn)}</div>`};
+  }
+  if(c.type==='wordRev'||enFirst){
+    return {kind:'Palabra · inglés → español',front:`<div class="big">${md(w.back)}</div>`,
+      back:`<div class="big">${md(w.front)}</div>${w.example?`<div class="ex">${md(w.example)}<div class="en">${md(w.exampleEn)}</div></div>`:''}${w.notes?`<div class="notes">${md(w.notes)}</div>`:''}`};
+  }
+  return {kind:'Palabra',front:`<div class="big">${md(w.front)}</div>`,back:wordBack(w)};
+}
+
+// ===== Views =====
+let view={name:'home'};
+function go(name,extra={}){view={name,...extra};render();window.scrollTo(0,0)}
+function render(){
+  const v=view.name;
+  app.classList.toggle('has-dock',v==='srs'||v==='week');
+  if(v==='home') return home();
+  if(v==='srs') return srsView();
+  if(v==='week') return weekView();
+  if(v==='words') return wordsView();
+  if(v==='edit') return editView();
+  if(v==='paste') return pasteView();
+  if(v==='newweek') return newWeekView();
+  if(v==='settings') return settingsView();
+}
+
+function home(){
+  const d=dueInfo();
+  app.innerHTML = head('Fichas de Ryan') + `
+   <button class="tile" data-go="srs">
+     <div class="row"><h2 style="flex:1">Repaso diario</h2>${d.total?`<span class="badge">${d.total}</span>`:''}</div>
+     <p>${d.total?`${d.due.length} para repasar · ${d.newLeft} nuevas hoy`:'¡Todo al día! Vuelve mañana.'}</p>
+   </button>
+   <div class="section">Mazos semanales</div>
+   ${weeks().slice().reverse().map(w=>{
+      const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
+      return `<button class="tile" data-week="${w.id}"><h2>${esc(w.name)}</h2><p>${w.words.length} palabras · ${w.words.length*2} fichas${known?` · ${known} marcadas «lo sé»`:''}</p></button>`}).join('')}
+   <button class="btn ghost full" data-go="newweek">+ Nuevo mazo semanal</button>
+   <div class="section">Mis palabras (${words().length})</div>
+   <div class="row" style="gap:8px">
+     <button class="btn small" data-go="edit">+ Añadir palabra</button>
+     <button class="btn small ghost" data-go="paste">Pegar palabras</button>
+     <button class="btn small ghost" data-go="words">Ver todas</button>
+   </div>
+   <div class="row" style="justify-content:space-between;margin-top:14px">
+     <span class="muted" style="font-size:14px">${synced.version?'Frases del '+fmtDate(synced.version):'Sin sincronizar todavía'}</span>
+     <span class="row" style="gap:6px"><button class="btn small ghost" data-allalt="1">Cambiar frases</button><button class="btn small ghost" data-sync="1">Sincronizar ↻</button></span></div>
+   <div class="section">Ajustes</div>
+   <button class="btn ghost full" data-go="settings">Ajustes y copia de seguridad</button>
+   <p class="muted" style="font-size:13px;text-align:center;margin-top:24px">Tu progreso se guarda en este móvil. Funciona sin conexión.</p>`;
+}
+
+// --- SRS session ---
+let sess=null;
+function srsView(){
+  if(!sess||sess.day!==today()){
+    const d=dueInfo();
+    const fresh=d.fresh.slice(0,d.newLeft);
+    sess={day:today(),queue:shuffle(d.due).concat(fresh),done:0,flipped:false,start:d.total};
+  }
+  const c=sess.queue[0];
+  if(!c){
+    app.innerHTML=head('Repaso diario','home')+`<div class="tile done"><div class="big">¡Hecho! 🎉</div><p>Has terminado el repaso de hoy.</p></div>
+      <button class="btn full" data-go="home">Volver</button>`;
+    sess=null;return;
+  }
+  const f=faces(c,false);const pct=sess.start?Math.round(100*sess.done/sess.start):0;
+  app.innerHTML=head('Repaso diario','home')+`
+    <div class="progress"><i style="width:${pct}%"></i></div>
+    <p class="muted" style="margin:0 0 10px;font-size:14px">${sess.queue.length} por delante${srs[c.key]?'':' · nueva'}</p>
+    <div class="flash" id="flash"><div class="kind">${f.kind}</div>${f.front}
+      ${sess.flipped?`<div class="ans">${f.back}</div>`:`<div class="hint">Toca para ver la respuesta</div>`}</div>
+    <div class="dock"><div>${sess.flipped?`<div class="rate">${['Otra vez','Difícil','Bien','Fácil'].map((l,i)=>`<button class="r${i}" data-rate="${i}">${l}<small>${nextLabel(c,i)}</small></button>`).join('')}</div>`
+      :`<button class="btn full reveal" data-reveal="1">Mostrar respuesta</button>`}</div></div>`;
+}
+function rate(q){
+  const c=sess.queue.shift();
+  const again=grade(c,q);
+  if(again) sess.queue.splice(Math.min(3,sess.queue.length),0,c); else sess.done++;
+  sess.flipped=false;render();
+}
+
+// --- Weekly flip-through ---
+function weekState(id){return S.get('week.'+id,{pos:0,enFirst:false,order:null,marks:{},onlyRev:false})}
+function weekCards(week,st){
+  let order=st.order&&st.order.length===week.words.length&&st.order.every(id=>week.words.includes(id))?st.order:week.words;
+  let cards=[];
+  order.forEach(id=>{const w=wordById(id);if(!w)return;
+    if(st.onlyRev&&st.marks[id+'|f']!=='r'&&st.marks[id+'|p']!=='r')return;
+    cards.push({key:id+'|f',w,type:'word'});
+    if(w.practice) cards.push({key:id+'|p',w,type:'sentence'});
+  });
+  return cards;
+}
+function weekView(){
+  const week=weeks().find(w=>w.id===view.id);if(!week)return go('home');
+  const st=weekState(week.id);const cards=weekCards(week,st);
+  if(st.pos>=cards.length) st.pos=Math.max(0,cards.length-1);
+  const c=cards[st.pos];
+  const top=head(week.name,'home')+`
+    <div class="seg" style="margin-bottom:10px"><button class="${st.enFirst?'':'on'}" data-wk="es">Español primero</button><button class="${st.enFirst?'on':''}" data-wk="en">English first</button></div>`;
+  if(!c){app.innerHTML=top+`<div class="tile done"><p>No hay fichas marcadas «repasar».</p></div><button class="btn full" data-wk="all">Ver todas</button>`;return}
+  const f=faces(c,st.enFirst);const flipped=view.flipped;const mk=st.marks[c.key];
+  app.innerHTML=top+`
+    <div class="progress"><i style="width:${Math.round(100*(st.pos+1)/cards.length)}%"></i></div>
+    <p class="muted" style="margin:0 0 10px;font-size:14px">${st.pos+1} de ${cards.length}${st.onlyRev?' · solo «repasar»':''}</p>
+    <div class="flash" id="flash"><div class="kind">${f.kind}${mk?(mk==='k'?' · lo sé ✓':' · repasar'):''}</div>${f.front}
+      ${flipped?`<div class="ans">${f.back}</div>`:`<div class="hint">Toca para darle la vuelta</div>`}</div>
+    <div class="row" style="margin-top:14px;justify-content:center">
+      <button class="btn small ghost" data-wk="shuffle">Mezclar</button>
+      <button class="btn small ghost" data-wk="only">${st.onlyRev?'Ver todas':'Solo «repasar»'}</button>
+      <button class="btn small ghost" data-wk="restart">Empezar de nuevo</button>
+      <button class="btn small ghost" data-wk="reset">Borrar marcas</button>
+    </div>
+    <div class="dock"><div>
+      <div class="marks"><button class="btn ghost ${mk==='k'?'mark-know':''}" data-wk="k">Lo sé ✓</button><button class="btn ghost ${mk==='r'?'mark-rev':''}" data-wk="r">Repasar ↺</button></div>
+      <div class="nav" style="grid-template-columns:1fr 2fr"><button class="btn ghost" data-wk="prev" aria-label="Anterior">←</button><button class="btn" data-wk="next">Siguiente →</button></div>
+    </div></div>`;
+}
+function weekAct(a){
+  const week=weeks().find(w=>w.id===view.id);const st=weekState(week.id);const cards=weekCards(week,st);const c=cards[st.pos];
+  if(a==='es'||a==='en'){st.enFirst=a==='en';view.flipped=false}
+  if(a==='next'&&st.pos<cards.length-1){st.pos++;view.flipped=false}
+  if(a==='prev'&&st.pos>0){st.pos--;view.flipped=false}
+  if(a==='shuffle'){st.order=shuffle(week.words);st.pos=0;view.flipped=false;toast('Mezclado')}
+  if(a==='restart'){st.pos=0;st.order=null;view.flipped=false}
+  if(a==='only'||a==='all'){st.onlyRev=a==='only'?!st.onlyRev:false;st.pos=0;view.flipped=false}
+  if(a==='reset'){if(!confirm('¿Borrar todas las marcas de este mazo?'))return;st.marks={}}
+  if((a==='k'||a==='r')&&c){st.marks[c.key]=st.marks[c.key]===a?undefined:a;
+    if(st.marks[c.key]&&st.pos<cards.length-1&&!st.onlyRev){st.pos++;view.flipped=false}}
+  S.set('week.'+week.id,st);render();
+}
+
+// --- Words list / add / edit ---
+function wordsView(){
+  const q=(view.q||'').toLowerCase();
+  const list=words().filter(w=>!q||(w.front+' '+w.back).toLowerCase().includes(q));
+  const master=new Set((synced.words||[]).map(w=>w.id));
+  app.innerHTML=head('Mis palabras','home')+`
+    <input id="q" placeholder="Buscar…" value="${esc(view.q||'')}" style="margin-bottom:12px">
+    <div class="list">${list.map(w=>`<div class="li" data-edit="${w.id}"><div class="t"><b>${w.n?`<span class="muted">${w.n}.</span> `:''}${md(w.front)}</b><span>${md(w.back)}${synced.words&&synced.words.length&&!master.has(w.id)?' · solo en este móvil':''}</span></div><span class="muted">›</span></div>`).join('')||'<div class="li muted">Nada</div>'}</div>`;
+  const i=document.getElementById('q');i.oninput=()=>{view.q=i.value;const p=i.selectionStart;wordsView();const n=document.getElementById('q');n.focus();n.setSelectionRange(p,p)};
+}
+const FIELDS=[['front','Palabra (español)'],['back','Traducción'],['example','Frase de ejemplo'],['exampleEn','Traducción del ejemplo'],['practice','Frase para practicar (otra frase distinta)'],['practiceEn','Traducción de la frase para practicar'],['notes','Notas']];
+function editView(){
+  const w=view.id?wordById(view.id):{};
+  app.innerHTML=head(view.id?'Editar palabra':'Añadir palabra',view.id?'words':'home')+`
+    <form id="f">${FIELDS.map(([k,l])=>`<label>${l}</label>${['front','back'].includes(k)?`<input name="${k}" value="${esc(w[k]||'')}" ${k==='front'||k==='back'?'required':''}>`:`<textarea name="${k}">${esc(w[k]||'')}</textarea>`}`).join('')}
+    ${!view.id&&weeks().length?`<label>Añadir también al mazo semanal</label><select name="week"><option value="">— ninguno —</option>${weeks().slice().reverse().map(x=>`<option value="${x.id}">${esc(x.name)}</option>`).join('')}</select>`:''}
+    <div class="row" style="margin-top:18px"><button class="btn" type="submit" style="flex:1">Guardar</button>
+    ${view.id?'<button class="btn ghost" type="button" id="del">Eliminar</button>':''}</div></form>
+    <p class="muted" style="font-size:13px">Puedes usar *asteriscos* para poner palabras en cursiva.</p>`;
+  document.getElementById('f').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.target);
+    const nw={id:view.id||('u-'+slug(fd.get('front'))+'-'+Date.now().toString(36))};
+    FIELDS.forEach(([k])=>nw[k]=(fd.get(k)||'').trim());
+    saveWord(nw); const wk=fd.get('week'); if(wk) addToWeek(wk,[nw.id]);
+    toast('Guardada');go(view.id?'words':'home');};
+  const del=document.getElementById('del');
+  if(del) del.onclick=()=>{if(!confirm('¿Eliminar esta palabra?'))return;
+    userWords=userWords.filter(x=>x.id!==view.id);S.set('userWords',userWords);
+    if(BUILTIN_WORDS.some(x=>x.id===view.id)){deleted.push(view.id);S.set('deleted',deleted)}
+    toast('Eliminada');go('words')};
+}
+function saveWord(w){userWords=userWords.filter(x=>x.id!==w.id);userWords.push(w);S.set('userWords',userWords);deleted=deleted.filter(x=>x!==w.id);S.set('deleted',deleted)}
+function addToWeek(weekId,ids){
+  let wk=userWeeks.find(x=>x.id===weekId);
+  if(!wk){const b=BUILTIN_WEEKS.find(x=>x.id===weekId);if(!b)return;wk={...b,words:b.words.slice()};
+    // copy built-in week into user's own list so it can change
+    deleted.push(b.id);S.set('deleted',deleted);userWeeks.unshift(wk);}
+  ids.forEach(id=>{if(!wk.words.includes(id))wk.words.push(id)});S.set('userWeeks',userWeeks);
+}
+
+// --- Paste many words ---
+// Lines: "palabra = traducción | ejemplo | trad. | frase práctica | trad. | notas"
+// "Mazo: Semana del 17 de noviembre" starts a new weekly deck; the words after it go in it.
+// A line with just a word you already have (no "=") puts that word in the deck.
+function parsePaste(txt){
+  const out={words:[],decks:[]};let deck=null;
+  txt.split(/\n/).map(l=>l.trim().replace(/^[-•*]\s+/,'')).filter(l=>l&&!l.startsWith('#')).forEach(l=>{
+    const dm=l.match(/^(?:mazo|deck|semana)\s*:\s*(.+)$/i);
+    if(dm){deck={name:dm[1].trim(),items:[]};out.decks.push(deck);return}
+    const m=l.match(/^(.+?)\s+=\s+(.*)$/);
+    if(!m){if(deck)deck.items.push({front:l,existingOnly:true});return}
+    const p=m[2].split('|').map(s=>s.trim());
+    const it={front:m[1].trim(),back:p[0]||'',example:p[1]||'',exampleEn:p[2]||'',practice:p[3]||'',practiceEn:p[4]||'',notes:p.slice(5).join(' | ')};
+    out.words.push(it);if(deck)deck.items.push(it);
+  });
+  return out;
+}
+function pasteView(){
+  app.innerHTML=head('Pegar palabras','home')+`
+    <p class="muted" style="font-size:15px;margin-top:0">Pega aquí lo que te dé Claude. Una palabra por línea, así:<br>
+    <code>palabra = traducción | ejemplo | traducción del ejemplo | frase para practicar | su traducción | notas</code><br>
+    Una línea <code>Mazo: Semana del 17 de noviembre</code> crea un mazo semanal con las palabras que van debajo.</p>
+    <textarea id="t" style="min-height:180px" placeholder="estornudar = to sneeze | Cada vez que… | Every time…"></textarea>
+    ${weeks().length?`<label>Añadir también al mazo semanal</label><select id="wk"><option value="">— ninguno —</option>${weeks().slice().reverse().map(x=>`<option value="${x.id}">${esc(x.name)}</option>`).join('')}</select>`:''}
+    <button class="btn full" id="go" style="margin-top:16px">Añadir</button>`;
+  document.getElementById('go').onclick=()=>{
+    const res=parsePaste(document.getElementById('t').value);
+    if(!res.words.length&&!res.decks.length) return toast('No encuentro palabras. ¿Usaste « = »?');
+    const idFor=new Map();const ids=[];let missing=0;
+    res.words.forEach(it=>{const ex=words().find(w=>w.front.toLowerCase()===it.front.toLowerCase());
+      const w={...(ex||{}),...Object.fromEntries(Object.entries(it).filter(([k,v])=>v||!ex)),id:ex?ex.id:('u-'+slug(it.front)+'-'+Math.random().toString(36).slice(2,6))};
+      saveWord(w);ids.push(w.id);idFor.set(it,w.id)});
+    res.decks.forEach(d=>{const dids=[];d.items.forEach(it=>{let id=idFor.get(it);
+        if(!id){const ex=words().find(w=>w.front.toLowerCase()===it.front.toLowerCase());if(ex)id=ex.id;else missing++}
+        if(id&&!dids.includes(id))dids.push(id)});
+      const existing=weeks().find(w=>w.name.toLowerCase()===d.name.toLowerCase());
+      if(existing)addToWeek(existing.id,dids);else{userWeeks.push({id:'u-week-'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:d.name,words:dids});S.set('userWeeks',userWeeks)}});
+    const wk=document.getElementById('wk');if(wk&&wk.value)addToWeek(wk.value,ids);
+    const msg=[];if(res.words.length)msg.push(`${res.words.length} palabra${res.words.length>1?'s':''}`);
+    if(res.decks.length)msg.push(`${res.decks.length} mazo${res.decks.length>1?'s':''}`);
+    toast('Añadido: '+msg.join(' y ')+(missing?` (${missing} sin encontrar)`:''));go('home');
+  };
+}
+
+// --- New weekly deck ---
+function newWeekView(){
+  const used=new Set(weeks().flatMap(w=>w.words));
+  const d=new Date();const monday=new Date(d);monday.setDate(d.getDate()-((d.getDay()+6)%7));
+  const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const def=`Semana del ${monday.getDate()} de ${meses[monday.getMonth()]}`;
+  app.innerHTML=head('Nuevo mazo semanal','home')+`
+    <label>Nombre</label><input id="n" value="${esc(def)}">
+    <div class="row" style="margin:14px 0 8px;justify-content:space-between"><span class="muted" id="cnt"></span>
+      <span class="row"><button class="btn small ghost" id="unused">Las que no he usado</button><button class="btn small ghost" id="none">Ninguna</button></span></div>
+    <div class="list">${words().map(w=>`<label class="li" style="margin:0;color:inherit;font-size:inherit"><input type="checkbox" value="${w.id}"><div class="t"><b>${md(w.front)}</b><span>${md(w.back)}${used.has(w.id)?' · ya en otro mazo':''}</span></div></label>`).join('')}</div>
+    <button class="btn full" id="mk" style="margin-top:16px">Crear mazo</button>`;
+  const boxes=[...app.querySelectorAll('input[type=checkbox]')];
+  const upd=()=>document.getElementById('cnt').textContent=boxes.filter(b=>b.checked).length+' palabras elegidas';
+  boxes.forEach(b=>b.onchange=upd);upd();
+  document.getElementById('unused').onclick=()=>{boxes.forEach(b=>b.checked=!used.has(b.value));upd()};
+  document.getElementById('none').onclick=()=>{boxes.forEach(b=>b.checked=false);upd()};
+  document.getElementById('mk').onclick=()=>{const ids=boxes.filter(b=>b.checked).map(b=>b.value);
+    if(!ids.length) return toast('Elige alguna palabra');
+    const wk={id:'u-week-'+Date.now().toString(36),name:document.getElementById('n').value.trim()||def,words:ids};
+    userWeeks.push(wk);S.set('userWeeks',userWeeks);toast('Mazo creado');go('week',{id:wk.id});};
+}
+
+// --- Settings & backup ---
+function settingsView(){
+  app.innerHTML=head('Ajustes','home')+`
+    <label>Palabras nuevas por día (repaso diario)</label>
+    <input id="npd" type="number" min="0" max="100" value="${settings.newPerDay}">
+    <label class="row" style="margin-top:16px;color:var(--ink);font-size:16px"><input id="rev" type="checkbox" ${settings.reverse?'checked':''} style="width:22px;height:22px">
+      También fichas inglés → español en el repaso diario (palabras y frases)</label>
+    <div class="section">Copia de seguridad</div>
+    <p class="muted" style="font-size:15px;margin-top:0">Tu progreso vive en este móvil. Guarda una copia de vez en cuando (por ejemplo, en Notas o enviándotela por WhatsApp).</p>
+    <div class="row"><button class="btn small" id="exp">Copiar copia de seguridad</button><button class="btn small ghost" id="imp">Restaurar</button></div>
+    <textarea id="bk" style="margin-top:10px;display:none" placeholder="Pega aquí tu copia de seguridad"></textarea>
+    <button class="btn small" id="doimp" style="display:none;margin-top:8px">Restaurar ahora</button>
+    <div class="section">Borrar un mazo semanal</div>
+    <div class="list">${weeks().map(w=>`<div class="li"><div class="t"><b>${esc(w.name)}</b></div><button class="btn small ghost" data-delweek="${w.id}">Borrar</button></div>`).join('')}</div>
+    <p class="muted" style="font-size:13px;margin-top:20px">Versión 2 · ${words().length} palabras${synced.version?' · frases del '+fmtDate(synced.version):''}</p>`;
+  const save=()=>{settings.newPerDay=Math.max(0,parseInt(document.getElementById('npd').value)||0);settings.reverse=document.getElementById('rev').checked;S.set('settings',settings);sess=null};
+  document.getElementById('npd').onchange=save;document.getElementById('rev').onchange=save;
+  document.getElementById('exp').onclick=async()=>{
+    const all={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('fichas.'))all[k]=localStorage.getItem(k)}
+    const txt=JSON.stringify({fichasBackup:1,at:new Date().toISOString(),data:all});
+    try{await navigator.clipboard.writeText(txt);toast('Copiada. Pégala en Notas o donde quieras.')}
+    catch(e){const b=document.getElementById('bk');b.style.display='block';b.value=txt;b.select();toast('Selecciona y copia el texto')}
+  };
+  document.getElementById('imp').onclick=()=>{document.getElementById('bk').style.display='block';document.getElementById('doimp').style.display='inline-block'};
+  document.getElementById('doimp').onclick=()=>{try{const o=JSON.parse(document.getElementById('bk').value);if(!o.fichasBackup)throw 0;
+      if(!confirm('Esto sustituye tu progreso actual. ¿Seguir?'))return;
+      Object.entries(o.data).forEach(([k,v])=>localStorage.setItem(k,v));location.reload()}catch(e){toast('Esa copia no parece válida')}};
+}
+
+// ===== Events =====
+app.addEventListener('click',e=>{
+  const t=e.target.closest('[data-alt],[data-allalt],[data-sync],[data-go],[data-week],[data-rate],[data-wk],[data-edit],[data-delweek],[data-reveal],#flash');if(!t)return;
+  if(t.dataset.alt) return nextSentence(t.dataset.id,t.dataset.alt);
+  if(t.dataset.allalt) return nextAll();
+  if(t.dataset.sync) return syncNow(true);
+  if(t.dataset.reveal){sess.flipped=true;return render()}
+  if(t.dataset.go) return go(t.dataset.go);
+  if(t.dataset.week) return go('week',{id:t.dataset.week});
+  if(t.dataset.rate) return rate(+t.dataset.rate);
+  if(t.dataset.wk) return weekAct(t.dataset.wk);
+  if(t.dataset.edit) return go('edit',{id:t.dataset.edit});
+  if(t.dataset.delweek){if(!confirm('¿Borrar este mazo? Las palabras se quedan.'))return;const id=t.dataset.delweek;
+    userWeeks=userWeeks.filter(w=>w.id!==id);S.set('userWeeks',userWeeks);if(BUILTIN_WEEKS.some(w=>w.id===id)){deleted.push(id);S.set('deleted',deleted)}return render()}
+  if(t.id==='flash'){
+    if(view.name==='srs'){if(!sess.flipped){sess.flipped=true;render()}}
+    else if(view.name==='week'){view.flipped=!view.flipped;render()}
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;
+  if(view.name==='week'){if(e.key==='ArrowRight')weekAct('next');if(e.key==='ArrowLeft')weekAct('prev');if(e.key===' '){e.preventDefault();view.flipped=!view.flipped;render()}}
+  if(view.name==='srs'&&sess){if(e.key===' '&&!sess.flipped){e.preventDefault();sess.flipped=true;render()}else if(sess.flipped&&'1234'.includes(e.key))rate(+e.key-1)}
+});
+// swipe left/right in weekly decks
+let sx=null;app.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+app.addEventListener('touchend',e=>{if(sx===null||view.name!=='week')return;const dx=e.changedTouches[0].clientX-sx;sx=null;
+  if(Math.abs(dx)>60)weekAct(dx<0?'next':'prev')},{passive:true});
+
+render();
+syncNow(false);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-(synced.at||0)>6*3600e3)syncNow(false)});
+if('serviceWorker' in navigator && location.protocol==='https:') navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
