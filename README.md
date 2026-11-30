@@ -3,7 +3,7 @@
 Ryan's Spanish flashcards phone app (offline web app, hosted on GitHub Pages).
 
 - `index.html`: the whole app. Progress lives on the phone, keyed by word id, never by sentence.
-- `words.json`: the word list in master-list order (`n`). Fixed per word: `id`, `front`, `back`, `notes`. Rotated every Sunday: `example`/`exampleEn` (word card), `practice`/`practiceEn` ("use it" sentence card), and spares `exAlts`/`prAlts` (lists of `[spanish, english]`) that the app's "Otra frase ↻" button flips through. Bump `version` (YYYY-MM-DD) on every change so phones pick it up.
+- `words.json`: the word list in master-list order (`n`). Fixed per word: `id`, `front`, `back`, `notes`. Rotated every Sunday: `example`/`exampleEn` (word card), `practice`/`practiceEn` ("use it" sentence card), and one spare each in `exAlts`/`prAlts` (lists of `[spanish, english]`; Ryan chose 1 spare per week) that the app's "Otra frase ↻" button flips through. Bump `version` (YYYY-MM-DD) on every change so phones pick it up.
 - `sentences-history.json`: every sentence already used, per word id, so new ones never repeat.
 - `sw.js`: offline cache. Bump the `CACHE` name when `index.html` changes.
 
