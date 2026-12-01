@@ -186,7 +186,7 @@ function applySync(data){
   const local=new Map();BUILTIN_WORDS.forEach(w=>local.set(w.id,w));(synced.words||[]).forEach(w=>local.set(w.id,w));
   userWords.forEach(w=>local.set(w.id,{...(local.get(w.id)||{}),...w}));
   const merged=file.slice().sort((a,b)=>(a.n||1e9)-(b.n||1e9)).map(f=>{const o={...(local.get(f.id)||{})};
-    Object.entries(f).forEach(([k,v])=>{if(v!==''&&v!=null)o[k]=v});return o});
+    Object.entries(f).forEach(([k,v])=>{if(v!==''&&v!=null)o[k]=v});if(f.deck)o.deck=f.deck;else delete o.deck;return o});
   userWords=userWords.filter(w=>!ids.has(w.id));
   const changed=!!synced.version&&synced.version!==data.version;
   if(changed){pick={};S.set('pick',pick)}
