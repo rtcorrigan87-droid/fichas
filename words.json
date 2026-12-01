@@ -1,6 +1,12 @@
 {
- "version": "2026-11-30",
- "updated": "2026-11-30",
+ "version": "2026-12-01",
+ "updated": "2026-12-01",
+ "decks": [
+  {
+   "id": "fight-club",
+   "name": "Fight Club"
+  }
+ ],
  "words": [
   {
    "n": 1,
@@ -2106,7 +2112,8 @@
      "Se llevó un puñetazo por meterse donde no le llamaban.",
      "He got punched for sticking his nose where it didn't belong."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 55,
@@ -2145,7 +2152,8 @@
      "Me dieron ganas de darle un puñetazo, pero respiré hondo.",
      "I felt like punching him, but I took a deep breath."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 56,
@@ -2184,7 +2192,8 @@
      "A veces hay que tocar fondo para cambiar de verdad.",
      "Sometimes you have to hit rock bottom to really change."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 57,
@@ -2223,7 +2232,8 @@
      "En la peli, le dan una paliza tremenda y sigue sonriendo.",
      "In the movie, he gets beaten to a pulp and keeps smiling."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 58,
@@ -2262,7 +2272,8 @@
      "La paliza que le dieron salió en todas las noticias.",
      "The beating he got was all over the news."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 59,
@@ -2301,7 +2312,8 @@
      "Los precios están hinchados por el turismo.",
      "Prices are inflated because of tourism."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 60,
@@ -2340,7 +2352,8 @@
      "Me levanté atontado de la siesta y no sabía qué día era.",
      "I woke up groggy from my nap and didn't know what day it was."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 61,
@@ -2379,7 +2392,8 @@
      "Bebe agua, que con este calor la gente se desmaya en la cola.",
      "Drink some water, in this heat people faint in line."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 62,
@@ -2418,7 +2432,8 @@
      "Me tomé un café a las diez de la noche y no pegué ojo.",
      "I had a coffee at ten at night and didn't sleep a wink."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 63,
@@ -2457,7 +2472,8 @@
      "Gritó en el coche para desahogarse antes de entrar en casa.",
      "He screamed in the car to let off steam before going into the house."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 64,
@@ -2496,7 +2512,8 @@
      "En la novela, el protagonista sabotea la empresa desde dentro.",
      "In the novel, the main character sabotages the company from the inside."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 65,
@@ -2535,7 +2552,8 @@
      "El viento hizo volar por los aires las sillas de la terraza.",
      "The wind sent the patio chairs flying."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 66,
@@ -2574,7 +2592,8 @@
      "Perdona, me pasé de la raya y no debí decir eso.",
      "Sorry, I went too far and I shouldn't have said that."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 67,
@@ -2613,7 +2632,8 @@
      "Mi hermano dio la cara por mí delante de mis padres.",
      "My brother stood up for me in front of my parents."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 68,
@@ -2652,7 +2672,8 @@
      "Si tiras la toalla ahora, nunca sabrás si podías haberlo conseguido.",
      "If you give up now, you'll never know if you could have done it."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 69,
@@ -2691,7 +2712,8 @@
      "Mi abuela metía dinero en mi bolsillo a escondidas.",
      "My grandma would slip money into my pocket on the sly."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 70,
@@ -2730,7 +2752,8 @@
      "Intento no dejarme llevar por el pánico cuando hay turbulencias.",
      "I try not to give in to panic when there's turbulence."
     ]
-   ]
+   ],
+   "deck": "fight-club"
   },
   {
    "n": 71,
@@ -5422,6 +5445,750 @@
      "I look good today, not sure if it's the haircut or the sleep."
     ]
    ]
+  },
+  {
+   "n": 142,
+   "id": "m142-sentirse-como-en-casa",
+   "front": "sentirse como en casa",
+   "back": "to feel at home",
+   "example": "Mis suegros son tan majos que en su casa me siento como en casa.",
+   "exampleEn": "My in-laws are so nice that I feel right at home at their place.",
+   "practice": "Llevo diez años en Madrid y por fin me siento como en casa.",
+   "practiceEn": "I've been in Madrid ten years and I finally feel at home.",
+   "notes": "Very common, neutral. *Sentirse* is stem-changing (e>ie, e>i): *me siento, se sintió*. Don't confuse with *sentarse* (to sit): *me siento* is both! Host phrase: *estás en tu casa* / *siéntete como en casa* (make yourself at home). Opposite: *sentirse fuera de lugar* / *como pez fuera del agua*. From Fight Club ch. 11.",
+   "exAlts": [
+    [
+     "Pasa, siéntete como en casa, que ahora saco algo de picar.",
+     "Come in, make yourself at home, I'll put out some snacks."
+    ]
+   ],
+   "prAlts": [
+    [
+     "En el gimnasio nuevo todavía no me siento como en casa.",
+     "I still don't feel at home at the new gym."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 143,
+   "id": "m143-de-una-punetera-vez",
+   "front": "de una puñetera vez",
+   "back": "once and for all, for crying out loud",
+   "example": "¡Cállate de una puñetera vez, que no me dejas dormir!",
+   "exampleEn": "Shut up already, you're not letting me sleep!",
+   "practice": "A ver si arreglan el ascensor de una puñetera vez.",
+   "practiceEn": "Let's hope they fix the elevator once and for all.",
+   "notes": "Very common, colloquial, mildly rude (very Spain). Neutral version: *de una vez (por todas)*; ruder: *de una puta vez*. *Puñetero/a* = damn (*este puñetero ordenador*); *la puñeta* = nuisance (*¡vete a hacer puñetas!* = go to hell, mild; *¡qué puñeta!*). Ch. 11.",
+   "exAlts": [
+    [
+     "¡Decídete de una puñetera vez, que llevamos media hora en la tienda!",
+     "Make up your mind already, we've been in the store for half an hour!"
+    ]
+   ],
+   "prAlts": [
+    [
+     "Tengo que llamar al banco de una puñetera vez.",
+     "I need to call the bank already, for crying out loud."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 144,
+   "id": "m144-venir-a-costar",
+   "front": "venir a costar",
+   "back": "to cost roughly, to come to about",
+   "example": "Un piso así en Madrid viene a costar unos 1.200 euros al mes.",
+   "exampleEn": "An apartment like that in Madrid comes to about 1,200 euros a month.",
+   "practice": "Un finde en Asturias, con hotel y gasolina, viene a costar unos 400 euros.",
+   "practiceEn": "A weekend in Asturias, with hotel and gas, comes to about 400 euros.",
+   "notes": "Common, neutral. *Venir a* + infinitive = \"roughly / more or less\" (*viene a ser lo mismo* = it's basically the same; *vendrá a tener 40 años*). *Venir* irregular: *vengo, vine, vendré*. *Costar* stem-changes: *cuesta*. Everyday alternatives: *sale por unos...*, *cuesta más o menos...*. Ch. 11.",
+   "exAlts": [
+    [
+     "Arreglar el coche le vino a costar lo mismo que uno de segunda mano.",
+     "Fixing the car cost him about the same as a used one."
+    ]
+   ],
+   "prAlts": [
+    [
+     "¿Cuánto viene a costar el seguro del perro al año?",
+     "Roughly how much does the dog's insurance cost per year?"
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 145,
+   "id": "m145-reducir-a-cenizas",
+   "front": "reducir a cenizas",
+   "back": "to burn to the ground, reduce to ashes",
+   "example": "El incendio redujo a cenizas toda la nave industrial.",
+   "exampleEn": "The fire burned the whole warehouse to the ground.",
+   "practice": "Un cigarro mal apagado redujo a cenizas medio monte.",
+   "practiceEn": "A badly put-out cigarette burned half the hillside to the ground.",
+   "notes": "Common in news/writing; a bit dramatic in speech. Speech: *quemarse entero*, *quedar calcinado*. *Reducir* irregular: *reduzco, reduje, redujeron*. *La ceniza* = ash (*el cenicero* = ashtray; *Miércoles de Ceniza*). Also *reducir* = to reduce/cut (*reducir gastos*). Ch. 11.",
+   "exAlts": [
+    [
+     "En la novela, el protagonista reduce a cenizas su propio piso.",
+     "In the novel, the main character burns his own apartment to the ground."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El fuego de la cocina casi redujo a cenizas el restaurante entero.",
+     "The kitchen fire nearly burned the whole restaurant to the ground."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 146,
+   "id": "m146-agenciarse-algo",
+   "front": "agenciarse algo",
+   "back": "to get hold of, wangle, swipe",
+   "example": "Se agenció dos entradas para el concierto sin pagar nada.",
+   "exampleEn": "He got his hands on two concert tickets without paying a thing.",
+   "practice": "Mi primo siempre se agencia un sitio para aparcar en el centro.",
+   "practiceEn": "My cousin always manages to grab a parking spot downtown.",
+   "notes": "Colloquial, very Spain; often hints at a crafty or slightly dodgy method. Reflexive: *me agencié, te lo agencias*. Related: *la agencia* (agency). Synonyms: *conseguir* (neutral), *pillar* (colloquial: *pillar entradas*), *hacerse con*. Ch. 11.",
+   "exAlts": [
+    [
+     "No sé de dónde se ha agenciado esa bici, pero no es suya.",
+     "I don't know where he got hold of that bike, but it isn't his."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me agencié un par de sillas del bar para la terraza.",
+     "I swiped a couple of chairs from the bar for the patio."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 147,
+   "id": "m147-ni-siquiera-sin-siquiera",
+   "front": "ni siquiera / sin ... siquiera",
+   "back": "not even / without even",
+   "example": "Entró sin llamar siquiera. / Ni siquiera me saludó.",
+   "exampleEn": "He came in without even knocking. / He didn't even say hi to me.",
+   "practice": "Ni siquiera me di cuenta de que había dejado de llover.",
+   "practiceEn": "I didn't even notice it had stopped raining.",
+   "notes": "Super common, neutral. *Ni siquiera* before the verb needs no extra *no* (*ni siquiera vino*); after the verb it does (*no vino ni siquiera*). Casual short form: *ni* alone (*ni me saludó*). *Siquiera* alone = at least / even (*dame siquiera una pista*, a bit literary). Ch. 11.",
+   "exAlts": [
+    [
+     "Se fue sin despedirse siquiera.",
+     "He left without even saying goodbye."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Duqui no ha tocado la comida, ni siquiera el jamón.",
+     "Duqui hasn't touched his food, not even the ham."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 148,
+   "id": "m148-echarse-unos-kilos-de-mas",
+   "front": "echarse unos kilos de más",
+   "back": "to put on a few extra pounds",
+   "example": "En Navidad siempre me echo unos kilos de más.",
+   "exampleEn": "I always put on a few extra pounds at Christmas.",
+   "practice": "Desde que dejé el fútbol me he echado unos kilos de más.",
+   "practiceEn": "Since I quit soccer I've put on a few extra pounds.",
+   "notes": "Very common, casual. Also *coger / ganar peso*, *engordar* (*he engordado*). Opposite: *perder peso*, *adelgazar*, *quitarse unos kilos*. *De más* = extra, too many (*me has dado dos euros de más*); not *demás* (= the rest). Ch. 11.",
+   "exAlts": [
+    [
+     "Si sigues cenando pizza cada noche, te vas a echar unos kilos de más.",
+     "If you keep having pizza for dinner every night, you're going to put on a few extra pounds."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Con la comida de mi suegra, este verano me eché unos kilos de más.",
+     "With my mother-in-law's cooking, I put on a few extra pounds this summer."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 149,
+   "id": "m149-acomodarse",
+   "front": "acomodarse",
+   "back": "to get comfortable, settle in",
+   "example": "Acomódate en el sofá, que ahora te traigo algo de beber.",
+   "exampleEn": "Make yourself comfortable on the couch, I'll bring you a drink.",
+   "practice": "Nos acomodamos en la terraza y pedimos dos cañas.",
+   "practiceEn": "We got comfortable on the patio and ordered two beers.",
+   "notes": "Common, neutral. Related: *cómodo/a* (comfortable), *la comodidad*, *el acomodador* (cinema usher), *acomodado/a* (well-off: *una familia acomodada*). Also \"to adapt\": *acomodarse a la nueva situación*. Synonyms: *ponerse cómodo* (more everyday), *instalarse*. Ch. 11.",
+   "exAlts": [
+    [
+     "Tardé un par de meses en acomodarme al nuevo horario.",
+     "It took me a couple of months to settle into the new schedule."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El perro se acomodó en mi sitio del sofá en cuanto me levanté.",
+     "The dog settled into my spot on the couch as soon as I got up."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 150,
+   "id": "m150-no-se-esta-tan-mal-aqui",
+   "front": "no se está tan mal (aquí)",
+   "back": "it's not so bad (here)",
+   "example": "Hace frío fuera, pero aquí dentro no se está tan mal.",
+   "exampleEn": "It's cold out, but it's not so bad in here.",
+   "practice": "Con la calefacción puesta, en el salón no se está tan mal.",
+   "practiceEn": "With the heating on, it's not so bad in the living room.",
+   "notes": "Very natural, colloquial. Impersonal *se está* = how it feels to be somewhere: *¡qué bien se está aquí!* (it's so nice here), *en verano se está de lujo en la terraza*. *Estar* (not *ser*) because it's about how a place feels right now. Ch. 11.",
+   "exAlts": [
+    [
+     "Pensaba que la oficina nueva sería horrible, pero no se está tan mal.",
+     "I thought the new office would be awful, but it's not so bad."
+    ]
+   ],
+   "prAlts": [
+    [
+     "A la sombra no se está tan mal, aunque estemos a cuarenta grados.",
+     "In the shade it's not so bad, even though it's over a hundred degrees."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 151,
+   "id": "m151-levantar-la-vista",
+   "front": "levantar la vista",
+   "back": "to look up",
+   "example": "Estaba tan metido en el móvil que ni levantó la vista cuando entré.",
+   "exampleEn": "He was so into his phone he didn't even look up when I came in.",
+   "practice": "Cuando levanté la vista del libro, ya era de noche.",
+   "practiceEn": "When I looked up from my book, it was already dark.",
+   "notes": "Common, neutral. Also *levantar la mirada / la cabeza*. Opposite: *bajar la vista* (look down, often out of shame). Related: *a simple vista* (at first glance), *perder de vista* (lose sight of), *hacer la vista gorda* (turn a blind eye). Ch. 12.",
+   "exAlts": [
+    [
+     "El camarero ni levantó la vista cuando le pedimos la cuenta.",
+     "The waiter didn't even look up when we asked for the check."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Levanta la vista del móvil un momento, que te estoy hablando.",
+     "Look up from your phone for a second, I'm talking to you."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 152,
+   "id": "m152-el-fallo",
+   "front": "el fallo",
+   "back": "mistake, flaw, failure, glitch",
+   "example": "Ha sido un fallo mío, se me olvidó mandarte el correo.",
+   "exampleEn": "That was my mistake, I forgot to send you the email.",
+   "practice": "Perdimos el partido por un fallo del portero en el último minuto.",
+   "practiceEn": "We lost the game because of a goalkeeper mistake in the last minute.",
+   "notes": "Very common, neutral. Verb: *fallar* (to fail, let down: *me has fallado*; to miss: *fallar un penalti*). *Fallo técnico* = glitch; *fallo cardíaco* = heart failure. Also legal \"ruling\" (*el fallo del juez*). Synonyms: *el error*, *la equivocación*, *el despiste* (slip of attention). Don't confuse with *falla* (Valencian Fallas; geological fault). Ch. 12.",
+   "exAlts": [
+    [
+     "La app tiene un fallo y no me deja pagar con tarjeta.",
+     "The app has a glitch and won't let me pay by card."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Fue un fallo no reservar mesa: ahora está todo lleno.",
+     "Not booking a table was a mistake: now everything's full."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 153,
+   "id": "m153-llevar-puesto",
+   "front": "llevar puesto",
+   "back": "to be wearing, have on",
+   "example": "¿Qué llevaba puesto el ladrón? — Una sudadera negra y una gorra.",
+   "exampleEn": "What was the thief wearing? — A black hoodie and a cap.",
+   "practice": "Llevaba puesto el abrigo dentro del bar porque hacía un frío horrible.",
+   "practiceEn": "I had my coat on inside the bar because it was freezing.",
+   "notes": "Very common. Often just *llevar* (*lleva gafas*). *Puesto* = past participle of *poner* (irregular). *Ponerse* = put on; *quitarse* = take off; *tener puesto* also works. *Puesto* agrees: *las botas que llevaba puestas*. Noun *el puesto* = job/post or market stall. Ch. 12.",
+   "exAlts": [
+    [
+     "No me di cuenta de que llevaba puesta la camiseta del revés hasta mediodía.",
+     "I didn't realize I had my T-shirt on inside out until noon."
+    ]
+   ],
+   "prAlts": [
+    [
+     "¿Llevas puestas las gafas de leer o las de lejos?",
+     "Do you have your reading glasses on or your distance ones?"
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 154,
+   "id": "m154-soltar-una-risita",
+   "front": "soltar una risita",
+   "back": "to let out a giggle",
+   "example": "Cuando vio la foto, soltó una risita y se puso rojo.",
+   "exampleEn": "When he saw the photo, he let out a giggle and went red.",
+   "practice": "Cuando el jefe se tropezó, alguien soltó una risita al fondo de la sala.",
+   "practiceEn": "When the boss tripped, someone let out a giggle at the back of the room.",
+   "notes": "Common, neutral. *Soltar* (stem-changing o>ue: *suelto, suelta*) = to let go, let slip: *soltar un taco* (swear), *soltar una carcajada* (burst out laughing), *soltar una bomba* (drop a bombshell), *¡suéltalo ya!* (spit it out). *Risita* = diminutive of *risa*; *tener la risa floja* = to have the giggles. Ch. 12.",
+   "exAlts": [
+    [
+     "No pude evitar soltar una risita al ver su peinado nuevo.",
+     "I couldn't help letting out a giggle when I saw his new haircut."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina soltó una risita nerviosa antes de contármelo.",
+     "Cristina let out a nervous giggle before telling me."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 155,
+   "id": "m155-y-esto-que",
+   "front": "¿y esto, qué?",
+   "back": "and what's this (supposed to be)?",
+   "example": "¿Y esto, qué? ¿Quién ha dejado los platos sin fregar?",
+   "exampleEn": "And what's this? Who left the dishes unwashed?",
+   "practice": "¿Y esto, qué? ¿Desde cuándo tenemos una tele nueva?",
+   "practiceEn": "And what's this? Since when do we have a new TV?",
+   "notes": "Very colloquial, usually annoyed or demanding an explanation. Variants: *¿y esto qué es?*, *¿qué es esto?*, *¿y eso?* (how come? / why's that? — super common neutral follow-up). Ch. 12.",
+   "exAlts": [
+    [
+     "¿Y esto, qué? Te pedí una ensalada y me traes una hamburguesa.",
+     "And what's this supposed to be? I asked for a salad and you bring me a burger."
+    ]
+   ],
+   "prAlts": [
+    [
+     "¿Y esto, qué? ¿Una multa de aparcamiento a mi nombre?",
+     "And what's this? A parking ticket in my name?"
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 156,
+   "id": "m156-malgastar",
+   "front": "malgastar",
+   "back": "to waste, squander",
+   "example": "No malgastes el tiempo discutiendo con él, no va a cambiar de opinión.",
+   "exampleEn": "Don't waste your time arguing with him, he won't change his mind.",
+   "practice": "No quiero malgastar el sábado entero limpiando.",
+   "practiceEn": "I don't want to waste my whole Saturday cleaning.",
+   "notes": "Common, neutral-ish. Everyday: *perder el tiempo*, *tirar el dinero*, *derrochar* (splurge). *Mal* + *gastar*; *gastar* = spend / wear out (*zapatos gastados*). Related: *el despilfarro*, *el derroche*. Opposite: *aprovechar*, *ahorrar*. Ch. 12.",
+   "exAlts": [
+    [
+     "Malgastó toda la herencia en coches y viajes.",
+     "He squandered his whole inheritance on cars and trips."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cierra el grifo mientras te lavas los dientes, no malgastes agua.",
+     "Turn off the tap while you brush your teeth, don't waste water."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 157,
+   "id": "m157-estar-en-el-pellejo-de-alguien",
+   "front": "estar en el pellejo de alguien",
+   "back": "to be in someone's shoes",
+   "example": "No me gustaría estar en su pellejo cuando se entere su mujer.",
+   "exampleEn": "I wouldn't want to be in his shoes when his wife finds out.",
+   "practice": "Si estuvieras en mi pellejo, harías lo mismo.",
+   "practiceEn": "If you were in my shoes, you'd do the same.",
+   "notes": "Common, colloquial. Neutral: *ponerse en el lugar de alguien*, *en su lugar*. *El pellejo* = hide, skin (of animal; casually of people). *Jugarse el pellejo* = risk your neck; *salvar el pellejo* = save your skin. Ch. 12.",
+   "exAlts": [
+    [
+     "No me gustaría estar en el pellejo del árbitro después de ese penalti.",
+     "I wouldn't want to be in the referee's shoes after that penalty."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Intenta ponerte en su pellejo antes de juzgarla.",
+     "Try to put yourself in her shoes before you judge her."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 158,
+   "id": "m158-no-apartar-la-mirada-los-ojos-de",
+   "front": "no apartar la mirada / los ojos de",
+   "back": "to not take your eyes off",
+   "example": "El perro no apartaba la mirada de mi bocadillo.",
+   "exampleEn": "The dog wouldn't take its eyes off my sandwich.",
+   "practice": "Durante toda la cena, el niño no apartó la mirada de la tarta.",
+   "practiceEn": "During the whole dinner, the kid didn't take his eyes off the cake.",
+   "notes": "Common, neutral. *Apartar* = move aside, push away (*apártate* = move out of the way; *apartar un plato* = set aside). Related: *aparte* (apart, besides), *el apartado* (section). Synonyms: *no quitar ojo a*, *no quitarle la vista de encima*. Ch. 12.",
+   "exAlts": [
+    [
+     "No apartes los ojos de la carretera, que hay mucha niebla.",
+     "Don't take your eyes off the road, it's really foggy."
+    ]
+   ],
+   "prAlts": [
+    [
+     "En la entrevista intenté no apartar la mirada de la entrevistadora.",
+     "In the interview I tried not to look away from the interviewer."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 159,
+   "id": "m159-quejica",
+   "front": "quejica",
+   "back": "whiner, complainer",
+   "example": "No seas quejica, que solo hemos andado diez minutos.",
+   "exampleEn": "Don't be such a whiner, we've only walked ten minutes.",
+   "practice": "Mi hermano es un quejica: si hace calor, se queja, y si hace frío, también.",
+   "practiceEn": "My brother is such a whiner: if it's hot, he moans, and if it's cold, he moans too.",
+   "notes": "Very common, colloquial, very Spain. Same form for both genders (*un/una quejica*). From *quejarse (de)* = to complain; *la queja* = complaint. Similar: *llorica / llorón* (crybaby), *protestón*. Ch. 12.",
+   "exAlts": [
+    [
+     "Vale, soy un poco quejica cuando estoy enfermo, lo reconozco.",
+     "Okay, I'm a bit of a whiner when I'm sick, I admit it."
+    ]
+   ],
+   "prAlts": [
+    [
+     "No le hagas caso, es una quejica, pero en el fondo está encantada.",
+     "Don't mind her, she's a complainer, but deep down she loves it."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 160,
+   "id": "m160-agotador-a",
+   "front": "agotador/a",
+   "back": "exhausting",
+   "example": "Ha sido una semana agotadora, solo quiero dormir.",
+   "exampleEn": "It's been an exhausting week, I just want to sleep.",
+   "practice": "Mudarnos con un perro y sin ascensor fue agotador.",
+   "practiceEn": "Moving with a dog and no elevator was exhausting.",
+   "notes": "Very common, neutral. Verb: *agotar* (exhaust; run out: *se han agotado las entradas* = sold out). *Agotado/a* = exhausted (person) / sold out. Casual synonyms: *estar hecho polvo / reventado / molido*. Opposite: *relajante*. Ch. 12.",
+   "exAlts": [
+    [
+     "Tener que dar explicaciones todo el rato es agotador.",
+     "Having to explain yourself all the time is exhausting."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El entrenamiento de pierna de hoy ha sido agotador.",
+     "Today's leg workout was exhausting."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 161,
+   "id": "m161-por-culpa-de",
+   "front": "por culpa de",
+   "back": "because of (something bad), due to",
+   "example": "Llegamos tarde por culpa del tráfico.",
+   "exampleEn": "We were late because of the traffic.",
+   "practice": "Por culpa de la lluvia, se suspendió el concierto.",
+   "practiceEn": "The concert was called off because of the rain.",
+   "notes": "Super common, neutral. Only for negative causes; positive = *gracias a*. *La culpa* = blame, fault: *tener la culpa*, *echar la culpa a alguien*, *¡no es culpa mía!*. Adjective: *culpable*; verb: *culpar*. Ch. 12.",
+   "exAlts": [
+    [
+     "No pegué ojo por culpa del vecino y su música.",
+     "I didn't sleep a wink because of my neighbor and his music."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Por culpa tuya hemos perdido el tren.",
+     "We missed the train because of you."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 162,
+   "id": "m162-con-los-ojos-como-platos",
+   "front": "con los ojos como platos",
+   "back": "wide-eyed, with eyes like saucers",
+   "example": "Los niños miraban la tarta con los ojos como platos.",
+   "exampleEn": "The kids stared at the cake wide-eyed.",
+   "practice": "Me quedé con los ojos como platos cuando vi el precio del alquiler.",
+   "practiceEn": "My eyes nearly popped out of my head when I saw the rent.",
+   "notes": "Common, colloquial, vivid. Also *quedarse con los ojos como platos* (to be stunned). Related: *abrir los ojos* (wake up to reality), *en un abrir y cerrar de ojos* (in the blink of an eye), *no pegar ojo* (not sleep a wink). Ch. 12.",
+   "exAlts": [
+    [
+     "Duqui me miraba con los ojos como platos mientras cortaba el jamón.",
+     "Duqui watched me wide-eyed while I sliced the ham."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cuando le dije que me mudaba a España, mi madre se quedó con los ojos como platos.",
+     "When I told my mom I was moving to Spain, she was stunned."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 163,
+   "id": "m163-devanarse-los-sesos",
+   "front": "devanarse los sesos",
+   "back": "to rack your brain",
+   "example": "Me devané los sesos toda la tarde y no encontré la solución.",
+   "exampleEn": "I racked my brain all afternoon and couldn't find the answer.",
+   "practice": "Llevo una hora devanándome los sesos con este crucigrama.",
+   "practiceEn": "I've been racking my brain over this crossword for an hour.",
+   "notes": "Common, colloquial. Very Spain alternative: *comerse el coco / la cabeza* (overthink, obsess). Also *romperse la cabeza*. *Los sesos* = brains (also as food). *Devanar* = to wind (thread) — not used otherwise. Ch. 12.",
+   "exAlts": [
+    [
+     "No te devanes los sesos, pregúntale directamente qué quiere.",
+     "Don't rack your brain, just ask her straight out what she wants."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Nos devanamos los sesos buscando un regalo para su cumpleaños.",
+     "We racked our brains trying to find a birthday present for her."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 164,
+   "id": "m164-para-colmo",
+   "front": "para colmo",
+   "back": "to top it all off, on top of that",
+   "example": "Perdí el tren, empezó a llover y, para colmo, me dejé el paraguas en casa.",
+   "exampleEn": "I missed the train, it started raining and, to top it all off, I'd left my umbrella at home.",
+   "practice": "El hotel estaba sucio, el wifi no iba y, para colmo, nos cobraron de más.",
+   "practiceEn": "The hotel was dirty, the wifi didn't work and, to top it all off, they overcharged us.",
+   "notes": "Very common, neutral. *El colmo* = the last straw, the limit: *¡esto es el colmo!* (this is the limit!), *el colmo de la mala suerte*. Classic joke format: *¿Cuál es el colmo de un...?*. Synonyms: *encima*, *por si fuera poco*, *y lo que es peor*. Ch. 12.",
+   "exAlts": [
+    [
+     "Llegó tarde y, para colmo, se olvidó las entradas.",
+     "He showed up late and, on top of that, forgot the tickets."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me duele la espalda y, para colmo, hoy toca pierna en el gimnasio.",
+     "My back hurts and, to top it all off, it's leg day at the gym."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 165,
+   "id": "m165-a-cien",
+   "front": "a cien",
+   "back": "racing, wound up, at full throttle",
+   "example": "Después del café tengo el corazón a cien. / Hoy en el trabajo voy a cien.",
+   "exampleEn": "After that coffee my heart is racing. / I'm going full throttle at work today.",
+   "practice": "Con tanto trabajo antes de Navidad, voy a cien todo el día.",
+   "practiceEn": "With all the work before Christmas, I'm going full throttle all day.",
+   "notes": "Very common, colloquial (Spain). Also \"really turned on\" in a sexual sense (*ponerse a cien*), so context matters. Similar: *ir a tope*, *estar acelerado*, *ir a mil*. Ch. 12.",
+   "exAlts": [
+    [
+     "Tenía el corazón a cien antes de la entrevista.",
+     "My heart was racing before the interview."
+    ]
+   ],
+   "prAlts": [
+    [
+     "No le hables ahora, que está a cien con lo del coche.",
+     "Don't talk to him now, he's all wound up about the car thing."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 166,
+   "id": "m166-magullado-a",
+   "front": "magullado/a",
+   "back": "bruised, banged up",
+   "example": "Me caí de la bici y tengo todo el brazo magullado.",
+   "exampleEn": "I fell off my bike and my whole arm is banged up.",
+   "practice": "Después del partido de rugby tenía las piernas magulladas.",
+   "practiceEn": "After the rugby game my legs were all banged up.",
+   "notes": "Common, neutral. Verb: *magullar*; noun: *la magulladura* (bruise/scrape). Everyday for a bruise: *el moratón* (very Spain), *el cardenal*; *tener un moratón*. *Hecho polvo* = wrecked (tired). Ch. 12.",
+   "exAlts": [
+    [
+     "Las manzanas venían magulladas, así que las devolví.",
+     "The apples came bruised, so I took them back."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Salió del accidente magullado, pero sin nada roto.",
+     "He came out of the accident bruised, but with nothing broken."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 167,
+   "id": "m167-dar-patadas-a-algo",
+   "front": "dar patadas (a algo)",
+   "back": "to kick (something)",
+   "example": "Estaba tan enfadado que se puso a dar patadas a la puerta.",
+   "exampleEn": "He was so angry he started kicking the door.",
+   "practice": "Los niños del vecino se pasan la tarde dando patadas a un balón contra mi pared.",
+   "practiceEn": "The neighbor's kids spend all afternoon kicking a ball against my wall.",
+   "notes": "Very common, neutral. *La patada* = kick; *dar una patada* (one kick). Same *dar* + noun pattern: *dar un portazo* (slam the door), *dar un golpe* (hit), *dar un puñetazo* (punch), *dar una bofetada* (slap). Expressions: *a patadas* (loads, colloquial: *hay comida a patadas*), *me da cien patadas* (I can't stand it/him), *echar a alguien a patadas* (kick someone out). Verb alternative: *patear*. Ch. 11.",
+   "exAlts": [
+    [
+     "Le di una patada a la máquina de café y por fin soltó el vaso.",
+     "I kicked the coffee machine and it finally let go of the cup."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Duerme fatal: se pasa la noche dando patadas.",
+     "He sleeps terribly: he spends the whole night kicking."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 168,
+   "id": "m168-derrumbarse",
+   "front": "derrumbarse",
+   "back": "to collapse, cave in; to break down (emotionally); to flop down",
+   "example": "Cuando le dieron la noticia, se derrumbó y se puso a llorar.",
+   "exampleEn": "When they gave him the news, he broke down and started crying.",
+   "practice": "Después de entrenar, me derrumbé en el sofá y no me moví en dos horas.",
+   "practiceEn": "After training, I flopped down on the couch and didn't move for two hours.",
+   "notes": "Very common, neutral. Noun: *el derrumbe*. Uses: buildings/walls (*se derrumbó el techo*), emotions (*se derrumbó*), plans/world (*se le derrumbó todo*), flopping down (*me derrumbé en el sofá*). **vs. desplomarse:** *derrumbarse* = a structure gives way and breaks apart, and it's THE word for breaking down emotionally; *desplomarse* = drop straight down suddenly like a dead weight (from *plomo*, lead) — a person fainting/collapsing (*se desplomó en mitad de la carrera*), prices crashing (*la bolsa se desplomó*); noun *el desplome*. Rule: person collapses physically → *desplomarse*; breaks down emotionally → *derrumbarse*; building → either. Everyday: *venirse abajo*, *caerse redondo* (keel over), *hundirse*. Ch. 12.",
+   "exAlts": [
+    [
+     "Con tanta lluvia, se derrumbó parte del muro del jardín.",
+     "With all the rain, part of the garden wall caved in."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Aguantó todo el funeral, pero en el coche se derrumbó.",
+     "She held it together through the whole funeral, but in the car she broke down."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 169,
+   "id": "m169-la-guantera",
+   "front": "la guantera",
+   "back": "glove compartment",
+   "example": "Los papeles del coche están en la guantera.",
+   "exampleEn": "The car papers are in the glove compartment.",
+   "practice": "Siempre llevo unas gafas de sol de repuesto en la guantera.",
+   "practiceEn": "I always keep a spare pair of sunglasses in the glove compartment.",
+   "notes": "Very common, neutral. From *el guante* (glove). Other car words: *el maletero* (trunk), *el salpicadero* (dashboard), *el volante* (steering wheel), *el retrovisor* (rearview mirror), *el capó* (hood), *el parabrisas* (windshield). Ch. 12.",
+   "exAlts": [
+    [
+     "Mira en la guantera, creo que ahí está el ticket del parking.",
+     "Look in the glove compartment, I think the parking ticket is in there."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La guantera está tan llena de papeles que ya no cierra.",
+     "The glove box is so full of papers it won't close anymore."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 170,
+   "id": "m170-arrastrarse",
+   "front": "arrastrarse",
+   "back": "to drag yourself, crawl; to grovel",
+   "example": "Llegué a casa arrastrándome después del partido. / No te arrastres por él, no se lo merece.",
+   "exampleEn": "I dragged myself home after the game. / Don't grovel for him, he doesn't deserve it.",
+   "practice": "El perro se arrastró por debajo de la valla para escaparse.",
+   "practiceEn": "The dog crawled under the fence to escape.",
+   "notes": "Common, neutral. Non-reflexive *arrastrar* = to drag (something): *arrastrar la maleta*; *arrastrar los pies* (shuffle). Related: *el rastro* (trace, trail; Madrid's flea market El Rastro), *rastrero* (despicable, groveling). *Llevar a alguien a rastras* = drag someone along. Synonyms: *gatear* (crawl on all fours), *humillarse* (grovel). Ch. 12.",
+   "exAlts": [
+    [
+     "Después de la cena de empresa, la gente se arrastraba hacia el metro.",
+     "After the work dinner, people were dragging themselves to the subway."
+    ]
+   ],
+   "prAlts": [
+    [
+     "No pienso arrastrarme para que me devuelva el favor.",
+     "I'm not going to grovel to get him to return the favor."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 171,
+   "id": "m171-lo-que-haga-falta",
+   "front": "lo que haga falta",
+   "back": "whatever it takes; as long as necessary",
+   "example": "Haré lo que haga falta para sacar el título este año.",
+   "exampleEn": "I'll do whatever it takes to get the degree this year.",
+   "practice": "Quédate en casa lo que haga falta hasta que te recuperes.",
+   "practiceEn": "Stay home as long as you need until you get better.",
+   "notes": "Super common, neutral. *Hacer falta* = to be needed (*hace falta paciencia*, *no hace falta* = no need). Subjunctive *haga* because it's open/unknown. Variants: *el tiempo que haga falta*, *cuanto haga falta*. Synonyms: *lo que sea*, *cueste lo que cueste* (whatever it costs). Ch. 12.",
+   "exAlts": [
+    [
+     "Haremos lo que haga falta para que el perro se ponga bien.",
+     "We'll do whatever it takes to get the dog better."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Pide lo que haga falta, que invito yo.",
+     "Order whatever you want, it's on me."
+    ]
+   ],
+   "deck": "fight-club"
+  },
+  {
+   "n": 172,
+   "id": "m172-que-si-que-message",
+   "front": "que si... / que + message",
+   "back": "(asking) if... / (I said / he says) that... — reported speech",
+   "example": "Mi madre al teléfono: «¿Venís a cenar?» → Yo a Cristina: «Que si vamos a cenar.» / ¿Qué? — ¡Que vengas!",
+   "exampleEn": "My mom on the phone: \"Are you coming for dinner?\" → Me to Cristina: \"She's asking if we're coming for dinner.\" / What? — I said come here!",
+   "practice": "Te ha llamado tu hermano, que si puedes ayudarle con la mudanza el sábado.",
+   "practiceEn": "Your brother called, he's asking if you can help him move on Saturday.",
+   "notes": "Extremely common in fast speech, colloquial; key for listening. Starting a sentence with *que* = repeating or passing on a message, dropping *dice / pregunta*. Yes/no question → *que si* + verb (*que si lo conozco*); wh- question → *que* + question word (*que dónde están las llaves*); order or request → *que* + subjunctive (*que vengas*, *que te calles*); statement → *que* + indicative (*que ya llega*). Full forms: *me preguntó (que) si lo conocía*, *dice que ya llega*. Ch. 12 (*Que si lo conozco*).",
+   "exAlts": [
+    [
+     "¿Qué dice Cristina? — Que ya está saliendo del trabajo.",
+     "What's Cristina saying? — That she's leaving work now."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El vecino ha preguntado que si el perro es tuyo.",
+     "The neighbor asked if the dog is yours."
+    ]
+   ],
+   "deck": "fight-club"
   }
  ]
 }

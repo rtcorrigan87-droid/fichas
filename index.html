@@ -147,6 +147,9 @@ function words(){
 }
 function wordById(id){return words().find(w=>w.id===id)}
 function weeks(){return [...BUILTIN_WEEKS.filter(w=>!deleted.includes(w.id)),...userWeeks]}
+// Book decks (e.g. Fight Club) come from words.json: "decks":[{id,name}] + each word's "deck" field. New words with that tag join automatically.
+function bookDecks(){const ws=words();const list=synced.decks||[...new Set(ws.map(w=>w.deck).filter(Boolean))].map(id=>({id,name:id==='fight-club'?'Fight Club':id}));return list.map(d=>({id:'libro-'+d.id,name:d.name,book:true,words:ws.filter(w=>w.deck===d.id).map(w=>w.id)})).filter(d=>d.words.length)}
+function allDecks(){return [...weeks(),...bookDecks()]}
 function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
 
 // ===== helpers =====
@@ -187,7 +190,7 @@ function applySync(data){
   userWords=userWords.filter(w=>!ids.has(w.id));
   const changed=!!synced.version&&synced.version!==data.version;
   if(changed){pick={};S.set('pick',pick)}
-  synced={version:data.version||'',at:Date.now(),words:merged};
+  synced={version:data.version||'',at:Date.now(),words:merged,decks:Array.isArray(data.decks)?data.decks:[]};
   S.set('synced',synced);S.set('userWords',userWords);S.set('srs',srs);S.set('userWeeks',userWeeks);S.set('deleted',deleted);
   return changed;
 }
@@ -299,6 +302,9 @@ function home(){
      <div class="row"><h2 style="flex:1">Repaso diario</h2>${d.total?`<span class="badge">${d.total}</span>`:''}</div>
      <p>${d.total?`${d.due.length} para repasar · ${d.newLeft} nuevas hoy`:'¡Todo al día! Vuelve mañana.'}</p>
    </button>
+   ${bookDecks().map(w=>{
+      const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
+      return `<div class="section">${esc(w.name)}</div><button class="tile" data-week="${w.id}"><h2>📖 ${esc(w.name)}</h2><p>${w.words.length} palabras · ${w.words.length*2} fichas${known?` · ${known} marcadas «lo sé»`:''}</p></button>`}).join('')}
    <div class="section">Mazos semanales</div>
    ${weeks().slice().reverse().map(w=>{
       const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
@@ -361,7 +367,7 @@ function weekCards(week,st){
   return cards;
 }
 function weekView(){
-  const week=weeks().find(w=>w.id===view.id);if(!week)return go('home');
+  const week=allDecks().find(w=>w.id===view.id);if(!week)return go('home');
   const st=weekState(week.id);const cards=weekCards(week,st);
   if(st.pos>=cards.length) st.pos=Math.max(0,cards.length-1);
   const c=cards[st.pos];
@@ -386,7 +392,7 @@ function weekView(){
     </div></div>`;
 }
 function weekAct(a){
-  const week=weeks().find(w=>w.id===view.id);const st=weekState(week.id);const cards=weekCards(week,st);const c=cards[st.pos];
+  const week=allDecks().find(w=>w.id===view.id);const st=weekState(week.id);const cards=weekCards(week,st);const c=cards[st.pos];
   if(a==='es'||a==='en'){st.enFirst=a==='en';view.flipped=false}
   if(a==='next'&&st.pos<cards.length-1){st.pos++;view.flipped=false}
   if(a==='prev'&&st.pos>0){st.pos--;view.flipped=false}
@@ -519,7 +525,7 @@ function settingsView(){
     <button class="btn small" id="doimp" style="display:none;margin-top:8px">Restaurar ahora</button>
     <div class="section">Borrar un mazo semanal</div>
     <div class="list">${weeks().map(w=>`<div class="li"><div class="t"><b>${esc(w.name)}</b></div><button class="btn small ghost" data-delweek="${w.id}">Borrar</button></div>`).join('')}</div>
-    <p class="muted" style="font-size:13px;margin-top:20px">Versión 2 · ${words().length} palabras${synced.version?' · frases del '+fmtDate(synced.version):''}</p>`;
+    <p class="muted" style="font-size:13px;margin-top:20px">Versión 2.1 · ${words().length} palabras${synced.version?' · frases del '+fmtDate(synced.version):''}</p>`;
   const save=()=>{settings.newPerDay=Math.max(0,parseInt(document.getElementById('npd').value)||0);settings.reverse=document.getElementById('rev').checked;S.set('settings',settings);sess=null};
   document.getElementById('npd').onchange=save;document.getElementById('rev').onchange=save;
   document.getElementById('exp').onclick=async()=>{
