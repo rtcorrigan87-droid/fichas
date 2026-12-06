@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03",
- "updated": "2026-12-03",
+ "version": "2026-12-06",
+ "updated": "2026-12-06",
  "decks": [
   {
    "id": "fight-club",
@@ -9606,6 +9606,116 @@
     [
      "Tenemos sillas de sobra, que venga quien quiera.",
      "We have plenty of chairs, anyone who wants can come."
+    ]
+   ]
+  },
+  {
+   "n": 175,
+   "id": "m175-la-gotera",
+   "front": "la gotera",
+   "back": "leak (dripping from the roof or ceiling)",
+   "example": "Hay una gotera en el techo del baño y cada vez que llueve tengo que poner un cubo.",
+   "exampleEn": "There's a leak in the bathroom ceiling and every time it rains I have to put a bucket under it.",
+   "practice": "Con la tormenta de anoche nos ha salido una gotera encima del sofá.",
+   "practiceEn": "With last night's storm we've got a leak right above the sofa.",
+   "notes": "Very common, neutral, everyday. Feminine: *la gotera*, plural *las goteras*. Only for water dripping through a roof or ceiling; for a pipe, gas or a machine use *la fuga* (#176) or *pierde agua*. *El techo* = ceiling (inside); *el tejado* = roof (outside, tiles): *hay una gotera en el techo* because the drip comes from the tejado. Family: *la gota* (drop), *gotear* (to drip: *el grifo gotea*), *el goteo* (dripping), *el cuentagotas* (dropper; *a cuentagotas* = in dribs and drabs). Colloquial: *tener goteras* = to have the aches and pains of age (*ya tengo mis goteras*). False friend: not \"gutter\" (that's *el canalón*).",
+   "exAlts": [
+    [
+     "El grifo de la cocina gotea toda la noche y no me deja dormir.",
+     "The kitchen tap drips all night and won't let me sleep."
+    ],
+    [
+     "Tenemos que llamar al seguro, la gotera ya ha manchado toda la pared.",
+     "We need to call the insurance, the leak has already stained the whole wall."
+    ],
+    [
+     "Desde que arreglaron el tejado no ha vuelto a salir ninguna gotera.",
+     "Since they fixed the roof, no leak has come back."
+    ],
+    [
+     "El piso es barato, pero tiene goteras por todas partes.",
+     "The flat is cheap, but it has leaks everywhere."
+    ],
+    [
+     "Mi abuelo dice que con la edad ya tiene sus goteras.",
+     "My grandad says that with age he's got his aches and pains now."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Si no arreglamos esa gotera antes del invierno, se nos va a caer el techo.",
+     "If we don't fix that leak before winter, the ceiling's going to fall in on us."
+    ],
+    [
+     "Duqui se asustó con el ruido de la gotera cayendo en el cubo.",
+     "Duqui got scared by the sound of the drip falling into the bucket."
+    ],
+    [
+     "El casero dice que la gotera es culpa del vecino de arriba.",
+     "The landlord says the leak is the upstairs neighbor's fault."
+    ],
+    [
+     "Pon una toalla debajo de la gotera mientras llamo al fontanero.",
+     "Put a towel under the leak while I call the plumber."
+    ],
+    [
+     "Me di cuenta de la gotera porque la alfombra estaba empapada.",
+     "I noticed the leak because the rug was soaking wet."
+    ]
+   ]
+  },
+  {
+   "n": 176,
+   "id": "m176-la-fuga",
+   "front": "la fuga",
+   "back": "leak (of water or gas from a pipe); escape",
+   "example": "Huele a gas en la cocina; creo que hay una fuga, abre las ventanas.",
+   "exampleEn": "It smells of gas in the kitchen; I think there's a leak, open the windows.",
+   "practice": "El fontanero tardó dos horas en encontrar la fuga de agua detrás de la bañera.",
+   "practiceEn": "The plumber took two hours to find the water leak behind the bathtub.",
+   "notes": "Common, neutral. Feminine: *la fuga*. *Una fuga de agua / de gas* = water/gas escaping from a pipe or appliance. For a drip from the roof or ceiling say *la gotera* (#175). In everyday talk people often just use a verb: *la lavadora pierde agua*, *el grifo gotea*, *se sale el agua*. Second meaning: escape (*la fuga de la cárcel*, *darse a la fuga* = to flee, in the news), *la fuga de cerebros* (brain drain). Family: *fugarse* (to run away, escape: *se fugó con el vecino* = eloped), *el/la fugitivo/a*, *fugaz* (fleeting; *estrella fugaz* = shooting star). A leak of information is *una filtración* (*filtrar* = to leak), not *fuga*.",
+   "exAlts": [
+    [
+     "La lavadora pierde agua por abajo, a lo mejor es una fuga en la goma.",
+     "The washing machine is leaking from underneath, maybe it's a leak in the rubber seal."
+    ],
+    [
+     "Los presos se dieron a la fuga durante el traslado.",
+     "The prisoners fled during the transfer."
+    ],
+    [
+     "Se fugó de casa a los dieciséis años y no volvió hasta los veinte.",
+     "He ran away from home at sixteen and didn't come back until he was twenty."
+    ],
+    [
+     "La factura del agua salió altísima por una fuga que no habíamos visto.",
+     "The water bill came out sky-high because of a leak we hadn't seen."
+    ],
+    [
+     "En España se habla mucho de la fuga de cerebros a otros países.",
+     "In Spain there's a lot of talk about the brain drain to other countries."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cierra la llave de paso, que hay una fuga debajo del fregadero.",
+     "Turn off the main valve, there's a leak under the sink."
+    ],
+    [
+     "Los bomberos desalojaron el edificio por una fuga de gas.",
+     "The firefighters evacuated the building because of a gas leak."
+    ],
+    [
+     "El conductor se dio a la fuga después de atropellar a un ciclista.",
+     "The driver fled after running over a cyclist."
+    ],
+    [
+     "Tuvimos una fuga en el radiador y el suelo del salón quedó encharcado.",
+     "We had a leak in the radiator and the living room floor ended up flooded."
+    ],
+    [
+     "Supe que había una fuga porque el contador del agua seguía girando con todo cerrado.",
+     "I knew there was a leak because the water meter kept spinning with everything turned off."
     ]
    ]
   }
