@@ -1,6 +1,6 @@
 {
- "version": "2026-12-06",
- "updated": "2026-12-06",
+ "version": "2026-12-07",
+ "updated": "2026-12-07",
  "decks": [
   {
    "id": "fight-club",
@@ -9991,6 +9991,831 @@
     [
      "Dejamos a Duqui con un familiar cuando nos vamos de vacaciones.",
      "We leave Duqui with a relative when we go on vacation."
+    ]
+   ]
+  },
+  {
+   "n": 182,
+   "id": "m182-por-cierto",
+   "front": "por cierto",
+   "back": "by the way",
+   "example": "Por cierto, ¿has visto que han abierto un bar nuevo en la esquina?",
+   "exampleEn": "By the way, have you seen they've opened a new bar on the corner?",
+   "practice": "Me lo pasé genial en la cena. Por cierto, tu hermana es majísima.",
+   "practiceEn": "I had a great time at dinner. Oh, and your sister is really lovely.",
+   "notes": "Very common, neutral, everyday. Drops in a new topic or a side comment, often totally unrelated to what came before. **vs. *a todo esto* (#183):** *por cierto* = 'by the way', can come out of nowhere; *a todo esto* = 'which reminds me / come to think of it' (linked to what's being said or happening), or 'meanwhile' in a story. False friend trap: *por cierto* never means 'certainly' (that's *por supuesto* / *claro*). *Cierto/a* = true (*es cierto* = it's true; *lo cierto es que...* = the truth is...); before a noun = a certain (*cierto día*, *en cierto modo* = in a way). Synonyms: *oye*, *ah, otra cosa*, *a propósito* (a bit more formal), *cambiando de tema* (changing the subject).",
+   "exAlts": [
+    [
+     "Por cierto, mañana no puedo ir al gimnasio, tengo médico.",
+     "By the way, I can't make it to the gym tomorrow, I've got a doctor's appointment."
+    ],
+    [
+     "¡Qué buena pinta tiene la paella! Por cierto, ¿dónde has dejado las llaves?",
+     "That paella looks great! By the way, where did you leave the keys?"
+    ],
+    [
+     "Por cierto, te debo diez euros de la otra noche.",
+     "By the way, I owe you ten euros from the other night."
+    ],
+    [
+     "Se me olvidaba: por cierto, ha llamado tu madre.",
+     "I almost forgot: by the way, your mom called."
+    ],
+    [
+     "Por cierto, ¿al final cómo te fue la entrevista?",
+     "By the way, how did the interview go in the end?"
+    ]
+   ],
+   "prAlts": [
+    [
+     "Gracias por el regalo. Por cierto, ¿dónde lo compraste?",
+     "Thanks for the present. Oh, where did you buy it, by the way?"
+    ],
+    [
+     "Por cierto, el viernes cierran el gimnasio por obras.",
+     "Oh, and the gym is closed on Friday for renovations."
+    ],
+    [
+     "Hablamos luego. Por cierto, dale un beso a Cristina de mi parte.",
+     "Talk later. Oh, and give Cristina a kiss from me."
+    ],
+    [
+     "Por cierto, ¿quién se ha comido mi yogur?",
+     "Speaking of which, who ate my yogurt?"
+    ],
+    [
+     "Ya he sacado a Duqui. Por cierto, se ha vuelto a revolcar en el barro.",
+     "I've already taken Duqui out. Oh, and he's rolled in the mud again."
+    ]
+   ]
+  },
+  {
+   "n": 183,
+   "id": "m183-a-todo-esto",
+   "front": "a todo esto",
+   "back": "which reminds me, come to think of it; meanwhile (while all this was happening)",
+   "example": "A todo esto, ¿al final quién trae la tarta el sábado?",
+   "exampleEn": "Which reminds me, who's bringing the cake on Saturday in the end?",
+   "practice": "Y yo discutiendo con el camarero y, a todo esto, el perro comiéndose mi bocadillo.",
+   "practiceEn": "And there I was arguing with the waiter and, meanwhile, the dog was eating my sandwich.",
+   "notes": "Very common in Spain, colloquial-neutral. Two uses: 1) 'which reminds me / come to think of it / speaking of which', bringing up something the current topic or situation made you think of (*a todo esto, ¿pagaste la luz?*); 2) 'meanwhile, while all this was going on', in storytelling (*y a todo esto, el tren se fue*). **vs. *por cierto* (#182):** they overlap a lot as 'by the way', but *por cierto* can come totally out of the blue, while *a todo esto* usually links to what's happening, often with a 'hang on, now that I think of it' tone. Always *a todo esto* (not *en todo esto*). Related: *mientras tanto* (meanwhile, neutral), *hablando de...* (speaking of...), *ahora que lo pienso* (now that I think about it).",
+   "exAlts": [
+    [
+     "A todo esto, ¿has reservado ya el restaurante?",
+     "Come to think of it, have you booked the restaurant yet?"
+    ],
+    [
+     "Estábamos buscando aparcamiento y, a todo esto, la película ya había empezado.",
+     "We were looking for parking and, meanwhile, the movie had already started."
+    ],
+    [
+     "A todo esto, nadie me ha dicho a qué hora es la cena.",
+     "Come to think of it, nobody's told me what time dinner is."
+    ],
+    [
+     "Hablando de vacaciones... a todo esto, ¿cuándo te vas tú?",
+     "Speaking of vacations... which reminds me, when are you leaving?"
+    ],
+    [
+     "Y él venga a hablar y, a todo esto, la comida enfriándose.",
+     "And he just kept talking and, meanwhile, the food was going cold."
+    ]
+   ],
+   "prAlts": [
+    [
+     "A todo esto, ¿dónde está el mando de la tele?",
+     "Come to think of it, where's the TV remote?"
+    ],
+    [
+     "Todos gritando en la reunión y, a todo esto, el jefe sin aparecer.",
+     "Everyone was shouting in the meeting and, meanwhile, the boss still hadn't shown up."
+    ],
+    [
+     "A todo esto, ¿le has dado de comer a Duqui?",
+     "Which reminds me, have you fed Duqui?"
+    ],
+    [
+     "Nos pusimos a charlar en la terraza y, a todo esto, empezó a llover.",
+     "We got chatting on the terrace and, meanwhile, it started to rain."
+    ],
+    [
+     "A todo esto, ¿qué día viene tu prima al final?",
+     "Which reminds me, what day is your cousin coming in the end?"
+    ]
+   ]
+  },
+  {
+   "n": 184,
+   "id": "m184-en-fin",
+   "front": "en fin",
+   "back": "anyway, oh well; well (to wrap up or move on)",
+   "example": "En fin, ya es tarde, me voy a dormir.",
+   "exampleEn": "Anyway, it's late, I'm off to bed.",
+   "practice": "Se ha vuelto a romper la lavadora. En fin, qué le vamos a hacer.",
+   "practiceEn": "The washing machine's broken again. Oh well, what can you do.",
+   "notes": "Very common, neutral. Used to wrap things up, move on, or sigh in resignation (*en fin...* = oh well). Classic combo: *en fin, qué le vamos a hacer* (oh well, nothing we can do). **vs. *por fin* / *al fin*:** *por fin* = finally, at last, with relief after waiting (*¡por fin es viernes!*), the everyday one; *al fin* = at last too, a bit more literary; *al fin y al cabo* = after all, at the end of the day. *En fin* never means 'finally' in that sense. Related: *el fin* = the end (*fin de semana*, *a fin de mes*); also aim (*con el fin de* = in order to, formal). Synonyms: *bueno*, *total* (colloquial: *total, que no vino* = long story short, he didn't come), *en resumen* (more formal).",
+   "exAlts": [
+    [
+     "En fin, mañana será otro día.",
+     "Oh well, tomorrow's another day."
+    ],
+    [
+     "Discutimos un rato, nos reímos, y en fin, lo de siempre.",
+     "We argued for a bit, had a laugh, and well, the usual."
+    ],
+    [
+     "En fin, que no me apetece hablar más del tema.",
+     "Anyway, I don't feel like talking about it any more."
+    ],
+    [
+     "No me han cogido para el puesto. En fin, ya saldrá otra cosa.",
+     "They didn't pick me for the job. Oh well, something else will come up."
+    ],
+    [
+     "En fin, os dejo, que tengo que sacar al perro.",
+     "Anyway, I'll leave you to it, I have to take the dog out."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Perdimos el último tren. En fin, cogimos un taxi.",
+     "We missed the last train. Oh well, we got a cab."
+    ],
+    [
+     "En fin, ¿pedimos algo de cenar o qué?",
+     "Anyway, shall we order something for dinner or what?"
+    ],
+    [
+     "Me ha vuelto a dejar plantado. En fin, ya estoy acostumbrado.",
+     "He stood me up again. Oh well, I'm used to it by now."
+    ],
+    [
+     "Hemos hablado de todo un poco: trabajo, familia... en fin, de la vida.",
+     "We talked about a bit of everything: work, family... life, basically."
+    ],
+    [
+     "En fin, no te entretengo más, que tendrás cosas que hacer.",
+     "Anyway, I won't keep you any longer, you must have things to do."
+    ]
+   ]
+  },
+  {
+   "n": 185,
+   "id": "m185-o-lo-que-sea",
+   "front": "o lo que sea",
+   "back": "or whatever",
+   "example": "Tráete algo de beber, vino, cerveza o lo que sea.",
+   "exampleEn": "Bring something to drink, wine, beer or whatever.",
+   "practice": "Si te aburres, ponte una serie o lo que sea, pero deja de mirarme.",
+   "practiceEn": "If you're bored, put on a show or something, but stop staring at me.",
+   "notes": "Very common, casual. Tacked onto a list or example to keep it vague. Subjunctive *sea* because it's open-ended. On its own, *lo que sea* = anything / whatever (*pide lo que sea* = order anything), and with a shrug = whatever, I don't care. Variants: *o algo así* (or something like that), *o yo qué sé* (or I dunno, very casual), *o lo que te dé la gana* (or whatever you damn well want, a bit rude). Same pattern: *cuando sea* (whenever), *donde sea* (wherever), *como sea* (somehow, any way: *como sea, pero hazlo*), *quien sea* (whoever). Compare *lo que haga falta* (#171).",
+   "exAlts": [
+    [
+     "Llámame, mándame un mensaje o lo que sea, pero dime algo.",
+     "Call me, send me a text or whatever, but let me know."
+    ],
+    [
+     "Ponte unos vaqueros o lo que sea, no es una cena elegante.",
+     "Put on some jeans or whatever, it's not a fancy dinner."
+    ],
+    [
+     "Necesito un cargador, un cable USB o lo que sea.",
+     "I need a charger, a USB cable or whatever."
+    ],
+    [
+     "Podemos ir al cine, a tomar algo o lo que sea, tú decides.",
+     "We can go to the movies, for a drink or whatever, you decide."
+    ],
+    [
+     "Dile que estás malo o lo que sea, pero no vayas.",
+     "Tell him you're sick or whatever, but don't go."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Después del gimnasio me tomo un batido, una pieza de fruta o lo que sea.",
+     "After the gym I have a shake, a piece of fruit or whatever."
+    ],
+    [
+     "Compra pan, tomates o lo que sea para hacer unos bocadillos.",
+     "Buy bread, tomatoes or whatever to make some sandwiches."
+    ],
+    [
+     "Escríbelo en un papel, en el móvil o lo que sea, pero no se te olvide.",
+     "Write it on a piece of paper, on your phone or whatever, but don't forget."
+    ],
+    [
+     "Si llueve, nos quedamos en casa jugando a las cartas o lo que sea.",
+     "If it rains, we'll stay home playing cards or something."
+    ],
+    [
+     "—¿Qué quieres de cena? —Lo que sea, me da igual.",
+     "\"What do you want for dinner?\" \"Whatever, I don't mind.\""
+    ]
+   ]
+  },
+  {
+   "n": 186,
+   "id": "m186-y-tal",
+   "front": "y tal",
+   "back": "and stuff, and all that, and so on",
+   "example": "Fuimos a la playa, comimos marisco y tal, muy bien.",
+   "exampleEn": "We went to the beach, had seafood and stuff, really nice.",
+   "practice": "Me dijo que estaba muy liado con el trabajo y tal, pero yo creo que no quería venir.",
+   "practiceEn": "He told me he was really busy with work and all that, but I think he just didn't want to come.",
+   "notes": "Extremely common in Spain, very colloquial. A filler at the end of a phrase meaning 'and stuff / and so on'. Variants: *y tal y cual* (and so on and so forth), *y eso*, *y todo eso*, *y demás* (more neutral), *y tal y pascual* (jokey). Used a lot it sounds a bit teen-ish, but natives say it all the time, so it's great for listening. Don't mix up with other uses of *tal*: *¿qué tal?* (how's it going?), *tal vez* (maybe), *tal cual* (just as it is), *con tal de que* (as long as), *un tal Pedro* (some guy called Pedro).",
+   "exAlts": [
+    [
+     "Estuve en casa, viendo series y tal.",
+     "I was at home, watching shows and stuff."
+    ],
+    [
+     "Es muy maja, te ayuda con todo y tal.",
+     "She's really nice, she helps you with everything and all that."
+    ],
+    [
+     "Hay que llevar el DNI, la tarjeta sanitaria y tal.",
+     "You have to take your ID, your health card and stuff."
+    ],
+    [
+     "Hicimos una barbacoa, pusimos música y tal, y al final vino la policía.",
+     "We had a barbecue, put some music on and so on, and in the end the police showed up."
+    ],
+    [
+     "Me contó lo de su ex, que si la echaba de menos y tal.",
+     "He told me about his ex, how he missed her and all that."
+    ]
+   ],
+   "prAlts": [
+    [
+     "En el gimnasio hago pesas, un poco de cardio y tal.",
+     "At the gym I do weights, a bit of cardio and stuff."
+    ],
+    [
+     "Cristina quiere pintar el salón, cambiar las cortinas y tal.",
+     "Cristina wants to paint the living room, change the curtains and all that."
+    ],
+    [
+     "Saqué a Duqui, compré el pan y tal, y luego ya me puse a trabajar.",
+     "I took Duqui out, bought the bread and stuff, and then I got down to work."
+    ],
+    [
+     "Me dijeron que me iban a llamar y tal, pero nada.",
+     "They told me they'd call me and all that, but nothing."
+    ],
+    [
+     "Para la fiesta compramos patatas, bebida y tal.",
+     "For the party we bought chips, drinks and stuff."
+    ]
+   ]
+  },
+  {
+   "n": 187,
+   "id": "m187-tampoco-es-para-tanto",
+   "front": "tampoco es para tanto",
+   "back": "it's not that big a deal, come on, it's not that bad",
+   "example": "Vale, llegué diez minutos tarde, pero tampoco es para tanto.",
+   "exampleEn": "OK, I was ten minutes late, but it's not that big a deal.",
+   "practice": "Todo el mundo habla de esa película, pero a mí me pareció que tampoco es para tanto.",
+   "practiceEn": "Everyone's talking about that movie, but I thought it wasn't all that.",
+   "notes": "Very common, neutral-colloquial. Downplays someone's reaction (or hype). Shorter: *no es para tanto*; *tampoco* adds a 'come on, let's be honest' tone. As a question: *¿es para tanto?* (is it really that bad / that good?). Also *¡ni que fuera para tanto!* (as if it were such a big deal!). Related: *exagerar* (*¡no exageres!*), *no pasa nada* (it's fine), *no es nada del otro mundo* (nothing special), *tampoco es que* + subjunctive (*tampoco es que sea rico* = it's not like he's rich). Opposite reactions: *¡qué fuerte!*, *¡vaya tela!* (#188).",
+   "exAlts": [
+    [
+     "No llores, que tampoco es para tanto, solo es un rasguño.",
+     "Don't cry, it's not that bad, it's just a scratch."
+    ],
+    [
+     "Dicen que el restaurante es increíble, pero tampoco es para tanto.",
+     "They say the restaurant is amazing, but it's not all that."
+    ],
+    [
+     "Se enfadó muchísimo y tampoco era para tanto.",
+     "He got really angry and it wasn't that big a deal."
+    ],
+    [
+     "Tranquilo, tampoco es para tanto, mañana lo arreglamos.",
+     "Relax, it's not the end of the world, we'll sort it tomorrow."
+    ],
+    [
+     "¿Tanto drama por un vaso roto? Tampoco es para tanto.",
+     "All this drama over a broken glass? It's not that big a deal."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me he cortado un poco el dedo, pero tampoco es para tanto.",
+     "I cut my finger a bit, but it's no big deal."
+    ],
+    [
+     "Cristina dice que ronco mucho, pero tampoco es para tanto.",
+     "Cristina says I snore a lot, but it's not that bad."
+    ],
+    [
+     "El examen era difícil, pero tampoco era para tanto.",
+     "The exam was hard, but it wasn't that bad."
+    ],
+    [
+     "Hace frío, pero tampoco es para tanto, ponte una chaqueta y ya.",
+     "It's cold, but it's not that bad, just put on a jacket."
+    ],
+    [
+     "Duqui solo ha mordido un cojín, tampoco es para tanto.",
+     "Duqui only chewed a cushion, it's not the end of the world."
+    ]
+   ]
+  },
+  {
+   "n": 188,
+   "id": "m188-vaya-tela",
+   "front": "¡vaya tela!",
+   "back": "wow, unbelievable; what a piece of work; that's outrageous",
+   "example": "¿Te ha cobrado cincuenta euros por un corte de pelo? ¡Vaya tela!",
+   "exampleEn": "He charged you fifty euros for a haircut? Unbelievable!",
+   "practice": "Mi vecino ha vuelto a aparcar en mi plaza. Vaya tela con el tío.",
+   "practiceEn": "My neighbor parked in my spot again. What a piece of work.",
+   "notes": "Very common in Spain, colloquial (very Spanish, not used in Latin America). A reaction of shock, disbelief or judgment at something outrageous, cheeky or absurd. *Vaya tela con...* = what a piece of work (*vaya tela con tu jefe*). **vs. *qué lío*:** *vaya tela* is a reaction or verdict (wow, that's outrageous / unbelievable); *qué lío* is about a mess or confusion (a complicated, tangled situation: *qué lío de horarios*, *menudo lío has montado*). Something can be both. Variants: *tela* alone (*tiene tela* = it's really something, *lo de ayer fue tela*), *hay tela* (there's a lot going on), *tela marinera* (jokey: big time). Literal: *la tela* = fabric, cloth. Synonyms: *¡qué fuerte!*, *¡madre mía!*, *¡manda narices!* (stronger: *¡manda huevos!*, vulgar).",
+   "exAlts": [
+    [
+     "¡Vaya tela! Han subido el alquiler otros cien euros.",
+     "Unbelievable! They've put the rent up another hundred euros."
+    ],
+    [
+     "Lo que nos contó ayer de su familia... vaya tela.",
+     "What he told us yesterday about his family... wow."
+    ],
+    [
+     "Vaya tela con la gente que no recoge lo de su perro.",
+     "Seriously, the people who don't pick up after their dog."
+    ],
+    [
+     "¿Otra vez se ha ido sin pagar? ¡Vaya tela!",
+     "He left without paying again? That's outrageous!"
+    ],
+    [
+     "Vaya tela el tráfico de hoy, he tardado una hora en llegar.",
+     "The traffic today was unreal, it took me an hour to get here."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Le han puesto una multa por cantar en el metro. ¡Vaya tela!",
+     "They fined him for singing on the subway. Unbelievable!"
+    ],
+    [
+     "Vaya tela con tu jefe, ¿te llama a las once de la noche?",
+     "Your boss is something else, he calls you at eleven at night?"
+    ],
+    [
+     "Tres horas esperando en urgencias. Vaya tela.",
+     "Three hours waiting in the ER. Ridiculous."
+    ],
+    [
+     "¡Vaya tela! Se ha comido Duqui la tarta entera.",
+     "Oh my God! Duqui ate the whole cake."
+    ],
+    [
+     "Vaya tela lo que cuesta ahora un café en el centro.",
+     "It's outrageous what a coffee costs downtown now."
+    ]
+   ]
+  },
+  {
+   "n": 189,
+   "id": "m189-menudo-a",
+   "front": "¡menudo/a + noun!",
+   "back": "what a ...! (usually ironic or negative)",
+   "example": "¡Menudo día llevo! Se me ha roto el coche y he perdido el móvil.",
+   "exampleEn": "What a day I'm having! My car broke down and I lost my phone.",
+   "practice": "¡Menuda casa se han comprado! Tiene hasta piscina.",
+   "practiceEn": "What a house they've bought! It even has a pool.",
+   "notes": "Very common, colloquial (Spain). Emphatic, often ironic or negative, but can be admiring: *¡menudo lío!* (what a mess), *¡menudo susto!* (what a scare), *¡menuda casa!* (what a house!). Agrees with the noun: *menudo jaleo, menuda faena, menudos zapatos, menudas vistas*. Also about people: *¡menudo eres tú!* (you're a piece of work!), *menudo personaje* (quite a character). Literal adjective: *menudo/a* = small, slight (*una mujer menuda* = petite). **vs. *a menudo*:** totally different, an adverb meaning 'often' (*voy al gimnasio a menudo*). Same pattern as *¡vaya + noun!* (#190) and neutral *¡qué + noun!* (*¡qué día!*). *Menudo* is a touch stronger and more colloquial than *vaya*.",
+   "exAlts": [
+    [
+     "¡Menudo susto me has dado!",
+     "What a fright you gave me!"
+    ],
+    [
+     "¡Menuda cola hay en el súper!",
+     "What a line there is at the supermarket!"
+    ],
+    [
+     "Menudo lío has montado con las facturas.",
+     "What a mess you've made of the bills."
+    ],
+    [
+     "¡Menudas vistas tiene este piso!",
+     "What a view this apartment has!"
+    ],
+    [
+     "Menudo cabreo tenía tu padre esta mañana.",
+     "Your dad was in a real mood this morning."
+    ]
+   ],
+   "prAlts": [
+    [
+     "¡Menuda paliza me ha dado el entrenador hoy!",
+     "What a beating the trainer gave me today!"
+    ],
+    [
+     "Menuda cara tiene, me pide dinero otra vez.",
+     "What a nerve he's got, asking me for money again."
+    ],
+    [
+     "¡Menudo calor hace en este autobús!",
+     "It's so hot on this bus!"
+    ],
+    [
+     "Menuda resaca tengo, no vuelvo a beber.",
+     "What a hangover I've got, I'm never drinking again."
+    ],
+    [
+     "¡Menuda fiesta montaron los vecinos anoche!",
+     "What a party the neighbors threw last night!"
+    ]
+   ]
+  },
+  {
+   "n": 190,
+   "id": "m190-vaya-noun",
+   "front": "¡vaya + noun! (¡vaya día!)",
+   "back": "what a ...! (vaya día = what a day)",
+   "example": "¡Vaya día! No he parado desde las siete de la mañana.",
+   "exampleEn": "What a day! I haven't stopped since seven in the morning.",
+   "practice": "¡Vaya coche te has comprado! Es precioso.",
+   "practiceEn": "What a car you've bought! It's gorgeous.",
+   "notes": "Very common, neutral-colloquial. Comes from *ir* (subjunctive *vaya*) but here it's a frozen exclamation that never changes: *¡vaya día!*, *¡vaya susto!* (what a scare), *¡vaya suerte!*, *¡vaya pinta!* (what a look / that looks great), *¡vaya nochecita!*. Tone depends on context and can be ironic (*¡vaya ayuda!* = some help you are). *¡Vaya!* alone = oh no / darn / wow (*¡vaya, se me ha olvidado!*); *¡vaya, vaya!* = well, well. *¡Vaya con...!* = look at that... (*¡vaya con el niño!*). Compare *¡menudo/a!* (#189, a bit stronger and more colloquial), neutral *¡qué + noun!* (*¡qué día!*), and *¡vaya tela!* (#188). Don't confuse with *vaya* as a verb: *que te vaya bien* (hope it goes well).",
+   "exAlts": [
+    [
+     "¡Vaya suerte has tenido con el piso!",
+     "What luck you had with the apartment!"
+    ],
+    [
+     "Vaya susto me he llevado con el ruido.",
+     "That noise gave me such a fright."
+    ],
+    [
+     "¡Vaya nochecita! El bebé de los vecinos no paró de llorar.",
+     "What a night! The neighbors' baby didn't stop crying."
+    ],
+    [
+     "¡Vaya pinta tiene esa tarta!",
+     "That cake looks amazing!"
+    ],
+    [
+     "Vaya ayuda, te has pasado la mudanza mirando el móvil.",
+     "Some help you were, you spent the whole move looking at your phone."
+    ]
+   ],
+   "prAlts": [
+    [
+     "¡Vaya semana llevo en el trabajo!",
+     "What a week I'm having at work!"
+    ],
+    [
+     "Vaya frío hace hoy, ponte la bufanda.",
+     "It's freezing today, put your scarf on."
+    ],
+    [
+     "¡Vaya ojeras tienes! ¿No has dormido?",
+     "What dark circles you've got! Didn't you sleep?"
+    ],
+    [
+     "¡Vaya partido! Ganamos en el último minuto.",
+     "What a game! We won in the last minute."
+    ],
+    [
+     "¡Vaya, se me ha vuelto a olvidar la toalla del gimnasio!",
+     "Oh no, I forgot my gym towel again!"
+    ]
+   ]
+  },
+  {
+   "n": 191,
+   "id": "m191-rayarse",
+   "front": "rayarse",
+   "back": "to overthink, obsess, get stuck in your head (about something); to get scratched",
+   "example": "No te rayes, seguro que no te ha contestado porque está ocupada.",
+   "exampleEn": "Don't overthink it, I'm sure she hasn't answered because she's busy.",
+   "practice": "Me rayé toda la noche pensando en lo que me dijo mi jefe.",
+   "practiceEn": "I spent the whole night obsessing over what my boss said to me.",
+   "notes": "Very common in Spain, colloquial (started out young, now used by everyone). *Rayarse (con algo)* = go round and round in your head, worry or obsess, get paranoid. *¡No te rayes!* = don't overthink it / don't stress. *Rayar a alguien* = to do someone's head in (*me raya que siempre llegue tarde*). *Estar rayado/a* = stuck in your head, stressed, in a mood. Literal: *rayar* = to scratch (*se me ha rayado la pantalla*); *rayarse como un disco* = to repeat yourself like a broken record. **vs. *agobiarse*:** *rayarse* = overthinking, a mental loop about one thing; *agobiarse* = feeling overwhelmed, swamped, smothered by too much (*me agobio con tanto trabajo*, *me agobian las multitudes*). Overthinking a text = *rayarse*; a pile of deadlines = *agobiarse*. Synonyms: *comerse la cabeza / el coco* (#163), *darle vueltas a algo*, *comerse el tarro*. Spelling trap: *rayar* (scratch) vs *rallar* (to grate: *queso rallado*), same sound. Regular -ar.",
+   "exAlts": [
+    [
+     "Deja de rayarte, el examen te salió bien.",
+     "Stop overthinking it, your exam went fine."
+    ],
+    [
+     "Me raya un montón que no me conteste los mensajes.",
+     "It really gets to me that he doesn't answer my messages."
+    ],
+    [
+     "Estoy un poco rayado con lo del trabajo.",
+     "I'm a bit in my head about the work thing."
+    ],
+    [
+     "Se me ha rayado el móvil con las llaves.",
+     "My phone got scratched by the keys."
+    ],
+    [
+     "Ya estás otra vez rayándote con tonterías.",
+     "There you go again, obsessing over silly stuff."
+    ]
+   ],
+   "prAlts": [
+    [
+     "No te rayes por lo que diga la gente.",
+     "Don't get worked up about what people say."
+    ],
+    [
+     "Me rayé pensando que había dejado el gas encendido.",
+     "I got paranoid thinking I'd left the gas on."
+    ],
+    [
+     "Cristina se raya mucho antes de los viajes.",
+     "Cristina gets really anxious and overthinks things before trips."
+    ],
+    [
+     "Me raya que el vecino ponga la música tan alta.",
+     "It does my head in that the neighbor plays his music so loud."
+    ],
+    [
+     "Si te rayas tanto, no vas a dormir nada.",
+     "If you keep obsessing like that, you won't get any sleep."
+    ]
+   ]
+  },
+  {
+   "n": 192,
+   "id": "m192-flipar",
+   "front": "flipar",
+   "back": "to be blown away, freak out (in amazement or shock); me flipa = I love it",
+   "example": "Flipé con el concierto, fue lo mejor que he visto en años.",
+   "exampleEn": "I was blown away by the concert, it was the best thing I've seen in years.",
+   "practice": "¿Le has dicho eso a tu jefe? ¡Estoy flipando!",
+   "practiceEn": "You said that to your boss? I can't believe it!",
+   "notes": "Very common, colloquial (Spain). *Flipar (con algo)* = to be amazed or shocked. *¡Flipas!* = you'll freak / can you believe it. *Me flipa...* = I'm crazy about, I love (works like *gustar*: *me flipan las motos*). *Estoy flipando* = I can't believe it (shock or annoyance). *Flipar en colores* = to be totally blown away. *¡Tú flipas!* = you're dreaming / are you crazy? Adjectives: *flipante* (amazing, mind-blowing); *flipado/a* (someone full of themselves or delusional: *es un flipado*). From English 'flip (out)'. Synonyms: *alucinar* (*alucino*, very common too), *quedarse loco*, *molar* (#193) for liking. Regular -ar.",
+   "exAlts": [
+    [
+     "Vas a flipar cuando veas el piso nuevo.",
+     "You're going to freak out when you see the new apartment."
+    ],
+    [
+     "Me flipan las croquetas de este bar.",
+     "I'm crazy about the croquettes at this bar."
+    ],
+    [
+     "Flipé en colores cuando me dijo cuánto cobra.",
+     "I was totally blown away when he told me how much he earns."
+    ],
+    [
+     "¿Quieres que te preste mil euros? Tú flipas.",
+     "You want me to lend you a thousand euros? You're dreaming."
+    ],
+    [
+     "Es un flipado, se cree que va a ser futbolista profesional.",
+     "He's delusional, he thinks he's going to be a pro soccer player."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Flipé cuando vi el precio de la luz este mes.",
+     "I freaked out when I saw the electricity bill this month."
+    ],
+    [
+     "Me flipa entrenar por la mañana temprano.",
+     "I love working out early in the morning."
+    ],
+    [
+     "Los niños flipaban con los trucos de Duqui.",
+     "The kids were blown away by Duqui's tricks."
+    ],
+    [
+     "¡Flipas! Me han subido el sueldo.",
+     "Can you believe it! They gave me a raise."
+    ],
+    [
+     "Estoy flipando con lo que ha pasado en la reunión.",
+     "I can't believe what happened in the meeting."
+    ]
+   ]
+  },
+  {
+   "n": 193,
+   "id": "m193-molar",
+   "front": "molar",
+   "back": "to be cool; me mola = I like it, I'm into it",
+   "example": "Me mola mucho tu chaqueta, ¿dónde la has comprado?",
+   "exampleEn": "I really like your jacket, where did you buy it?",
+   "practice": "Este barrio mola, hay bares y parques por todas partes.",
+   "practiceEn": "This neighborhood is cool, there are bars and parks everywhere.",
+   "notes": "Very common, colloquial (Spain). Works like *gustar*: *me mola tu chaqueta*, *me molan estos zapatos*, *¿te mola?* (do you like it? / are you up for it?). *Mola (mucho)* = it's cool. *Mola más que...* = it's way better than. With a person, *me mola* can mean I fancy them. A bit informal and youthful, but used by most people under 50. Very Madrid: *mola mazo* (it's super cool). Adjective: *molón/molona* (cool: *unas gafas molonas*). Neutral alternatives: *gustar*, *estar guay*, *estar chulo*. Don't confuse with *moler* (to grind; *estoy molido* = I'm worn out). Regular -ar.",
+   "exAlts": [
+    [
+     "¿Te mola el plan de ir a la sierra el sábado?",
+     "Are you up for the plan to go to the mountains on Saturday?"
+    ],
+    [
+     "Mola más ir en bici que en metro.",
+     "It's way better to go by bike than by subway."
+    ],
+    [
+     "No me mola nada tener que trabajar este finde.",
+     "I'm not into having to work this weekend at all."
+    ],
+    [
+     "Me molan tus zapatillas nuevas.",
+     "I like your new sneakers."
+    ],
+    [
+     "Mola mazo este sitio, tenemos que volver.",
+     "This place is super cool, we have to come back."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me mola cocinar los domingos con música puesta.",
+     "I love cooking on Sundays with music on."
+    ],
+    [
+     "¿Te mola mi corte de pelo nuevo?",
+     "Do you like my new haircut?"
+    ],
+    [
+     "Lo que más me mola del gimnasio es la sauna.",
+     "What I like most about the gym is the sauna."
+    ],
+    [
+     "A Cristina no le mola nada el fútbol.",
+     "Cristina's not into soccer at all."
+    ],
+    [
+     "Mola mucho pasear a Duqui por el parque cuando no hay nadie.",
+     "It's really nice walking Duqui in the park when there's nobody around."
+    ]
+   ]
+  },
+  {
+   "n": 194,
+   "id": "m194-dar-pereza",
+   "front": "dar pereza",
+   "back": "to not be able to be bothered; me da pereza = I can't be bothered",
+   "example": "Me da pereza ir al gimnasio hoy, está lloviendo.",
+   "exampleEn": "I can't be bothered to go to the gym today, it's raining.",
+   "practice": "¡Qué pereza tener que madrugar mañana!",
+   "practiceEn": "Ugh, what a drag having to get up early tomorrow!",
+   "notes": "Very common, neutral-colloquial. Works like *gustar*: *me da pereza* + infinitive (*me da pereza cocinar*) or + noun (*me dan pereza las bodas*). *¡Qué pereza!* = ugh, what a drag. *Me da una pereza...* = I really can't be bothered. *La pereza* = laziness (*tener pereza*, *vencer la pereza*). Adjective *perezoso/a* = lazy (a bit written); for people, everyday Spain is *vago/a* (*es un vago*). *El perezoso* is also the sloth. Colloquial alternative: *me da palo* (*me da palo salir*). Neutral: *no me apetece* (I don't feel like it). Same *dar* pattern: *dar miedo*, *dar vergüenza*, *dar asco*, *dar igual*.",
+   "exAlts": [
+    [
+     "Me da mucha pereza contestar todos estos correos.",
+     "I really can't be bothered to answer all these emails."
+    ],
+    [
+     "Le da pereza salir cuando hace frío.",
+     "He can't be bothered to go out when it's cold."
+    ],
+    [
+     "¿Te da pereza venir? Si quieres te recojo.",
+     "Can't be bothered to come? I can pick you up if you want."
+    ],
+    [
+     "Me dan pereza las cenas de empresa.",
+     "Company dinners are such a drag."
+    ],
+    [
+     "Qué pereza ordenar el armario, lo dejo para mañana.",
+     "Ugh, I can't face tidying the closet, I'll leave it for tomorrow."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me da pereza sacar a Duqui con esta lluvia.",
+     "I can't be bothered to take Duqui out in this rain."
+    ],
+    [
+     "A Cristina le da pereza conducir hasta el centro.",
+     "Cristina can't be bothered to drive all the way downtown."
+    ],
+    [
+     "¡Qué pereza! Mañana tengo reunión a las ocho.",
+     "Ugh! I have a meeting at eight tomorrow."
+    ],
+    [
+     "Me da pereza hacer piernas, pero hoy toca.",
+     "Leg day is such a drag, but it's today."
+    ],
+    [
+     "Nos daba pereza cocinar, así que pedimos una pizza.",
+     "We couldn't be bothered to cook, so we ordered a pizza."
+    ]
+   ]
+  },
+  {
+   "n": 195,
+   "id": "m195-chungo-a",
+   "front": "chungo/a",
+   "back": "dodgy, sketchy; tough, hard; bad, rough",
+   "example": "Ese barrio es un poco chungo de noche, mejor coge un taxi.",
+   "exampleEn": "That neighborhood is a bit sketchy at night, better take a taxi.",
+   "practice": "El examen estaba chungo, no sé si he aprobado.",
+   "practiceEn": "The exam was tough, I don't know if I passed.",
+   "notes": "Very common, colloquial (Spain). Uses: dodgy, sketchy (*un tío chungo*, *un barrio chungo*); hard, tough (*está chungo encontrar piso*); bad, not well (*el tiempo se está poniendo chungo*, *estoy chungo* = I feel rough); serious or sad (*lo de su padre es muy chungo*). *Ser chungo* = what something is like (*es un barrio chungo*); *estar chungo* = how it is right now (*está chungo el asunto*, *estoy chungo*). *Ponerse chungo* = to turn bad. Variant: *chungo* as adverb (*lo veo chungo* = I don't see it happening). **vs. *cutre*:** *chungo* = bad as in dodgy, risky, difficult or not looking good; *cutre* = cheap-looking, tacky, shoddy, low-quality (*un bar cutre*, *un regalo cutre*). A bar can be *cutre* (run-down, plastic chairs) without being *chungo* (where you might get mugged). Synonyms: *complicado*, *difícil*, *sospechoso* (neutral), *jodido* (vulgar). Opposite: *guay*, *bien*, *fácil*.",
+   "exAlts": [
+    [
+     "Lo veo chungo llegar a tiempo con este tráfico.",
+     "I don't think we'll make it on time with this traffic."
+    ],
+    [
+     "Hoy estoy un poco chungo, creo que me estoy resfriando.",
+     "I'm feeling a bit rough today, I think I'm coming down with a cold."
+    ],
+    [
+     "El tiempo se está poniendo chungo, vámonos ya.",
+     "The weather's turning nasty, let's go now."
+    ],
+    [
+     "Había un tío muy chungo en la puerta del portal.",
+     "There was a really sketchy guy at the front door of the building."
+    ],
+    [
+     "Está chungo encontrar piso en Madrid por menos de mil euros.",
+     "It's tough to find an apartment in Madrid for under a thousand euros."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La subida a la montaña es bastante chunga.",
+     "The climb up the mountain is pretty tough."
+    ],
+    [
+     "Lo de su madre es muy chungo, está en el hospital.",
+     "The thing with his mom is really bad, she's in the hospital."
+    ],
+    [
+     "Ese callejón es chungo, no pases por ahí de noche.",
+     "That alley is dodgy, don't go through there at night."
+    ],
+    [
+     "Me ha salido un grano chungo en la espalda.",
+     "I've got a nasty spot on my back."
+    ],
+    [
+     "Ayer en el gimnasio me hicieron una rutina muy chunga.",
+     "Yesterday at the gym they gave me a really brutal workout."
+    ]
+   ]
+  },
+  {
+   "n": 196,
+   "id": "m196-ir-tirando",
+   "front": "ir tirando",
+   "back": "to be getting by, hanging in there",
+   "example": "—¿Qué tal estás? —Bueno, voy tirando.",
+   "exampleEn": "\"How are you?\" \"Well, I'm getting by.\"",
+   "practice": "Con lo que gana va tirando, pero no le sobra nada.",
+   "practiceEn": "He gets by on what he earns, but there's nothing left over.",
+   "notes": "Very common, neutral-colloquial. The classic answer to *¿qué tal?* when things are just OK, not great: *voy tirando*, *vamos tirando*, *aquí, tirando*. Perífrasis *ir* + gerund = something ongoing and gradual. *Ir* is irregular (*voy, fui, iba*). Also about money: *con mi sueldo voy tirando* (I get by on my salary); *tirar con* = to make do with (*tiramos con lo que hay*). *Tirar* has lots of meanings: throw (*tirar la basura*), pull (*tira* on doors = pull), head off (*tira para casa* = head home), shoot. Similar answers: *aquí estamos*, *más o menos*, *sobreviviendo*, *no me quejo* (can't complain), *ni fu ni fa* (so-so). Opposite: *¡genial!*, *¡de lujo!*.",
+   "exAlts": [
+    [
+     "—¿Cómo va el negocio? —Vamos tirando, como todos.",
+     "\"How's business?\" \"We're getting by, like everyone.\""
+    ],
+    [
+     "Desde que se quedó sin trabajo va tirando con ahorros.",
+     "Since he lost his job he's been getting by on his savings."
+    ],
+    [
+     "—¿Y tu abuela? —Ahí va, tirando.",
+     "\"And your grandma?\" \"She's hanging in there.\""
+    ],
+    [
+     "No es el mejor coche del mundo, pero vamos tirando con él.",
+     "It's not the best car in the world, but we're making do with it."
+    ],
+    [
+     "Con dos hijos y una hipoteca vamos tirando, pero justitos.",
+     "With two kids and a mortgage we're getting by, but only just."
+    ]
+   ],
+   "prAlts": [
+    [
+     "—¿Qué tal la espalda? —Voy tirando, ya me duele menos.",
+     "\"How's your back?\" \"I'm hanging in there, it hurts less now.\""
+    ],
+    [
+     "Este mes vamos tirando con lo que queda en la nevera.",
+     "This month we're making do with what's left in the fridge."
+    ],
+    [
+     "—¿Cómo estás después de la mudanza? —Voy tirando, todavía está todo en cajas.",
+     "\"How are you after the move?\" \"I'm getting by, everything's still in boxes.\""
+    ],
+    [
+     "Mi español no es perfecto, pero voy tirando.",
+     "My Spanish isn't perfect, but I get by."
+    ],
+    [
+     "Mi padre ya está mayor, pero va tirando.",
+     "My dad's getting old, but he's hanging in there."
     ]
    ]
   }
