@@ -10873,6 +10873,226 @@
      "It really shows when someone doesn't want to be at a party."
     ]
    ]
+  },
+  {
+   "n": 198,
+   "id": "m198-sacudir",
+   "front": "sacudir",
+   "back": "to shake (out); to rock, shake up (a place or community, in headlines)",
+   "example": "Sacude la toalla antes de meterla en la bolsa, que está llena de arena.",
+   "exampleEn": "Shake out the towel before you put it in the bag, it's full of sand.",
+   "practice": "Una ola de robos sacude el barrio de Tetuán.",
+   "practiceEn": "A wave of robberies rocks the Tetuán neighborhood.",
+   "notes": "Common, neutral. Two worlds: everyday = literal shaking, especially to get dust, sand or crumbs off (*sacudir la alfombra / la toalla / el mantel*, *sacudirse la arena*); headlines = to rock or shake up a place or community (*un terremoto sacude Japón*, *el escándalo sacude al Gobierno*), journalistic. Regular -ir. Reflexive *sacudirse* = shake something off yourself (*sacudirse el polvo*, *el perro se sacudió y me mojó entero*); figurative *sacudirse a alguien de encima* = to shake someone off. Noun: *la sacudida* (jolt, shock; *una sacudida eléctrica* = electric shock). Colloquial *sacudir a alguien* = to give someone a beating (*le sacudió*). Synonyms: *agitar* (shake a bottle: *agítese antes de usar*), *temblar* (to tremble, shake by itself), *conmocionar* (to shock, news).",
+   "exAlts": [
+    [
+     "El perro salió del mar y se sacudió al lado de mi toalla.",
+     "The dog came out of the sea and shook himself off right next to my towel."
+    ],
+    [
+     "Un terremoto de magnitud 6 sacude el sur de Japón.",
+     "A magnitude 6 earthquake rocks southern Japan."
+    ],
+    [
+     "Sacúdete los pantalones, que tienes migas por todas partes.",
+     "Brush off your pants, you've got crumbs everywhere."
+    ],
+    [
+     "Mi abuela sacudía las alfombras en el balcón todos los sábados.",
+     "My grandma used to shake out the rugs on the balcony every Saturday."
+    ],
+    [
+     "La noticia sacudió a todo el pueblo.",
+     "The news shook the whole town."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cuando volvimos de la playa, Duqui se sacudió en medio del salón.",
+     "When we got back from the beach, Duqui shook himself off in the middle of the living room."
+    ],
+    [
+     "Sacude el mantel por la ventana, pero mira que no pase nadie.",
+     "Shake the tablecloth out the window, but make sure nobody's walking by."
+    ],
+    [
+     "Una tormenta sacude la costa de Valencia durante toda la noche.",
+     "A storm batters the Valencia coast all night long."
+    ],
+    [
+     "No consigo sacudirme esta sensación de cansancio.",
+     "I can't shake off this tired feeling."
+    ],
+    [
+     "El escándalo de corrupción sacude al ayuntamiento.",
+     "The corruption scandal rocks the city council."
+    ]
+   ]
+  },
+  {
+   "n": 199,
+   "id": "m199-apunalar",
+   "front": "apuñalar",
+   "back": "to stab (with a knife or dagger)",
+   "example": "Un joven de 25 años muere apuñalado en Tetuán.",
+   "exampleEn": "A 25-year-old man is stabbed to death in Tetuán.",
+   "practice": "Lo apuñalaron en una pelea a la salida de una discoteca.",
+   "practiceEn": "He was stabbed in a fight outside a nightclub.",
+   "notes": "Common in news and normal in speech. Regular -ar. From *el puñal* (dagger). *Morir apuñalado/a* = to be stabbed to death (headline style). Noun: *la puñalada* (a stab, stab wound); *dar una puñalada a alguien* = to stab someone (very natural in speech: *le dieron tres puñaladas*). Figurative, very common: *una puñalada por la espalda* = a stab in the back (betrayal); *apuñalar por la espalda* works too. *El apuñalamiento* = a stabbing (news). Everyday alternative: *acuchillar* (#200) or *dar una puñalada / una cuchillada*. Also *puñalada trapera* = a low, dirty blow (betrayal). Spelling: *ñ*.",
+   "exAlts": [
+    [
+     "Al ladrón lo detuvieron dos horas después de apuñalar al dependiente.",
+     "They arrested the thief two hours after he stabbed the shop assistant."
+    ],
+    [
+     "En la película, el mayordomo apuñala al conde en la biblioteca.",
+     "In the movie, the butler stabs the count in the library."
+    ],
+    [
+     "La policía investiga el apuñalamiento de un hombre en Lavapiés.",
+     "The police are investigating the stabbing of a man in Lavapiés."
+    ],
+    [
+     "Le dieron una puñalada en el brazo, pero está fuera de peligro.",
+     "He was stabbed in the arm, but he's out of danger."
+    ],
+    [
+     "Lo que me hizo mi socio fue una puñalada por la espalda.",
+     "What my business partner did to me was a stab in the back."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Detienen a un hombre por apuñalar a su vecino tras una discusión.",
+     "A man is arrested for stabbing his neighbor after an argument."
+    ],
+    [
+     "En la serie, al protagonista lo apuñalan en el primer capítulo.",
+     "In the show, the main character gets stabbed in the first episode."
+    ],
+    [
+     "Recibió tres puñaladas, pero sobrevivió de milagro.",
+     "He was stabbed three times, but survived by a miracle."
+    ],
+    [
+     "Contarle mi secreto a todo el mundo fue una puñalada trapera.",
+     "Telling everyone my secret was a real low blow."
+    ],
+    [
+     "Me sentí apuñalado por la espalda cuando me enteré.",
+     "I felt betrayed when I found out."
+    ]
+   ]
+  },
+  {
+   "n": 200,
+   "id": "m200-acuchillar",
+   "front": "acuchillar",
+   "back": "to stab, knife (someone)",
+   "example": "Acuchillaron a un hombre en el metro y el agresor huyó.",
+   "exampleEn": "A man was knifed on the subway and the attacker ran off.",
+   "practice": "Dicen que lo acuchillaron por no darles el móvil.",
+   "practiceEn": "They say he was stabbed for not handing over his phone.",
+   "notes": "Common, neutral; the everyday alternative to *apuñalar* (#199), since it comes from *el cuchillo* (knife), not a dagger. Regular -ar. *Morir acuchillado/a* = to be knifed to death. Noun: *la cuchillada* (stab, slash; *dar una cuchillada*). Other ways to say 'stab' in speech: *dar una puñalada* (most natural), *meter un navajazo* (with a pocketknife, *la navaja*), *pinchar* (colloquial, 'to stick someone'). Family: *el puñal* (dagger) → *apuñalar*, *la puñalada*, *una puñalada por la espalda* (a stab in the back, betrayal). Watch out: *acuchillar* also means to sand a wooden floor (*acuchillar el parqué*), so context matters.",
+   "exAlts": [
+    [
+     "El agresor acuchilló a la víctima y salió corriendo.",
+     "The attacker stabbed the victim and ran off."
+    ],
+    [
+     "Murió acuchillado en un portal del centro.",
+     "He was knifed to death in a doorway downtown."
+    ],
+    [
+     "Le metieron un navajazo en la pierna durante la pelea.",
+     "He got knifed in the leg during the fight."
+    ],
+    [
+     "Vamos a acuchillar el parqué antes de mudarnos.",
+     "We're going to sand the wooden floor before we move in."
+    ],
+    [
+     "Tenía una cuchillada en el brazo y mucha sangre.",
+     "He had a knife wound on his arm and a lot of blood."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Los testigos dicen que lo acuchillaron sin mediar palabra.",
+     "Witnesses say he was stabbed without a word being said."
+    ],
+    [
+     "En la novela, el asesino acuchilla a sus víctimas en el bosque.",
+     "In the novel, the killer stabs his victims in the woods."
+    ],
+    [
+     "Cristina quiere acuchillar el suelo del salón y barnizarlo.",
+     "Cristina wants to sand the living room floor and varnish it."
+    ],
+    [
+     "Un hombre resulta herido tras ser acuchillado en una pelea.",
+     "A man is injured after being knifed in a fight."
+    ],
+    [
+     "Casi lo acuchillan por intentar separar a los que se peleaban.",
+     "He nearly got stabbed trying to break up the fight."
+    ]
+   ]
+  },
+  {
+   "n": 201,
+   "id": "m201-disparar",
+   "front": "disparar",
+   "back": "to shoot, fire; (prices) to skyrocket",
+   "example": "Un hombre de 65 años muere tras recibir varios disparos.",
+   "exampleEn": "A 65-year-old man dies after being shot several times.",
+   "practice": "El policía no llegó a disparar, el ladrón se rindió antes.",
+   "practiceEn": "The police officer never fired, the robber gave up first.",
+   "notes": "Very common, neutral. Regular -ar. *Disparar a alguien* (to shoot at someone, takes *a*); *disparar un arma / una foto*. Noun: *el disparo* (gunshot, shot; *recibir un disparo*, *asesinado a disparos* = shot dead, news). Everyday word for a shot: *el tiro* → *pegar un tiro a alguien* (to shoot someone), *matar a tiros* (to shoot dead), *a tiro de piedra* (a stone's throw away). *Un tiroteo* = a shooting, shootout. Figurative, very common: *dispararse* = to skyrocket (*se han disparado los precios / el alquiler*); *se disparó la alarma* = the alarm went off. Also *el disparate* (nonsense, crazy idea: *¡qué disparate!*), same root. Synonyms: *tirotear* (to shoot at repeatedly), *abrir fuego* (news). Photography: *disparar* = take the shot.",
+   "exAlts": [
+    [
+     "Lo mataron a tiros en la puerta de su casa.",
+     "He was shot dead outside his house."
+    ],
+    [
+     "Se han disparado los precios del alquiler en Madrid.",
+     "Rent prices in Madrid have skyrocketed."
+    ],
+    [
+     "Anoche hubo un tiroteo cerca de la estación.",
+     "There was a shooting near the station last night."
+    ],
+    [
+     "A las tres de la mañana se disparó la alarma del coche del vecino.",
+     "At three in the morning the neighbor's car alarm went off."
+    ],
+    [
+     "Dispara tú la foto, que yo salgo con los ojos cerrados.",
+     "You take the picture, I always come out with my eyes closed."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El cazador disparó dos veces, pero el conejo se escapó.",
+     "The hunter fired twice, but the rabbit got away."
+    ],
+    [
+     "Desde que empezó el frío, se ha disparado la factura de la luz.",
+     "Since the cold weather started, the electricity bill has shot up."
+    ],
+    [
+     "La policía tuvo que disparar al aire para dispersar a la gente.",
+     "The police had to fire into the air to scatter the crowd."
+    ],
+    [
+     "El gimnasio está a tiro de piedra de mi casa.",
+     "The gym is a stone's throw from my house."
+    ],
+    [
+     "Dejar a Duqui solo con la tarta fue un disparate.",
+     "Leaving Duqui alone with the cake was a crazy idea."
+    ]
+   ]
   }
  ]
 }
