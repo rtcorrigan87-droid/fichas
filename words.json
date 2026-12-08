@@ -11258,6 +11258,61 @@
      "The witness was so nervous the police had to drag the statement out of him."
     ]
    ]
+  },
+  {
+   "n": 205,
+   "id": "m205-arrancar",
+   "front": "arrancar",
+   "back": "to start (engine, machine); to rip/pull out",
+   "example": "Esta mañana hacía tanto frío que el coche no arrancaba.",
+   "exampleEn": "It was so cold this morning that the car wouldn't start.",
+   "practice": "Arranqué la etiqueta del jersey porque me picaba muchísimo.",
+   "practiceEn": "I ripped the tag off the sweater because it was really itchy.",
+   "notes": "Very common, everyday verb with two main meanings: (1) to start (a car, engine, machine, computer): *el coche no arranca*, *el ordenador tarda en arrancar*; (2) to rip out, pull out, tear off: *arrancar una hoja / una etiqueta / las malas hierbas*. Watch out: *el coche no empieza* is a classic foreigner mistake. Say *no arranca* (engines) or *no enciende* (devices). Spelling change c → qu before e: *arranqué*, *que arranque*. *Arrancarse a* + infinitive = to suddenly burst into doing something (colloquial: *se arrancó a cantar*); *ponerse a* + infinitive is the more common alternative. *Arrancarse algo* = to rip something off yourself (*se arrancó la tirita*). Noun: *el arranque* (start-up: *el arranque del motor*; also an outburst: *un arranque de ira / de celos*). Also figurative: *arrancar* = to kick off (*la temporada arranca en septiembre*), *arrancarle una sonrisa a alguien* (to get a smile out of someone). Synonyms: *encender* (devices), *quitar* / *sacar* (pull out), *empezar* (events).",
+   "exAlts": [
+    [
+     "El ordenador del trabajo tarda diez minutos en arrancar.",
+     "My work computer takes ten minutes to start up."
+    ],
+    [
+     "Los sábados mi padre se pasa la mañana arrancando malas hierbas del jardín.",
+     "On Saturdays my dad spends the morning pulling weeds in the garden."
+    ],
+    [
+     "Arranca una hoja de la libreta y apúntame tu número.",
+     "Tear a page out of the notebook and write down your number for me."
+    ],
+    [
+     "Estábamos cenando tranquilamente y de repente se arrancó a cantar.",
+     "We were having dinner quietly and suddenly he burst into song."
+    ],
+    [
+     "Tuvo un arranque de celos y le tiró el móvil al suelo.",
+     "She had a fit of jealousy and threw his phone on the floor."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Se arrancó la tirita de golpe para que no le doliera tanto.",
+     "He ripped the Band-Aid off in one go so it wouldn't hurt as much."
+    ],
+    [
+     "Si la moto no arranca mañana, la llevo al taller.",
+     "If the motorcycle won't start tomorrow, I'm taking it to the shop."
+    ],
+    [
+     "Duqui ha arrancado todas las flores que plantó Cristina.",
+     "Duqui has torn up all the flowers Cristina planted."
+    ],
+    [
+     "La liga arranca el próximo fin de semana.",
+     "The league kicks off next weekend."
+    ],
+    [
+     "Estaba de muy mal humor, pero conseguí arrancarle una sonrisa.",
+     "He was in a really bad mood, but I managed to get a smile out of him."
+    ]
+   ]
   }
  ]
 }
