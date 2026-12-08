@@ -11203,6 +11203,61 @@
      "At the beach I can't cope without sunglasses, I spend all day squinting."
     ]
    ]
+  },
+  {
+   "n": 204,
+   "id": "m204-sacar-algo-con-sacacorchos",
+   "front": "sacar algo (a alguien) con sacacorchos",
+   "back": "to drag something out of someone (words, info)",
+   "example": "No me gusta hablar en español, así que me tienen que sacar las palabras con sacacorchos.",
+   "exampleEn": "I don't like speaking Spanish, so people have to drag every word out of me.",
+   "practice": "Mi sobrino no cuenta nada del colegio, hay que sacarle las cosas con sacacorchos.",
+   "practiceEn": "My nephew never says anything about school, you have to drag it all out of him.",
+   "notes": "Common, colloquial, very Spain: said about someone who barely talks or won't give information, so you have to drag every word out of them. Usually *sacarle algo a alguien con sacacorchos* (*las palabras*, *la información*, *un sí*). *El sacacorchos* = corkscrew (literal); invariable plural: *los sacacorchos*. Grammar: *sacar* is regular but changes spelling before e: *saqué*, *que saque*. Impersonal 3rd plural *me tienen que sacar...* = people/whoever I'm with have to... Related: *sacarle algo a alguien* (to get something out of someone: *no le saqué nada*), *tirarle de la lengua a alguien* (to get someone to spill), *no soltar prenda* (to not give anything away), *ser de pocas palabras* (to be a person of few words). Opposite: *hablar por los codos* (to talk your head off).",
+   "exAlts": [
+    [
+     "Le pregunté qué tal la cita, pero tuve que sacarle los detalles con sacacorchos.",
+     "I asked him how the date went, but I had to drag the details out of him."
+    ],
+    [
+     "Con mi padre no hay manera: cualquier opinión hay que sacársela con sacacorchos.",
+     "There's no way with my dad: you have to pry any opinion out of him."
+    ],
+    [
+     "En la reunión nadie hablaba, el jefe tuvo que sacarnos las ideas con sacacorchos.",
+     "Nobody spoke at the meeting, the boss had to drag the ideas out of us."
+    ],
+    [
+     "Es muy reservada; para que te cuente algo personal, se lo tienes que sacar con sacacorchos.",
+     "She's very private; to get her to tell you anything personal, you have to pry it out of her."
+    ],
+    [
+     "¿Me pasas el sacacorchos? No consigo abrir esta botella.",
+     "Can you pass me the corkscrew? I can't get this bottle open."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Al final le saqué la verdad, pero con sacacorchos.",
+     "In the end I got the truth out of him, but it was like pulling teeth."
+    ],
+    [
+     "Cuando está de mal humor, no suelta prenda: hay que sacarle cada palabra con sacacorchos.",
+     "When he's in a bad mood, he won't give anything away: you have to drag every word out of him."
+    ],
+    [
+     "Los adolescentes son así, las respuestas hay que sacárselas con sacacorchos.",
+     "Teenagers are like that, you have to drag answers out of them."
+    ],
+    [
+     "Cristina habla por los codos, pero a su hermano hay que sacarle las palabras con sacacorchos.",
+     "Cristina talks a mile a minute, but with her brother you have to drag every word out of him."
+    ],
+    [
+     "El testigo estaba tan nervioso que la policía tuvo que sacarle la declaración con sacacorchos.",
+     "The witness was so nervous the police had to drag the statement out of him."
+    ]
+   ]
   }
  ]
 }
