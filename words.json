@@ -347,7 +347,7 @@
    "exampleEn": "He squinted to read the sign, which was really far away.",
    "practice": "Con este sol tengo que entornar los ojos aunque lleve gafas.",
    "practiceEn": "With this sun I have to squint even when I'm wearing sunglasses.",
-   "notes": "First sentence is from Ryan's book. Same family as *el entorno* and *en torno a* (*torno* = a turn).",
+   "notes": "First sentence is from Ryan's book. Same family as *el entorno* and *en torno a* (*torno* = a turn). Heads-up: this works but is more literary/written; in everyday speech say *entrecerrar los ojos* (#203). *Entornar* is mostly used with doors and windows (#8).",
    "exAlts": [
     [
      "El portero entornó los ojos, desconfiado, y nos pidió el DNI.",
@@ -11146,6 +11146,61 @@
     [
      "Cristina hizo un pastel para el cumple de su madre, pero le salió mal y acabaron comprando uno.",
      "Cristina baked a cake for her mom's birthday, but it didn't turn out and they ended up buying one."
+    ]
+   ]
+  },
+  {
+   "n": 203,
+   "id": "m203-entrecerrar-los-ojos",
+   "front": "entrecerrar los ojos",
+   "back": "to squint, narrow your eyes",
+   "example": "Con este sol, tengo que entrecerrar los ojos incluso con las gafas de sol puestas.",
+   "exampleEn": "With this sun, I have to squint even when I'm wearing sunglasses.",
+   "practice": "Entrecerró los ojos para leer el cartel, pero sin gafas no veía nada.",
+   "practiceEn": "He squinted to read the sign, but without his glasses he couldn't see a thing.",
+   "notes": "Very common, neutral: the everyday way to say 'squint' (because of bright light, to see better, or out of suspicion). Conjugates like *cerrar* (e → ie): *entrecierro, entrecierras*, subjunctive *que entrecierre* (*no entrecierres los ojos*); preterite is regular (*entrecerré*). Related: *entrecerrado/a* (half-closed: *con los ojos entrecerrados*; also a door pulled almost shut). Your word #7 *entornar los ojos* also works and means the same thing, but it's more literary, the kind of thing you read in books like Fight Club. In speech *entornar* is mostly used with doors and windows (*entornar la puerta* = to leave the door ajar). Colloquial and very common in Spain: *achinar los ojos* (*se le achinan los ojos cuando se ríe*). Don't confuse: *bizquear* = to go cross-eyed (*bizco/a* = cross-eyed), not to squint. *Guiñar un ojo* = to wink. About the sun, also very natural: *me deslumbra el sol* (the sun is dazzling me).",
+   "exAlts": [
+    [
+     "No entrecierres los ojos, que vas a salir mal en la foto.",
+     "Don't squint, or you'll look bad in the photo."
+    ],
+    [
+     "Mi abuela entrecierra los ojos cada vez que mira el móvil.",
+     "My grandma squints every time she looks at her phone."
+    ],
+    [
+     "Entrecerró los ojos como si no se creyera lo que le estaba contando.",
+     "She narrowed her eyes as if she didn't believe what I was telling her."
+    ],
+    [
+     "Si tienes que entrecerrar los ojos para ver la pizarra, a lo mejor necesitas gafas.",
+     "If you have to squint to see the board, maybe you need glasses."
+    ],
+    [
+     "Cuando se ríe, se le achinan los ojos.",
+     "When he laughs, his eyes crinkle up."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Al salir del cine, la luz era tan fuerte que tuve que entrecerrar los ojos.",
+     "Coming out of the movie theater, the light was so bright I had to squint."
+    ],
+    [
+     "Duqui entrecierra los ojos de gusto cuando le rasco detrás de las orejas.",
+     "Duqui half-closes his eyes in bliss when I scratch behind his ears."
+    ],
+    [
+     "El conductor iba entrecerrando los ojos por el sol y no vio la señal.",
+     "The driver was squinting into the sun and didn't see the sign."
+    ],
+    [
+     "Me miró entrecerrando los ojos, intentando adivinar si iba en serio.",
+     "She looked at me through narrowed eyes, trying to figure out if I was serious."
+    ],
+    [
+     "En la playa no aguanto sin gafas de sol, me paso el día entrecerrando los ojos.",
+     "At the beach I can't cope without sunglasses, I spend all day squinting."
     ]
    ]
   }
