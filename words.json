@@ -1,6 +1,6 @@
 {
- "version": "2026-12-07",
- "updated": "2026-12-07",
+ "version": "2026-12-08",
+ "updated": "2026-12-08",
  "decks": [
   {
    "id": "fight-club",
@@ -11091,6 +11091,61 @@
     [
      "Dejar a Duqui solo con la tarta fue un disparate.",
      "Leaving Duqui alone with the cake was a crazy idea."
+    ]
+   ]
+  },
+  {
+   "n": 202,
+   "id": "m202-salir-mal",
+   "front": "salir mal",
+   "back": "to go wrong, turn out badly",
+   "example": "Lo planeamos todo al detalle, pero al final todo salió mal.",
+   "exampleEn": "We planned everything down to the last detail, but in the end it all went wrong.",
+   "practice": "¿Y si sale mal? Pues lo intentamos otra vez y ya está.",
+   "practiceEn": "What if it goes wrong? Then we just try again, that's all.",
+   "notes": "Very common, everyday, neutral: the default way to say something went wrong in Spain. *Salir* is irregular: *salgo*, present subjunctive *salga* (*me da miedo que salga mal*), future/conditional *saldrá / saldría*, imperative *sal*; preterite is regular (*salió mal*). Key expressions: *¿y si sale mal?* (what if it goes wrong?), *todo lo que podía salir mal, salió mal*, *me ha salido mal* (with an indirect object = it didn't work out for me: *me salió mal el examen, la tortilla*). Stronger: *salir fatal*, *salir de pena*, *salir como el culo* (vulgar). Opposite: *salir bien* (*salir genial*, *salir redondo* = turn out perfectly). Related: *salir mal parado* (to come off badly), *salir mal en una foto* (to look bad in a photo). Synonyms: *torcerse* (*las cosas se torcieron*), *irse al traste* (colloquial, a plan going down the drain), *fallar*, *salir el tiro por la culata* (to backfire). Watch out: *salir mal* is for one specific thing, plan or attempt that turned out badly; *ir mal* is for things going badly in general or ongoing (*¿qué tal el negocio? Va mal*; *me va mal en el trabajo*).",
+   "exAlts": [
+    [
+     "Si algo sale mal, llámame enseguida.",
+     "If anything goes wrong, call me right away."
+    ],
+    [
+     "La tortilla me ha salido mal, se ha quedado cruda por dentro.",
+     "My tortilla turned out badly, it's still raw inside."
+    ],
+    [
+     "Tenía miedo de que saliera mal, pero al final fue genial.",
+     "I was scared it would go wrong, but in the end it was great."
+    ],
+    [
+     "Todo lo que podía salir mal, salió mal.",
+     "Everything that could go wrong, went wrong."
+    ],
+    [
+     "La entrevista me salió fatal, me quedé en blanco con la primera pregunta.",
+     "The interview went terribly, my mind went blank on the first question."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me da miedo que la operación de mi padre salga mal.",
+     "I'm scared my dad's surgery won't go well."
+    ],
+    [
+     "Las fotos salieron mal porque había muy poca luz.",
+     "The photos came out badly because there was hardly any light."
+    ],
+    [
+     "No pasa nada si te sale mal la primera vez, es normal.",
+     "It's no big deal if it doesn't work out the first time, that's normal."
+    ],
+    [
+     "Al final todo salió bien, aunque al principio parecía que iba a salir mal.",
+     "In the end everything turned out fine, even though at first it looked like it would go wrong."
+    ],
+    [
+     "Cristina hizo un pastel para el cumple de su madre, pero le salió mal y acabaron comprando uno.",
+     "Cristina baked a cake for her mom's birthday, but it didn't turn out and they ended up buying one."
     ]
    ]
   }
