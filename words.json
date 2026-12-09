@@ -1,6 +1,6 @@
 {
- "version": "2026-12-08",
- "updated": "2026-12-08",
+ "version": "2026-12-09",
+ "updated": "2026-12-09",
  "decks": [
   {
    "id": "fight-club",
@@ -11311,6 +11311,61 @@
     [
      "Estaba de muy mal humor, pero conseguí arrancarle una sonrisa.",
      "He was in a really bad mood, but I managed to get a smile out of him."
+    ]
+   ]
+  },
+  {
+   "n": 206,
+   "id": "m206-chasquear-los-dedos",
+   "front": "chasquear los dedos",
+   "back": "to snap your fingers",
+   "example": "Chasqueó los dedos para llamar al camarero.",
+   "exampleEn": "He snapped his fingers to call the waiter over.",
+   "practice": "Mi abuela chasquea los dedos al ritmo de la música cada vez que suena una canción de los sesenta.",
+   "practiceEn": "My grandmother snaps her fingers to the beat every time a song from the sixties comes on.",
+   "notes": "Common and neutral in Spain: the normal way to say 'snap your fingers'. Regular -ar verb (*chasqueo, chasqueó, que chasquee*). Takes a direct object, no preposition: *chasquear los dedos* (not *con los dedos*). Other common uses: *chasquear la lengua* (to click your tongue, often in annoyance or disapproval), *chasquear un látigo* (to crack a whip), and on its own for wood or a fire crackling (*la leña chasqueaba*). Noun: *el chasquido* (a snap, click or crack: *un chasquido de dedos*, *oí un chasquido*). *Chascar* is a less common variant with the same meaning. Expressions: *en un chasquido (de dedos)* = in a snap, though *en un abrir y cerrar de ojos*, *en un pispás* or *en un santiamén* are more natural in Spain. *Hacer algo chasqueando los dedos* = to do something effortlessly. Culture note: snapping your fingers at a waiter comes across as rude in Spain; people say *perdona* or catch their eye instead. Don't confuse: *crujirse los dedos / los nudillos* = to crack your knuckles.",
+   "exAlts": [
+    [
+     "No me chasquees los dedos, que no soy un perro.",
+     "Don't snap your fingers at me, I'm not a dog."
+    ],
+    [
+     "El hipnotizador chasqueó los dedos y el voluntario se despertó.",
+     "The hypnotist snapped his fingers and the volunteer woke up."
+    ],
+    [
+     "Por mucho que lo intento, no sé chasquear los dedos con la mano izquierda.",
+     "No matter how hard I try, I can't snap my fingers with my left hand."
+    ],
+    [
+     "Chasqueó la lengua, molesto, cuando le dijeron que el tren llevaba retraso.",
+     "He clicked his tongue, annoyed, when they told him the train was running late."
+    ],
+    [
+     "En el silencio de la noche se oyó un chasquido entre los árboles.",
+     "In the silence of the night, a snap was heard among the trees."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cuando no le sale una palabra, chasquea los dedos como si eso la ayudara a recordarla.",
+     "When a word won't come to her, she snaps her fingers as if that helped her remember it."
+    ],
+    [
+     "Si chasqueas los dedos delante de Duqui, se sienta enseguida.",
+     "If you snap your fingers in front of Duqui, he sits right away."
+    ],
+    [
+     "El jefe se cree que puede chasquear los dedos y que todo esté hecho en una hora.",
+     "The boss thinks he can snap his fingers and have everything done in an hour."
+    ],
+    [
+     "Me puse tan nervioso en el escenario que no paraba de chasquear los dedos.",
+     "I got so nervous on stage that I couldn't stop snapping my fingers."
+    ],
+    [
+     "Ojalá pudiera chasquear los dedos y estar ya de vacaciones en la playa.",
+     "I wish I could snap my fingers and already be on vacation at the beach."
     ]
    ]
   }
