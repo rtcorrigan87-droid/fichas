@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09",
+ "version": "2026-12-09b",
  "updated": "2026-12-09",
  "decks": [
   {
@@ -11366,6 +11366,116 @@
     [
      "Ojalá pudiera chasquear los dedos y estar ya de vacaciones en la playa.",
      "I wish I could snap my fingers and already be on vacation at the beach."
+    ]
+   ]
+  },
+  {
+   "n": 207,
+   "id": "m207-ir-y-venir",
+   "front": "ir y venir (el dolor, las ganas...)",
+   "back": "to come and go (pain, moods, urges); (el ir y venir) = the comings and goings",
+   "example": "El dolor de espalda me va y me viene, pero hoy estoy fatal.",
+   "exampleEn": "My back pain comes and goes, but today it's really bad.",
+   "practice": "Las ganas de estudiar me van y me vienen, así que aprovecho cuando las tengo.",
+   "practiceEn": "My motivation to study comes and goes, so I make the most of it when I've got it.",
+   "notes": "Very common, everyday, neutral in Spain. For pain, symptoms and moods it's almost always with an indirect object pronoun: *me va y me viene*, *le va y le viene* (the thing that hurts is the subject: *el dolor me va y me viene*, *los mareos me van y me vienen*). Both verbs are irregular: *ir* (*voy, va, van*; preterite *fue*; subjunctive *vaya*) and *venir* (*vengo, viene, vienen*; preterite *vino*; subjunctive *venga*). As a noun, *el ir y venir (de gente / de coches)* = the comings and goings, the bustle (*el ir y venir de la estación*). Related: *idas y venidas* (back-and-forth, ups and downs: *después de muchas idas y venidas, lo dejaron*), *de ida y vuelta* (round trip), *venir y ir* is never used, the order is fixed. Very common alternative for pain: *a ratos* (#208): *me duele a ratos*. Synonyms: *es intermitente* / *el dolor intermitente* (more medical or formal, what a doctor says), *a veces sí, a veces no*, *va por rachas* (comes in waves or streaks, colloquial). Opposite: *es constante*, *no se me quita* (it won't go away), *lo tengo todo el rato*.",
+   "exAlts": [
+    [
+     "El dolor de cabeza le va y le viene desde que tuvo el accidente.",
+     "His headache has come and gone ever since he had the accident."
+    ],
+    [
+     "Los mareos me van y me vienen, así que hoy prefiero no conducir.",
+     "The dizzy spells come and go, so I'd rather not drive today."
+    ],
+    [
+     "Me encanta sentarme en una terraza de la plaza y mirar el ir y venir de la gente.",
+     "I love sitting at a café terrace in the square and watching people come and go."
+    ],
+    [
+     "Después de muchas idas y venidas, al final decidieron comprarse el piso.",
+     "After a lot of back and forth, they finally decided to buy the flat."
+    ],
+    [
+     "¿El dolor es constante o te va y te viene? — Me va y me viene, sobre todo por la noche.",
+     "Is the pain constant or does it come and go? — It comes and goes, especially at night."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La fiebre le va y le viene, así que mañana lo llevamos al médico.",
+     "His fever keeps coming and going, so tomorrow we're taking him to the doctor."
+    ],
+    [
+     "Mi buen humor me va y me viene según lo que haya dormido.",
+     "My good mood comes and goes depending on how much I've slept."
+    ],
+    [
+     "Con el frío, el dolor de rodilla me va y me viene, pero en verano ni me acuerdo.",
+     "With the cold, my knee pain comes and goes, but in summer I don't even think about it."
+    ],
+    [
+     "Desde la oficina se oye todo el día el ir y venir de los camiones.",
+     "From the office you hear trucks coming and going all day long."
+    ],
+    [
+     "A Cristina las ganas de viajar le van y le vienen, pero ahora está a tope con ir a Japón.",
+     "Cristina's urge to travel comes and goes, but right now she's all in on going to Japan."
+    ]
+   ]
+  },
+  {
+   "n": 208,
+   "id": "m208-a-ratos",
+   "front": "a ratos",
+   "back": "on and off, at times, now and then",
+   "example": "Me duele la espalda a ratos, sobre todo cuando paso mucho tiempo sentado.",
+   "exampleEn": "My back hurts on and off, especially when I spend a long time sitting down.",
+   "practice": "El libro es muy bueno, aunque a ratos se hace un poco pesado.",
+   "practiceEn": "The book is really good, although at times it gets a bit slow.",
+   "notes": "Very common, everyday, neutral in Spain. Invariable adverb phrase: never changes. Fits pain (*me duele a ratos*), weather (*llovió a ratos*), feelings (*a ratos me apetece, a ratos no*) and activities done in bits (*lo leo a ratos* = I read it in bits, when I have a moment). *El rato* = a while, a short time, a super useful word in Spain: *un rato* (a while: *espera un rato*), *un ratito* (a little while), *hace un rato* (a little while ago), *dentro de un rato* (in a bit), *todo el rato* (the whole time, all the time: *se queja todo el rato*), *al rato* (a bit later), *pasar el rato* (to kill time), *un buen rato* (quite a while), *pasar un mal rato* (to have a rough time), *a ratos perdidos* (in your spare moments). Colloquial: *un rato* = really, very (*es un rato largo de majo*, *sabe un rato de cocina* = she knows a ton about cooking). Synonyms: *de vez en cuando* (from time to time, a bit less frequent), *a veces* (sometimes), *por momentos* (moment by moment, often for something getting worse: *empeora por momentos*), *a trozos* (in bits). More formal or medical: *de forma intermitente*, *intermitente* (*un dolor intermitente*). Compare *ir y venir* (#207): *me va y me viene* = it comes and goes.",
+   "exAlts": [
+    [
+     "Ayer llovió a ratos, pero pudimos dar el paseo con Duqui.",
+     "Yesterday it rained on and off, but we managed to take Duqui for his walk."
+    ],
+    [
+     "Hace un rato que te estoy llamando, ¿dónde estabas?",
+     "I've been calling you for a while, where were you?"
+    ],
+    [
+     "Estoy leyendo Fight Club a ratos, cuando tengo un momento libre.",
+     "I'm reading Fight Club in bits, whenever I've got a free moment."
+    ],
+    [
+     "Mi vecino se pasa todo el rato quejándose del ruido.",
+     "My neighbor spends all his time complaining about the noise."
+    ],
+    [
+     "A ratos me apetece volver a Estados Unidos, y a ratos no me iría de aquí por nada.",
+     "At times I feel like going back to the States, and at times I wouldn't leave here for anything."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La conexión del wifi va a ratos, así que mejor te llamo luego.",
+     "The wifi works on and off, so I'd better call you later."
+    ],
+    [
+     "En el gimnasio me duele el hombro a ratos, pero no es nada grave.",
+     "At the gym my shoulder hurts now and then, but it's nothing serious."
+    ],
+    [
+     "El partido fue un rollo, aunque a ratos estuvo entretenido.",
+     "The match was a drag, although at times it was entertaining."
+    ],
+    [
+     "Mi sobrino es un encanto a ratos, y a ratos es insoportable.",
+     "My nephew is lovely at times, and at times he's unbearable."
+    ],
+    [
+     "El bebé ha dormido a ratos toda la noche y estamos hechos polvo.",
+     "The baby slept on and off all night and we're wiped out."
     ]
    ]
   }
