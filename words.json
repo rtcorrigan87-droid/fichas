@@ -1,6 +1,6 @@
 {
- "version": "2026-12-09b",
- "updated": "2026-12-09",
+ "version": "2026-12-10a",
+ "updated": "2026-12-10",
  "decks": [
   {
    "id": "fight-club",
@@ -11476,6 +11476,116 @@
     [
      "El bebé ha dormido a ratos toda la noche y estamos hechos polvo.",
      "The baby slept on and off all night and we're wiped out."
+    ]
+   ]
+  },
+  {
+   "n": 209,
+   "id": "m209-derramar",
+   "front": "derramar",
+   "back": "to spill (liquid); to shed (tears, blood)",
+   "example": "Con el frenazo del autobús, derramé el café encima del abrigo.",
+   "exampleEn": "When the bus braked suddenly, I spilled my coffee all over my coat.",
+   "practice": "Ten cuidado con la sopa, que la vas a derramar si la llevas tan llena.",
+   "practiceEn": "Careful with the soup, you're going to spill it if you carry it that full.",
+   "notes": "Common, neutral, the standard verb for spilling a liquid in Spain. Regular -ar verb (*derramo, derramé, que derrame*). Two patterns: *derramar algo* (I spilled it: *he derramado el café*) and *derramarse* for when it just happens (*se ha derramado la leche*); the accidental *se me ha derramado el vino* (it got spilled on me / I spilled it by accident) is very natural. In casual speech when you knock a glass over, *tirar* (#210) is even more common: *¡uy, he tirado el vino!*. Takes *en* or *sobre* / *encima de*: *derramó el zumo en la mesa*, *encima del sofá*. Noun: *el derrame* (a spill: *un derrame de petróleo* = an oil spill; also medical: *un derrame cerebral* = a stroke, *un derrame en el ojo* = burst blood vessel in the eye). Figurative: *derramar lágrimas* (to shed tears), *derramar sangre* (to shed blood, a bit literary). Expressions: *sin derramar una lágrima* (without shedding a tear), *la gota que colma el vaso* (the last straw; *colmar*, not *derramar*). Related: *echarse algo encima* (to spill something on yourself: *me he echado el café encima*), *volcar* (to knock over, tip over: *volqué el vaso*), *verter* (to pour, formal/technical: *verter residuos*), *salpicar* (to splash), *gotear* (to drip). After a spill: *la mancha* (stain), *manchar* (to stain), *mancharse* (to get yourself dirty), *limpiar*, *fregar*. Opposite-ish: *echar* / *servir* (to pour on purpose).",
+   "exAlts": [
+    [
+     "Se ha derramado la leche y ahora toda la nevera huele fatal.",
+     "The milk spilled and now the whole fridge smells awful."
+    ],
+    [
+     "No llenes tanto el vaso, que se derrama.",
+     "Don't fill the glass so much, it'll spill over."
+    ],
+    [
+     "Al abrir la botella, se derramó la mitad del cava en la alfombra.",
+     "When I opened the bottle, half the cava spilled on the rug."
+    ],
+    [
+     "Duqui derramó todo el agua de su cuenco al entrar corriendo.",
+     "Duqui spilled all the water from his bowl when he ran in."
+    ],
+    [
+     "Ella no derramó ni una lágrima en el entierro.",
+     "She didn't shed a single tear at the funeral."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El niño derramó el zumo de naranja sobre los papeles del trabajo.",
+     "The kid spilled orange juice all over the work papers."
+    ],
+    [
+     "Si derramas aceite en el suelo de la cocina, límpialo enseguida, que resbala.",
+     "If you spill oil on the kitchen floor, clean it up right away, it's slippery."
+    ],
+    [
+     "Se me derramó un poco de café en el portátil y casi me da algo.",
+     "A bit of coffee spilled on my laptop and I nearly had a heart attack."
+    ],
+    [
+     "Lleva la olla con cuidado para no derramar el caldo.",
+     "Carry the pot carefully so you don't spill the broth."
+    ],
+    [
+     "El barco derramó miles de litros de petróleo en el mar.",
+     "The ship spilled thousands of liters of oil into the sea."
+    ]
+   ]
+  },
+  {
+   "n": 210,
+   "id": "m210-tirar-derramar",
+   "front": "tirar (el vino, la cerveza...)",
+   "back": "to spill, knock over (a drink)",
+   "example": "¡Uy, perdona! He tirado el vino sin querer, ahora te traigo una servilleta.",
+   "exampleEn": "Oops, sorry! I knocked the wine over by accident, I'll get you a napkin.",
+   "practice": "El camarero tropezó y me tiró la cerveza encima.",
+   "practiceEn": "The waiter tripped and spilled the beer all over me.",
+   "notes": "Very common, everyday, colloquial-neutral: the casual way to say you spilled or knocked over a drink, more natural than *derramar* (#209) for a glass going over. Patterns: *he tirado el vino* (I knocked it over), *me ha tirado la cerveza encima* (they spilled it on me, indirect object = the victim), for 'by accident' add *sin querer*. With *caerse* the accident blames nobody: *se me ha caído el vaso* (I dropped the glass). Also for knocking things over in general: *el perro ha tirado el jarrón* (the dog knocked the vase over). Regular -ar verb. Main other meanings, all super common: (1) to throw (*tírame las llaves*, *tirar una piedra*), (2) to throw away (*tirar la basura*, *no tires eso*), (3) to pull (*tirar de la cuerda*; on doors *tirar* = pull, *empujar* = push), (4) to knock down (*tirar un edificio / una pared*), (5) to head/go (colloquial: *tira por esta calle*, *¡venga, tira!*). Expressions: *tirar la toalla* (#68), *ir tirando* (#196), *tirar de la lengua a alguien* (to get someone to talk), *tirar la casa por la ventana* (to splash out), *tirarse* (to jump/throw yourself: *tirarse a la piscina*), *tira y afloja* (tug of war, give and take). Related: *volcar* (to tip over, a bit more descriptive), *echarse algo encima* (to spill something on yourself), *derramar* (more neutral/descriptive), *la mancha* (stain), *manchar* (to stain). False friend: 'to throw a party' is *hacer / montar una fiesta*, not *tirar*.",
+   "exAlts": [
+    [
+     "Cristina tiró la copa con el codo y manchó todo el mantel.",
+     "Cristina knocked the glass over with her elbow and stained the whole tablecloth."
+    ],
+    [
+     "Duqui ha tirado el jarrón con la cola, otra vez.",
+     "Duqui knocked the vase over with his tail, again."
+    ],
+    [
+     "No pasa nada, yo también he tirado algún café en el trabajo.",
+     "No worries, I've knocked over the odd coffee at work too."
+    ],
+    [
+     "En el concierto alguien me tiró la cerveza por la espalda.",
+     "At the concert someone spilled beer down my back."
+    ],
+    [
+     "Tira esa leche, que está caducada.",
+     "Throw that milk out, it's past its date."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi sobrino tiró el vaso de agua encima del móvil.",
+     "My nephew knocked the glass of water over onto the phone."
+    ],
+    [
+     "Siempre tiro algo cuando ceno en el sofá.",
+     "I always spill something when I eat dinner on the couch."
+    ],
+    [
+     "¿Quién ha tirado el café en la mesa de la oficina?",
+     "Who spilled coffee on the office table?"
+    ],
+    [
+     "Me levanté demasiado rápido y tiré la copa de la señora de al lado.",
+     "I got up too fast and knocked over the glass of the lady next to me."
+    ],
+    [
+     "Si tiras de la puerta en vez de empujar, se abre.",
+     "If you pull the door instead of pushing, it opens."
     ]
    ]
   }
