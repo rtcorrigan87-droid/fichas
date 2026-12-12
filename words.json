@@ -1,6 +1,6 @@
 {
- "version": "2026-12-10a",
- "updated": "2026-12-10",
+ "version": "2026-12-12a",
+ "updated": "2026-12-12",
  "decks": [
   {
    "id": "fight-club",
@@ -11586,6 +11586,61 @@
     [
      "Si tiras de la puerta en vez de empujar, se abre.",
      "If you pull the door instead of pushing, it opens."
+    ]
+   ]
+  },
+  {
+   "n": 211,
+   "id": "m211-dar-las-gracias",
+   "front": "dar las gracias",
+   "back": "to thank, say thank you",
+   "example": "Cuando la tía te dé el regalo, dale las gracias, ¿vale?",
+   "exampleEn": "When your aunt gives you the present, say thank you, OK?",
+   "practice": "Le di las gracias por el regalo, aunque la verdad es que no me gustó nada.",
+   "practiceEn": "I thanked her for the present, although to be honest I didn't like it at all.",
+   "notes": "Very common, everyday, neutral in Spain: THE way to say 'to thank / to say thank you'. With kids it's the go-to: *¡Da las gracias!*, *Dale las gracias a la tía*, or the classic prompt *¿Qué se dice?* (What do you say?) and the kid answers *¡Gracias!*. Pattern: *dar las gracias a alguien por algo*, almost always with the indirect object pronoun (*le / les*): *dale las gracias a tu abuela*, *les di las gracias*. Key preposition *por*: *por el regalo*, *por + infinitive* (*por venir*, *por haberme ayudado*). Always *las gracias* (plural, with *las*). *Dar* is irregular: present *doy, das, da*; preterite *di, diste, dio, dimos, disteis, dieron* (no accents); subjunctive *dé, des, demos* (*dé* takes an accent); imperative *da / dale*, negative *no le des*. Expressions: *ni las gracias* / *ni me dio las gracias* (didn't even say thanks), *gracias a* (thanks to: *gracias a ti*, *gracias a Dios*), *muchas gracias*, *mil gracias*, *gracias de antemano* (thanks in advance), *gracias por todo*. Replies: *de nada*, *no hay de qué*, *a ti* (thank YOU). More formal alternative: *agradecer* (irregular in present: *agradezco*): *agradecer algo a alguien*, usually with NO *por*: *te agradezco la ayuda*, *le agradecería que...* (I'd be grateful if..., emails/formal). Related: *agradecido/a* (grateful: *estoy muy agradecido*), *el agradecimiento* (gratitude), *desagradecido/a* (ungrateful). Opposite-ish: *ser un desagradecido*.",
+   "exAlts": [
+    [
+     "¿Qué se dice cuando te dan algo? ¡Da las gracias!",
+     "What do you say when someone gives you something? Say thank you!"
+    ],
+    [
+     "Dale las gracias al abuelo por la bici, anda.",
+     "Go on, thank Grandpa for the bike."
+    ],
+    [
+     "No me dio ni las gracias, se fue sin decir nada.",
+     "She didn't even say thank you, she just left without a word."
+    ],
+    [
+     "Quiero darte las gracias por todo lo que has hecho por mí.",
+     "I want to thank you for everything you've done for me."
+    ],
+    [
+     "Les dimos las gracias a los vecinos por cuidar de Duqui.",
+     "We thanked the neighbours for looking after Duqui."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi sobrino abrió el regalo y salió corriendo sin dar las gracias.",
+     "My nephew opened the present and ran off without saying thank you."
+    ],
+    [
+     "Cristina le dio las gracias al camarero y dejó una buena propina.",
+     "Cristina thanked the waiter and left a good tip."
+    ],
+    [
+     "No hace falta que me des las gracias, lo hice encantado.",
+     "There's no need to thank me, I was happy to do it."
+    ],
+    [
+     "Siempre le doy las gracias al conductor cuando me bajo del autobús.",
+     "I always thank the driver when I get off the bus."
+    ],
+    [
+     "Te llamo para darte las gracias por venir a la cena el sábado.",
+     "I'm calling to thank you for coming to dinner on Saturday."
     ]
    ]
   }
