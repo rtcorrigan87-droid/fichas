@@ -1,6 +1,6 @@
 {
- "version": "2026-12-12a",
- "updated": "2026-12-12",
+ "version": "2026-12-13a",
+ "updated": "2026-12-13",
  "decks": [
   {
    "id": "fight-club",
@@ -11641,6 +11641,61 @@
     [
      "Te llamo para darte las gracias por venir a la cena el sábado.",
      "I'm calling to thank you for coming to dinner on Saturday."
+    ]
+   ]
+  },
+  {
+   "n": 212,
+   "id": "m212-untar",
+   "front": "untar",
+   "back": "to spread (butter, jam, etc.); to smear, rub on",
+   "example": "Unta la mantequilla en la tostada mientras está caliente, que así se derrite.",
+   "exampleEn": "Spread the butter on the toast while it's hot, that way it melts.",
+   "practice": "Por las mañanas siempre unto el pan con tomate y le echo un buen chorro de aceite.",
+   "practiceEn": "In the mornings I always rub tomato on my bread and pour a good drizzle of oil on it.",
+   "notes": "Very common, everyday, neutral: THE verb for spreading butter, jam, pâté, cream cheese etc. on bread or toast. Regular -ar verb (*unto, untas, unta*; *unté*; *que unte*). Pattern: *untar algo en / sobre algo* (*unta la mantequilla en la tostada*), or *untar la tostada con / de algo* (*untar el pan con tomate*). Also for smearing or rubbing on creams: *untarse crema* (to put cream on), *untar el molde con mantequilla* (to grease the tin). Related forms: *untable* (spreadable: *queso untable* = cream cheese, *crema untable* = spread), *el untado*, *untuoso/a* (greasy, oily; also smarmy, a bit formal). Expressions: *mojar / untar pan en la salsa* (to dip bread in the sauce; *mojar* is the usual verb for dipping, *untar* when you wipe the plate). Colloquial: *untar a alguien* = to bribe someone, grease their palm (*untaron al concejal*). Don't use *esparcir* or *extender* for butter: *esparcir* = to scatter (seeds, ashes, rumors), *extender* = to spread out / extend (a map, a towel, a deadline); *extender la crema* only works for smoothing it out. Breakfast in Spain: *tostada con tomate* (toast rubbed with tomato), *untar tomate y echar aceite*.",
+   "exAlts": [
+    [
+     "¿Me pasas el cuchillo? Quiero untar un poco de mermelada.",
+     "Can you pass me the knife? I want to spread a bit of jam."
+    ],
+    [
+     "He comprado queso untable para los bocadillos de mañana.",
+     "I bought cream cheese for tomorrow's sandwiches."
+    ],
+    [
+     "Unta bien el molde con mantequilla para que no se pegue el bizcocho.",
+     "Grease the tin well with butter so the sponge cake doesn't stick."
+    ],
+    [
+     "Úntate crema en la espalda, que te vas a quemar.",
+     "Put some cream on your back, you're going to get burned."
+    ],
+    [
+     "Dicen que untaron a un concejal para conseguir la licencia.",
+     "They say they bribed a councilman to get the permit."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina unta tanta Nutella en el pan que casi no se ve la tostada.",
+     "Cristina puts so much Nutella on her bread you can barely see the toast."
+    ],
+    [
+     "La mantequilla estaba tan dura que no había forma de untarla.",
+     "The butter was so hard there was no way to spread it."
+    ],
+    [
+     "Unté el paté en unas tostadas y lo saqué de aperitivo.",
+     "I spread the pâté on some toast and put it out as an appetizer."
+    ],
+    [
+     "Antes de salir a correr me unto vaselina en los pies para que no me salgan ampollas.",
+     "Before I go running I rub Vaseline on my feet so I don't get blisters."
+    ],
+    [
+     "No untes la tostada todavía, que aún no está hecha.",
+     "Don't put anything on the toast yet, it isn't done."
     ]
    ]
   }

@@ -3130,20 +3130,34 @@
    "¿Quién ha tirado el café en la mesa de la oficina?",
    "Me levanté demasiado rápido y tiré la copa de la señora de al lado.",
    "Si tiras de la puerta en vez de empujar, se abre."
+  ],
+  "m211-dar-las-gracias": [
+   "Cuando la tía te dé el regalo, dale las gracias, ¿vale?",
+   "Le di las gracias por el regalo, aunque la verdad es que no me gustó nada.",
+   "¿Qué se dice cuando te dan algo? ¡Da las gracias!",
+   "Dale las gracias al abuelo por la bici, anda.",
+   "No me dio ni las gracias, se fue sin decir nada.",
+   "Quiero darte las gracias por todo lo que has hecho por mí.",
+   "Les dimos las gracias a los vecinos por cuidar de Duqui.",
+   "Mi sobrino abrió el regalo y salió corriendo sin dar las gracias.",
+   "Cristina le dio las gracias al camarero y dejó una buena propina.",
+   "No hace falta que me des las gracias, lo hice encantado.",
+   "Siempre le doy las gracias al conductor cuando me bajo del autobús.",
+   "Te llamo para darte las gracias por venir a la cena el sábado."
+  ],
+  "m212-untar": [
+   "Unta la mantequilla en la tostada mientras está caliente, que así se derrite.",
+   "Por las mañanas siempre unto el pan con tomate y le echo un buen chorro de aceite.",
+   "¿Me pasas el cuchillo? Quiero untar un poco de mermelada.",
+   "He comprado queso untable para los bocadillos de mañana.",
+   "Unta bien el molde con mantequilla para que no se pegue el bizcocho.",
+   "Úntate crema en la espalda, que te vas a quemar.",
+   "Dicen que untaron a un concejal para conseguir la licencia.",
+   "Cristina unta tanta Nutella en el pan que casi no se ve la tostada.",
+   "La mantequilla estaba tan dura que no había forma de untarla.",
+   "Unté el paté en unas tostadas y lo saqué de aperitivo.",
+   "Antes de salir a correr me unto vaselina en los pies para que no me salgan ampollas.",
+   "No untes la tostada todavía, que aún no está hecha."
   ]
- },
- "m211-dar-las-gracias": [
-  "Cuando la tía te dé el regalo, dale las gracias, ¿vale?",
-  "Le di las gracias por el regalo, aunque la verdad es que no me gustó nada.",
-  "¿Qué se dice cuando te dan algo? ¡Da las gracias!",
-  "Dale las gracias al abuelo por la bici, anda.",
-  "No me dio ni las gracias, se fue sin decir nada.",
-  "Quiero darte las gracias por todo lo que has hecho por mí.",
-  "Les dimos las gracias a los vecinos por cuidar de Duqui.",
-  "Mi sobrino abrió el regalo y salió corriendo sin dar las gracias.",
-  "Cristina le dio las gracias al camarero y dejó una buena propina.",
-  "No hace falta que me des las gracias, lo hice encantado.",
-  "Siempre le doy las gracias al conductor cuando me bajo del autobús.",
-  "Te llamo para darte las gracias por venir a la cena el sábado."
- ]
+ }
 }
