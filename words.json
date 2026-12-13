@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13b",
+ "version": "2026-12-13c",
  "updated": "2026-12-13",
  "decks": [
   {
@@ -11751,6 +11751,116 @@
     [
      "Ojalá no me encuentre con nadie conocido, voy hecho un desastre.",
      "I hope I don't run into anyone I know, I look like a total mess."
+    ]
+   ]
+  },
+  {
+   "n": 214,
+   "id": "m214-de-momento",
+   "front": "de momento",
+   "back": "so far, up to now; for now, for the time being",
+   "example": "De momento he limpiado la cocina y el baño, y todavía me quedan el salón y el dormitorio.",
+   "exampleEn": "So far I've cleaned the kitchen and the bathroom, and I've still got the living room and the bedroom left.",
+   "practice": "De momento vivimos de alquiler, pero queremos comprar algo el año que viene.",
+   "practiceEn": "For now we're renting, but we want to buy a place next year.",
+   "notes": "Very common, everyday, neutral in Spain: great word, use it all the time. Two meanings that blur together: (1) so far, up to now (*de momento todo va bien*, *de momento he leído la mitad*), usually with the present perfect; (2) for now, for the time being, something temporary that may change (*de momento vivo aquí*, *de momento no*, *de momento, nada* = nothing yet). Practically interchangeable with *por ahora* (#215). **Family of 'momento' expressions:** *por el momento* = for the moment (same as *de momento*, a touch more careful); *hasta el momento* = so far, up to now (formal, news: *hasta el momento no hay heridos*; in speech say *de momento* or *hasta ahora*); *en este momento* = right now, at this exact moment (*en este momento no puede ponerse* = she can't come to the phone right now), NOT temporary like *de momento*; *de un momento a otro* = any moment now (*llegará de un momento a otro*); *al momento* = right away, straight away (*me contestó al momento*); *en el momento* = on the spot, at the time (*lo pagué en el momento*); *en su momento* = at the time (past) or in due course (future: *ya lo hablaremos en su momento*); *un momento / un momentito* = hang on, just a sec; *por momentos* = by the minute, moment by moment (*empeora por momentos*, see #208); *a cada momento* = all the time, constantly; *en cualquier momento* = at any moment, anytime; *¡qué momento!* / *un momentazo* (colloquial) = what a moment, an epic moment. *El momento* is masculine. Synonyms: *por ahora* (#215, equally common), *hasta ahora* (so far), *de entrada* (to start with). Opposite: *para siempre* (forever), *definitivamente* (for good: false friend, not 'definitely').",
+   "exAlts": [
+    [
+     "De momento no sabemos nada, pero en cuanto nos digan algo te aviso.",
+     "We don't know anything yet, but as soon as they tell us something I'll let you know."
+    ],
+    [
+     "¿Quieres algo de beber? — De momento no, gracias.",
+     "Do you want something to drink? — Not for now, thanks."
+    ],
+    [
+     "De momento me quedo en casa de mis padres hasta que encuentre piso.",
+     "For the time being I'm staying at my parents' place until I find an apartment."
+    ],
+    [
+     "Llevo dos semanas en el gimnasio y de momento no he faltado ni un día.",
+     "I've been going to the gym for two weeks and so far I haven't missed a single day."
+    ],
+    [
+     "El médico dice que de momento no hace falta operar.",
+     "The doctor says that for now there's no need to operate."
+    ]
+   ],
+   "prAlts": [
+    [
+     "De momento he leído la mitad del libro y me está gustando mucho.",
+     "So far I've read half the book and I'm really liking it."
+    ],
+    [
+     "De momento todo va bien con la obra, pero aún queda mucho.",
+     "So far everything's going well with the renovation, but there's still a lot to do."
+    ],
+    [
+     "No te preocupes, de momento tenemos dinero de sobra.",
+     "Don't worry, for now we've got more than enough money."
+    ],
+    [
+     "De momento trabajo desde casa, pero en enero vuelvo a la oficina.",
+     "For the time being I'm working from home, but in January I'm going back to the office."
+    ],
+    [
+     "¿Ha llamado alguien? — De momento, nadie.",
+     "Has anyone called? — Nobody yet."
+    ]
+   ]
+  },
+  {
+   "n": 215,
+   "id": "m215-por-ahora",
+   "front": "por ahora",
+   "back": "for now, for the time being; so far",
+   "example": "Por ahora no tengo pensado cambiar de trabajo, estoy bastante a gusto.",
+   "exampleEn": "For now I'm not planning to change jobs, I'm pretty happy.",
+   "practice": "¿Qué tal el piso nuevo? — Por ahora bien, aunque los vecinos son un poco ruidosos.",
+   "practiceEn": "How's the new apartment? — So far so good, though the neighbors are a bit noisy.",
+   "notes": "Very common, everyday, slightly casual-neutral in Spain. Means for now / for the time being (*por ahora, nada*), and also so far (*por ahora bien* = so far so good, super common answer). Basically interchangeable with *de momento* (#214); *por ahora* sounds a hair more casual. *Eso es todo por ahora* = that's all for now. **Other 'ahora' expressions you hear constantly:** *hasta ahora* has two uses: (1) so far, up to now (*hasta ahora no ha llamado nadie*), (2) see you in a bit, said in Spain when you're leaving for a short while or hanging up and seeing them soon (*¡hasta ahora!*), more immediate than *hasta luego*; *ahora mismo* = right now, right away (*ahora mismo voy*, *ahora mismo no puedo*); *¡ahora voy!* = coming! / I'll be right there (in Spain, the classic answer when someone calls you from another room); *ahora* alone in Spain often means 'in a moment, shortly', not 'this second' (*ahora te lo traigo* = I'll bring it in a sec, *ahora te llamo* = I'll call you back in a bit); *ahora que lo pienso* = now that I think about it; *de ahora en adelante / a partir de ahora* = from now on; *desde ahora* = from now (on); *ahora bien* = however, that said (a bit formal, used to add a 'but'); *ahora o nunca* = now or never. Watch out: *ahorita* (= right now / in a bit) is Latin American, sounds odd in Spain. False friend trap: *ahorrar* (to save money) is a different word. Synonyms: *de momento* (#214), *por el momento*, *hasta el momento* (formal, news). Opposite: *a partir de ahora* (from now on), *para siempre* (forever).",
+   "exAlts": [
+    [
+     "Eso es todo por ahora, mañana seguimos.",
+     "That's all for now, we'll carry on tomorrow."
+    ],
+    [
+     "Por ahora el tiempo aguanta, pero dicen que va a llover por la tarde.",
+     "The weather's holding up for now, but they say it's going to rain in the afternoon."
+    ],
+    [
+     "Duqui se porta bien por ahora, pero en cuanto vea otro perro se vuelve loco.",
+     "Duqui's behaving for now, but as soon as he sees another dog he goes crazy."
+    ],
+    [
+     "Por ahora prefiero no decir nada en el trabajo hasta que sea seguro.",
+     "For now I'd rather not say anything at work until it's certain."
+    ],
+    [
+     "¿Necesitas ayuda con la mudanza? — Por ahora no, pero te aviso si hace falta.",
+     "Do you need help with the move? — Not for now, but I'll let you know if I need it."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Por ahora vamos bien de tiempo, pero no te entretengas.",
+     "We're doing fine for time so far, but don't dawdle."
+    ],
+    [
+     "Cristina dice que por ahora no quiere tener perro, que con Duqui ya tenemos bastante.",
+     "Cristina says she doesn't want another dog for now, that we've got enough with Duqui."
+    ],
+    [
+     "Por ahora el curso me está resultando bastante fácil.",
+     "So far the course is turning out to be pretty easy for me."
+    ],
+    [
+     "Vale, por ahora lo dejamos así y lo hablamos el lunes.",
+     "OK, let's leave it like this for now and talk about it on Monday."
+    ],
+    [
+     "Por ahora solo han confirmado cinco personas para la cena.",
+     "So far only five people have confirmed for the dinner."
     ]
    ]
   }
