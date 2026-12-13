@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13a",
+ "version": "2026-12-13b",
  "updated": "2026-12-13",
  "decks": [
   {
@@ -11696,6 +11696,61 @@
     [
      "No untes la tostada todavía, que aún no está hecha.",
      "Don't put anything on the toast yet, it isn't done."
+    ]
+   ]
+  },
+  {
+   "n": 213,
+   "id": "m213-encontrarse-con",
+   "front": "encontrarse con",
+   "back": "to run into, bump into (someone, by chance); to come across, be faced with (a problem, a surprise)",
+   "example": "Ayer me encontré con mi antiguo jefe en el súper y estuvimos media hora hablando.",
+   "exampleEn": "Yesterday I ran into my old boss at the supermarket and we spent half an hour talking.",
+   "practice": "Si te encuentras con Cristina en el gimnasio, dile que la llamo luego.",
+   "practiceEn": "If you run into Cristina at the gym, tell her I'll call her later.",
+   "notes": "Very common, everyday, neutral: the standard way to say you ran into or bumped into someone by chance (*me encontré con Luis en el súper*). Complemento de régimen: takes *con* + the person. Irregular o→ue in the present and subjunctive: *me encuentro, te encuentras, se encuentra, nos encontramos, se encuentran*; *que me encuentre*. Preterite is regular: *me encontré, se encontró*. **encontrar vs encontrarse con vs encontrarse:** *encontrar* = to find (*no encuentro las llaves*, *he encontrado piso*); *encontrarse con alguien* = to run into someone (by chance); *encontrarse algo* = to come across, find something unexpectedly (*me encontré 20 euros en la calle*, *me encontré la puerta abierta*); *encontrarse* + adjective/adverb = to feel (*me encuentro mal*, *¿cómo te encuentras?*, *no me encuentro bien*), very common, a bit softer than *estar* / *sentirse*. Also formal *se encuentra en* = is located (*el museo se encuentra en el centro*; in speech just *está*). **vs quedar con:** *quedar con alguien* = to meet up by arrangement, a planned meetup (*he quedado con Cristina a las ocho*); *encontrarse con* = by chance. *Encontrarse con* can also mean meet up (*nos encontramos en la plaza*), but in Spain *quedar* is THE word for planned meetups, so use *encontrarse* for chance run-ins. Also figurative: *encontrarse con un problema / una sorpresa* = to come up against, be faced with. Reciprocal: *nos encontramos en el metro* (we ran into each other). Noun: *el encuentro* (meeting, encounter; also a sports match in the news). Synonyms: *cruzarse con alguien* (very common, to pass someone, cross paths: *me crucé con tu hermano*), *toparse con* (bump into, stumble on; colloquial-neutral: *me topé con mi ex*), *tropezarse con* (#118), *coincidir con* (to happen to be in the same place: *coincidimos en la boda*). Opposite: *perder de vista*, *evitar a alguien*.",
+   "exAlts": [
+    [
+     "Qué casualidad, me encontré con tu hermano en el metro esta mañana.",
+     "What a coincidence, I bumped into your brother on the subway this morning."
+    ],
+    [
+     "Cuando abrimos la caja, nos encontramos con una sorpresa.",
+     "When we opened the box, we found a surprise."
+    ],
+    [
+     "No me encuentro bien, creo que me voy a ir a casa.",
+     "I don't feel well, I think I'm going to go home."
+    ],
+    [
+     "Al llegar a casa me encontré la puerta abierta y me asusté.",
+     "When I got home I found the door open and got scared."
+    ],
+    [
+     "Siempre que salgo con el perro me encuentro con la vecina del quinto.",
+     "Whenever I go out with the dog I run into the neighbor from the fifth floor."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me encontré con mi ex en una boda y fue un poco incómodo.",
+     "I ran into my ex at a wedding and it was a bit awkward."
+    ],
+    [
+     "Al empezar la obra nos encontramos con un montón de problemas.",
+     "When we started the renovation we came up against loads of problems."
+    ],
+    [
+     "Paseando a Duqui me encontré con un compañero del curro y nos tomamos un café.",
+     "While walking Duqui I bumped into a guy from work and we had a coffee."
+    ],
+    [
+     "¿Cómo te encuentras hoy? ¿Ya se te ha pasado la fiebre?",
+     "How are you feeling today? Has your fever gone down?"
+    ],
+    [
+     "Ojalá no me encuentre con nadie conocido, voy hecho un desastre.",
+     "I hope I don't run into anyone I know, I look like a total mess."
     ]
    ]
   }
