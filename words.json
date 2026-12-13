@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13c",
+ "version": "2026-12-13d",
  "updated": "2026-12-13",
  "decks": [
   {
@@ -11861,6 +11861,61 @@
     [
      "Por ahora solo han confirmado cinco personas para la cena.",
      "So far only five people have confirmed for the dinner."
+    ]
+   ]
+  },
+  {
+   "n": 216,
+   "id": "m216-acudir",
+   "front": "acudir",
+   "back": "to go / come (somewhere, for a reason or because you're called); to turn to (someone for help)",
+   "example": "Si los síntomas no mejoran en tres días, acuda a su centro de salud.",
+   "exampleEn": "If the symptoms don't improve in three days, go to your health center.",
+   "practice": "Cuando tuvo problemas con el casero, acudió a un abogado.",
+   "practiceEn": "When he had problems with the landlord, he went to a lawyer for help.",
+   "notes": "**Formal register: news, official notices, doctors, the police.** You'll read and hear it all the time on the news and in official instructions (*miles de personas acudieron a la manifestación*, *acuda a su centro de salud*, *los bomberos acudieron al lugar*), but in normal conversation it sounds stiff. Great to *understand*, rarely what you'd *say*. **More common everyday versions:** (1) *acudir a un sitio* → just say *ir* / *venir* (*fui al médico*, *vino mucha gente a la fiesta*, *vinieron los bomberos*); (2) *acudir a alguien* (for help) → *recurrir a alguien* (neutral, a bit more natural), *pedir ayuda a alguien* or *ir a ver a alguien* (most natural: *fui a ver a un abogado*, *le pedí ayuda a mi hermano*); (3) *acudir en ayuda / en auxilio de alguien* (to come to someone's aid) is literary/journalistic → say *ayudar a alguien* or *ir a ayudar*. Regular -ir verb (*acudo, acudes, acude*; *acudí, acudió*; subjunctive *acuda*). Key preposition: *a* (*acudir a un sitio / a una cita / a alguien*). Common combos: *acudir a una cita* (to show up for an appointment), *acudir a las urnas* (to go to the polls, news), *acudir a urgencias* (to go to the ER), *acudir a la llamada* (to answer the call), *acudir a los tribunales* (to take it to court), *no acudir* = to not show up (formal). Polite usted imperative *acuda* is the classic official-notice form. Related: *la afluencia* (turnout, flow of people: *gran afluencia de público*), *la asistencia* (attendance). Synonyms: *ir*, *venir*, *presentarse* (to show up), *asistir a* (to attend, false friend: not 'to assist'), *recurrir a*. Opposite: *faltar a* (to miss, not show up: *faltó a la cita*), *no presentarse*.",
+   "exAlts": [
+    [
+     "Miles de personas acudieron a la manifestación el domingo.",
+     "Thousands of people went to the demonstration on Sunday."
+    ],
+    [
+     "Los bomberos acudieron en menos de diez minutos.",
+     "The firefighters arrived in less than ten minutes."
+    ],
+    [
+     "Si no sabes qué hacer, puedes acudir a mí cuando quieras.",
+     "If you don't know what to do, you can come to me whenever you want."
+    ],
+    [
+     "Mucha gente acude a internet antes que al médico.",
+     "A lot of people turn to the internet before the doctor."
+    ],
+    [
+     "El paciente no acudió a la cita y tuvieron que llamarle.",
+     "The patient didn't show up for the appointment and they had to call him."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Anoche Cristina tuvo que acudir a urgencias por un dolor de estómago.",
+     "Last night Cristina had to go to the ER with a stomach ache."
+    ],
+    [
+     "Según la policía, los agentes acudieron al lugar tras recibir varias llamadas.",
+     "According to the police, officers went to the scene after receiving several calls."
+    ],
+    [
+     "Cuando Duqui empezó a cojear, acudimos al veterinario de guardia.",
+     "When Duqui started limping, we took him to the emergency vet."
+    ],
+    [
+     "El domingo hay elecciones y se espera que mucha gente acuda a las urnas.",
+     "There are elections on Sunday and lots of people are expected to go to the polls."
+    ],
+    [
+     "No tenía a quién acudir, así que se lo contó todo a su vecina.",
+     "She had nobody to turn to, so she told her neighbor everything."
     ]
    ]
   }
