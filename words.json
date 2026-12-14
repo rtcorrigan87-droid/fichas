@@ -1,6 +1,6 @@
 {
- "version": "2026-12-13d",
- "updated": "2026-12-13",
+ "version": "2026-12-14a",
+ "updated": "2026-12-14",
  "decks": [
   {
    "id": "fight-club",
@@ -11916,6 +11916,116 @@
     [
      "No tenía a quién acudir, así que se lo contó todo a su vecina.",
      "She had nobody to turn to, so she told her neighbor everything."
+    ]
+   ]
+  },
+  {
+   "n": 217,
+   "id": "m217-amanecer",
+   "front": "amanecer",
+   "back": "to get light, dawn (amanece = it's getting light); to wake up (a certain way); el amanecer = dawn, sunrise",
+   "example": "En verano amanece muy pronto y a las seis ya entra luz por la ventana.",
+   "exampleEn": "In summer it gets light really early and by six there's already light coming in through the window.",
+   "practice": "Estuvimos hablando toda la noche hasta que amaneció.",
+   "practiceEn": "We were talking all night until the sun came up.",
+   "notes": "Very common and useful in everyday Spain Spanish, neutral register. **Three uses:** (1) impersonal verb, it gets light / day breaks (*amanece*, *está amaneciendo*, *ya ha amanecido*); (2) noun *el amanecer* = dawn, sunrise (*un amanecer precioso*, *al amanecer* = at dawn, *antes del amanecer*, *hasta el amanecer*); (3) to wake up a certain way, *amanecer + adjective / con algo* (*he amanecido con dolor de cabeza*, *amaneció con fiebre*, *amanecí de buen humor*), common in Spain, though *despertarse con* is the more everyday option. **Irregular c→zc** (like *conocer*): *amanezco* (rare), subjunctive *amanezca* (super common: *cuando amanezca*, *antes de que amanezca*); preterite is regular (*amaneció*). **Other ways to say 'get light', most everyday first:** *hacerse de día* (the most natural in speech: *ya se ha hecho de día*, *en invierno se hace de día tardísimo*); *salir el sol* (sunrise, very common: *a qué hora sale el sol*); *ya es de día* (it's light already); *clarear* (to start getting light, also the sky clearing after rain, a bit less common, more rural/descriptive); *despuntar el día* / *rayar el alba* (literary, books only); *el alba* (dawn, literary: *al alba*; note *el alba* is feminine, *el* just for sound); *la aurora* (dawn, poetic, also aurora boreal). **Time words that go with it:** *de madrugada* (in the early hours, roughly 1 to 6 AM, super common: *llegué a casa de madrugada*); *la madrugada*; *madrugar* (to get up early, very common) and *el madrugón* (colloquial: *¡menudo madrugón!* = what an early start); *a primera hora* (first thing); *de buena mañana* (colloquial Spain, early in the morning). Proverb: *no por mucho madrugar amanece más temprano* (getting up early won't make the sun rise sooner = you can't rush things). Opposite: *anochecer* (#218), *hacerse de noche*, *atardecer*.",
+   "exAlts": [
+    [
+     "Me desperté con los pájaros justo cuando empezaba a amanecer.",
+     "I woke up to the birds just as it was starting to get light."
+    ],
+    [
+     "Hoy he amanecido con un dolor de cabeza horrible.",
+     "Today I woke up with a horrible headache."
+    ],
+    [
+     "Salimos de casa antes del amanecer para evitar el tráfico.",
+     "We left home before dawn to avoid the traffic."
+    ],
+    [
+     "Cuando amanezca, seguimos con la ruta.",
+     "When it gets light, we'll carry on with the route."
+    ],
+    [
+     "Desde la playa vimos un amanecer precioso.",
+     "From the beach we saw a beautiful sunrise."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Duqui siempre me despierta en cuanto amanece, ni un minuto más tarde.",
+     "Duqui always wakes me up as soon as it gets light, not a minute later."
+    ],
+    [
+     "La fiesta duró hasta el amanecer y luego fuimos a desayunar churros.",
+     "The party went on until dawn and then we went for churros."
+    ],
+    [
+     "Cristina amaneció con fiebre, así que se quedó en casa.",
+     "Cristina woke up with a fever, so she stayed home."
+    ],
+    [
+     "En diciembre no amanece hasta casi las ocho y media.",
+     "In December it doesn't get light until almost half past eight."
+    ],
+    [
+     "Quiero subir al monte para ver amanecer desde arriba.",
+     "I want to climb the hill to watch the sun come up from the top."
+    ]
+   ]
+  },
+  {
+   "n": 218,
+   "id": "m218-anochecer",
+   "front": "anochecer",
+   "back": "to get dark (anochece = it's getting dark); el anochecer = nightfall, dusk",
+   "example": "En invierno anochece tan pronto que salgo del trabajo y ya es de noche.",
+   "exampleEn": "In winter it gets dark so early that I leave work and it's already night.",
+   "practice": "Tenemos que volver al coche antes de que anochezca.",
+   "practiceEn": "We have to get back to the car before it gets dark.",
+   "notes": "Common and useful in Spain, neutral register, though in casual speech people say *hacerse de noche* a bit more. **Two uses:** (1) impersonal verb, it gets dark (*anochece*, *está anocheciendo*, *ya ha anochecido*); (2) noun *el anochecer* = nightfall, dusk (*al anochecer* = at dusk, *antes del anochecer*). **Irregular c→zc**: subjunctive *anochezca* (very common: *antes de que anochezca*, *cuando anochezca*); preterite regular (*anocheció*). Used almost only in third person. **Other ways to say 'get dark', most everyday first:** *hacerse de noche* (the most natural in speech: *en invierno se hace de noche a las seis*, *se nos hizo de noche* = night caught up with us); *oscurecer* (very common too: *oscurece muy pronto*, *ya está oscureciendo*; also c→zc, *oscurezca*; can also mean to darken something: *oscurecer el pelo*); *ya es de noche* (it's dark already); *ponerse el sol* (sunset: *a qué hora se pone el sol*); *la puesta de sol* (the sunset, common noun); *atardecer* (verb = late afternoon turning to evening, and *el atardecer* = sunset, dusk, common: *un atardecer increíble*; more about the golden sunset moment than full darkness); *caer la noche* (a bit literary, also on the news: *al caer la noche*); *el crepúsculo* (twilight, literary/technical); *el ocaso* (sunset, literary, also decline: *el ocaso de su carrera*); *entre dos luces* (in the half-light, a bit literary). **Related:** *la noche*, *nocturno* (night-time adj), *trasnochar* (to stay up late), *a última hora de la tarde* (late afternoon/early evening). Expression: *de la noche a la mañana* = overnight, all of a sudden (*cambió de la noche a la mañana*). Opposite: *amanecer* (#217), *hacerse de día*, *salir el sol*.",
+   "exAlts": [
+    [
+     "Al anochecer las calles del pueblo se quedaron vacías.",
+     "At nightfall the village streets were empty."
+    ],
+    [
+     "Estaba anocheciendo cuando por fin llegamos al hotel.",
+     "It was getting dark when we finally got to the hotel."
+    ],
+    [
+     "En junio no anochece hasta casi las diez.",
+     "In June it doesn't get dark until almost ten."
+    ],
+    [
+     "Me encanta pasear por la playa al anochecer.",
+     "I love walking on the beach at dusk."
+    ],
+    [
+     "Anocheció de repente y nos quedamos a oscuras en mitad del camino.",
+     "Night fell suddenly and we were left in the dark halfway along the path."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Saco a Duqui antes de que anochezca porque luego hace mucho frío.",
+     "I take Duqui out before it gets dark because afterwards it's really cold."
+    ],
+    [
+     "Cuando anochece, el barrio se llena de gente tomando algo en las terrazas.",
+     "When it gets dark, the neighborhood fills up with people having a drink on the terraces."
+    ],
+    [
+     "Ya estaba anocheciendo y todavía no habíamos encontrado la casa rural.",
+     "It was already getting dark and we still hadn't found the cottage."
+    ],
+    [
+     "Con el cambio de hora anochece una hora antes.",
+     "With the clock change it gets dark an hour earlier."
+    ],
+    [
+     "Llegamos a la cima justo al anochecer y las vistas eran increíbles.",
+     "We reached the top right at dusk and the views were amazing."
     ]
    ]
   }
