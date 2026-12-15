@@ -1,6 +1,6 @@
 {
- "version": "2026-12-14a",
- "updated": "2026-12-14",
+ "version": "2026-12-15a",
+ "updated": "2026-12-15",
  "decks": [
   {
    "id": "fight-club",
@@ -12026,6 +12026,391 @@
     [
      "Llegamos a la cima justo al anochecer y las vistas eran increíbles.",
      "We reached the top right at dusk and the views were amazing."
+    ]
+   ]
+  },
+  {
+   "n": 219,
+   "id": "m219-ponerse-adjetivo",
+   "front": "ponerse + adjetivo",
+   "back": "to get / go / turn + adjective (a quick, temporary change in mood, health or look): se puso rojo = he went red",
+   "example": "Cada vez que tengo que hablar en público me pongo muy nervioso.",
+   "exampleEn": "Every time I have to speak in public I get really nervous.",
+   "practice": "Cuando le preguntaron por su ex, se puso rojo como un tomate.",
+   "practiceEn": "When they asked him about his ex, he went red as a tomato.",
+   "notes": "Super common and useful, neutral register: the default way to say get / go / turn + adjective for moods, health and looks. **Context, when to use it:** a quick change, often sudden and usually temporary, that you expect to pass. Emotions (*me pongo nervioso*, *se puso triste*, *se puso de mala leche* = he got in a foul mood, colloquial); health (*se puso enfermo*, *ponerse malo* = get sick, very Spain); colour and looks (*se puso rojo*, *se puso pálido*, *se ha puesto morena* = she's got a tan, *se ha puesto muy fuerte*); behaviour (*se puso muy pesado* = he got really annoying, *no te pongas así* = don't be like that, super common). **vs. the other 'become' verbs:** if the emotion has its own verb, natives usually prefer that (*se enfadó* sounds more natural than *se puso enfadado*, see #220); for a lasting change in someone's character use *volverse* (#222); for the state you're left in after something happens use *quedarse* (#223). Only with adjectives or *de* + phrase, never with a noun (*se puso médico* is wrong, say *se hizo médico*). **Irregular:** *me pongo*; preterite *me puse, se puso, nos pusimos, se pusieron*; participle *puesto*; imperative *ponte*; subjunctive *se ponga*. **Other meanings of ponerse, don't mix them up:** put on clothes (*ponte el abrigo*), *ponerse a + infinitive* = start to (#121), *ponerse al día* (#82), *ponerse las pilas* (#72), come to the phone (*¿se puede poner Cristina?*), the sun setting (*se pone el sol*). **Expressions:** *ponerse como una moto* (get super wound up / hyped, colloquial), *ponerse hecho una fiera* (go ballistic), *ponerse las botas* (stuff yourself), *ponerse en contacto con* (get in touch with).",
+   "exAlts": [
+    [
+     "No te pongas así, que solo era una broma.",
+     "Don't be like that, it was only a joke."
+    ],
+    [
+     "Mi madre se puso malísima el fin de semana y tuvimos que llevarla a urgencias.",
+     "My mum got really sick at the weekend and we had to take her to the ER."
+    ],
+    [
+     "Se puso muy pesado con lo del fútbol y al final nos fuimos.",
+     "He got really annoying about the football thing and in the end we left."
+    ],
+    [
+     "Cristina se ha puesto morenísima en la playa.",
+     "Cristina has got a really dark tan at the beach."
+    ],
+    [
+     "En cuanto vio la factura, se puso pálido.",
+     "As soon as he saw the bill, he went pale."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Duqui se pone loquísimo cuando oye las llaves.",
+     "Duqui goes crazy when he hears the keys."
+    ],
+    [
+     "Me puse de muy mala leche cuando vi que me habían rayado el coche.",
+     "I got in a really foul mood when I saw they'd scratched my car."
+    ],
+    [
+     "Si no comes nada, te vas a poner malo.",
+     "If you don't eat anything, you're going to get sick."
+    ],
+    [
+     "Se puso muy contenta cuando le dieron la noticia.",
+     "She got really happy when they gave her the news."
+    ],
+    [
+     "Con tanto gimnasio te has puesto fortísimo.",
+     "With all that gym you've got really strong."
+    ]
+   ]
+  },
+  {
+   "n": 220,
+   "id": "m220-verbos-reflexivos-de-cambio",
+   "front": "get + emoción / estado con verbo reflexivo: enfadarse, cabrearse, mosquearse, preocuparse, agobiarse, aburrirse, cansarse, hartarse, asustarse, emocionarse, enamorarse, emborracharse, mojarse, perderse, casarse",
+   "back": "enfadarse = get angry; cabrearse = get pissed off; mosquearse = get annoyed / suspicious; preocuparse = get worried; agobiarse = get stressed, overwhelmed; aburrirse = get bored; cansarse = get tired; hartarse = get fed up; asustarse = get scared; emocionarse = get emotional / excited; enamorarse = fall in love; emborracharse = get drunk; mojarse = get wet; perderse = get lost; casarse = get married",
+   "example": "Me aburro muchísimo en las reuniones del trabajo.",
+   "exampleEn": "I get really bored in work meetings.",
+   "practice": "Se cabreó un montón porque nadie le avisó del cambio de planes.",
+   "practiceEn": "He got really pissed off because nobody told him about the change of plans.",
+   "notes": "All very common in everyday Spain. **Context:** for a lot of 'get + emotion / state', Spanish has one reflexive verb, and natives reach for it before *ponerse* + adjective (#219): *se enfadó* is more natural than *se puso enfadado*. The *se* means the change happens to you; drop it and the verb means causing it in someone else: *me aburro* (I get bored) vs *me aburres* (you bore me); *me preocupo* (I get worried) vs *me preocupa* (it worries me). **Register:** *cabrearse* and *mosquearse* are colloquial (fine with friends and at work chat, not in a formal email); *agobiarse* is very Spain and super common (*no te agobies* = don't stress); the rest are neutral. **Prepositions:** *enfadarse con alguien / por algo*; *preocuparse por*; *cansarse de* / *hartarse de*; *aburrirse de / con*; *asustarse de / con*; *emocionarse con*; *enamorarse de* (not 'con'!); *casarse con* (not 'de'!). **Watch out:** *emocionarse* = get emotional (tear up) OR get excited, context decides; *excitarse* is sexual, avoid it. *Nervous* has no own verb: it's *ponerse nervioso*. *Molestarse* = get offended / bothered. **More of the same pattern:** *alegrarse* (be glad), *sorprenderse* (be surprised), *rayarse* (#185), *cortarse* (get shy, colloquial), *calmarse / tranquilizarse* (calm down), *dormirse* (fall asleep), *ensuciarse* (get dirty), *hacerse daño* (get hurt), *mejorarse* (get better: *¡que te mejores!*). **Physical changes, no se:** *engordar* (put on weight), *adelgazar* (lose weight), *envejecer* (get old), *crecer* (grow), *empeorar* (get worse); *enriquecerse* (get rich) is a bit formal, say *hacerse rico* (#221).",
+   "exAlts": [
+    [
+     "No te agobies, que tenemos tiempo de sobra.",
+     "Don't stress, we've got loads of time."
+    ],
+    [
+     "Mi madre se preocupa si no la llamo los domingos.",
+     "My mum gets worried if I don't call her on Sundays."
+    ],
+    [
+     "Mi jefe se enfadó conmigo por llegar tarde otra vez.",
+     "My boss got angry with me for being late again."
+    ],
+    [
+     "Me emocioné un poco en la boda de mi hermana.",
+     "I got a bit emotional at my sister's wedding."
+    ],
+    [
+     "Se enamoró de una chica de Sevilla y se quedó a vivir allí.",
+     "He fell in love with a girl from Seville and stayed to live there."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me cansé de esperar y me fui a casa.",
+     "I got tired of waiting and went home."
+    ],
+    [
+     "Duqui se asusta cada vez que hay tormenta.",
+     "Duqui gets scared every time there's a storm."
+    ],
+    [
+     "Se mosqueó porque no le invitamos a la cena.",
+     "He got annoyed because we didn't invite him to the dinner."
+    ],
+    [
+     "Nos perdimos dos veces antes de encontrar el restaurante.",
+     "We got lost twice before finding the restaurant."
+    ],
+    [
+     "Salí sin paraguas y me mojé de arriba abajo.",
+     "I went out without an umbrella and got soaked from head to toe."
+    ]
+   ]
+  },
+  {
+   "n": 221,
+   "id": "m221-hacerse",
+   "front": "hacerse + profesión / adjetivo; se me hace + adjetivo",
+   "back": "to become (a change you choose or work for: job, beliefs, gradual change); se me hace largo = it feels long to me",
+   "example": "Después de ver aquel documental, se hizo vegano.",
+   "exampleEn": "After watching that documentary, he became vegan.",
+   "practice": "La película estaba bien, pero se me hizo larguísima.",
+   "practiceEn": "The film was OK, but it felt really long to me.",
+   "notes": "Very common, neutral register. **Context:** a change that's chosen, worked for or gradual: profession (*se hizo abogado*), beliefs and lifestyle (*se hizo vegano*, *se hizo budista*, *se hizo del Madrid* = became a Madrid fan), money and fame (*se hizo rico*, *se hizo famoso*), and time passing (*se hace tarde*, *se hizo de noche*, see #217-218). **Se me hace + adjective** = it feels / seems (to me), super common in speech: *se me hizo larguísimo* (it felt so long), *se me hace raro* (it feels weird), *se me hace difícil*, *se me hace cuesta arriba* (it's an uphill struggle). **vs. the others:** *hacerse* = you chose or worked for it; *volverse* (#222) = it just happened to your character (*se volvió loco*, not *se hizo loco*); *llegar a ser* (#224) = reaching a high position after a long road; *convertirse en* (#225) = transforming into a different thing (*se convirtió en un problema*, not *se hizo un problema*). **Useful expressions:** *hacerse mayor* (grow up / get old), *hacerse amigo de alguien* (become friends), *hacerse el tonto / el dormido / el sueco* (play dumb / pretend to be asleep / pretend not to hear, very common), *hacerse daño* (get hurt), *hacerse a algo* (get used to it, *acostumbrarse* is more common), *hacerse viral* (#110). **Irregular:** *me hago*; preterite *me hice, se hizo, nos hicimos, se hicieron*; participle *hecho*; imperative *hazte*; subjunctive *se haga*.",
+   "exAlts": [
+    [
+     "Su padre quería que fuera abogado, pero se hizo cocinero.",
+     "His dad wanted him to be a lawyer, but he became a chef."
+    ],
+    [
+     "Venga, vámonos, que se está haciendo tarde.",
+     "Come on, let's go, it's getting late."
+    ],
+    [
+     "Se hizo rico vendiendo pisos antes de la crisis.",
+     "He got rich selling flats before the crisis."
+    ],
+    [
+     "Al principio no nos caíamos bien, pero al final nos hicimos muy amigos.",
+     "At first we didn't like each other, but in the end we became really good friends."
+    ],
+    [
+     "Se me hace raro volver a la oficina después de tantos meses en casa.",
+     "It feels weird to me going back to the office after so many months at home."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mis padres se están haciendo mayores y me preocupa.",
+     "My parents are getting old and it worries me."
+    ],
+    [
+     "No te hagas el tonto, sabes perfectamente de qué hablo.",
+     "Don't play dumb, you know perfectly well what I'm talking about."
+    ],
+    [
+     "Se hizo famosa por un vídeo que subió a TikTok.",
+     "She became famous because of a video she posted on TikTok."
+    ],
+    [
+     "Se me hizo muy cuesta arriba el último mes de trabajo.",
+     "The last month of work felt like a real uphill struggle."
+    ],
+    [
+     "Mi hermano se hizo del Atleti solo para fastidiar a mi padre.",
+     "My brother became an Atleti fan just to annoy my dad."
+    ]
+   ]
+  },
+  {
+   "n": 222,
+   "id": "m222-volverse",
+   "front": "volverse + adjetivo",
+   "back": "to become, turn, go (a deeper, lasting change in character or nature, often for the worse): se volvió loco = he went crazy",
+   "example": "Desde que le ascendieron se ha vuelto muy borde con todo el mundo.",
+   "exampleEn": "Since he got promoted he's become really rude to everyone.",
+   "practice": "Con tanto ruido en el piso de arriba me voy a volver loco.",
+   "practiceEn": "With so much noise in the flat upstairs I'm going to go crazy.",
+   "notes": "Common, neutral register. **Context:** a deeper, longer-lasting change in who someone is (or what something is like), usually not chosen, often for the worse or unexpected: *se ha vuelto muy borde* (he's got really rude), *se volvió loco*, *se ha vuelto tacaño*, *se volvió más tranquilo con los años*. Works for things too: *la situación se volvió insoportable*, *el cielo se volvió negro*. **vs. ponerse (#219):** *se puso triste* = he got sad (right now, it'll pass) vs *se volvió una persona triste* = he became a sad person (changed who he is). **vs. hacerse (#221):** *hacerse* is chosen or worked for (*se hizo rico* by working), *volverse* just happens. Can take *un / una* + noun for a type of person: *se volvió un pesado*, *se ha vuelto un friki*. **Irregular o→ue:** *me vuelvo, se vuelve*; participle *vuelto* (not volvido!); subjunctive *se vuelva*. **Don't confuse:** *volver* = come back; *volver a + infinitive* = do again (*volví a llamar*); *volverse* can also mean turn around (*se volvió para mirarme*, more everyday: *darse la vuelta*). **Expressions:** *volverse loco* (go crazy), *me vuelve loco algo* (I'm crazy about it, very common), *me estoy volviendo loco* (I'm losing it), *volverse loco de alegría*.",
+   "exAlts": [
+    [
+     "Con los años se ha vuelto mucho más tranquilo.",
+     "Over the years he's become much calmer."
+    ],
+    [
+     "La situación en el trabajo se volvió insoportable y acabé dimitiendo.",
+     "The situation at work became unbearable and I ended up quitting."
+    ],
+    [
+     "Se ha vuelto un friki del gimnasio y no habla de otra cosa.",
+     "He's become a gym freak and doesn't talk about anything else."
+    ],
+    [
+     "Desde que tiene dinero se ha vuelto muy tacaño, qué curioso.",
+     "Since he's had money he's become really stingy, funny that."
+    ],
+    [
+     "De repente el cielo se volvió negro y empezó a granizar.",
+     "Suddenly the sky turned black and it started to hail."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me vuelve loco el jamón ibérico.",
+     "I'm crazy about Iberian ham."
+    ],
+    [
+     "No sé qué le pasa, se ha vuelto muy desconfiada.",
+     "I don't know what's up with her, she's become really distrustful."
+    ],
+    [
+     "Antes era muy abierto, pero se volvió muy cerrado después del divorcio.",
+     "He used to be very open, but he became really closed off after the divorce."
+    ],
+    [
+     "El barrio se ha vuelto carísimo con tanto piso turístico.",
+     "The neighborhood has become really expensive with all the tourist flats."
+    ],
+    [
+     "Duqui se ha vuelto un poco gruñón con la edad.",
+     "Duqui has got a bit grumpy with age."
+    ]
+   ]
+  },
+  {
+   "n": 223,
+   "id": "m223-quedarse",
+   "front": "quedarse + adjetivo / quedarse sin algo",
+   "back": "to end up, be left, go (the result of something, usually sudden or permanent): se quedó ciego = he went blind; me quedé sin palabras = I was speechless",
+   "example": "Cuando me lo contó, me quedé sin palabras.",
+   "exampleEn": "When she told me, I was speechless.",
+   "practice": "Anoche me quedé dormido en el sofá con la tele puesta.",
+   "practiceEn": "Last night I fell asleep on the sofa with the TV on.",
+   "notes": "Very common and really useful, neutral register. **Context:** the state you're left in as a result of something, often sudden, unexpected or permanent: *se quedó ciego / sordo / calvo*, *se quedó viuda*, *se quedó embarazada* (got pregnant, the normal way to say it), *me quedé helado* (I froze, was stunned), *me quedé dormido* (I fell asleep, also I overslept!), *me quedé en blanco* (my mind went blank). **Quedarse sin + noun** = run out of / be left without, super common: *me quedé sin palabras / sin batería / sin trabajo / sin dinero / sin entradas*. **vs. ponerse (#219):** *se puso nervioso* (a reaction that passes) vs *se quedó sordo* (the lasting result). **Colloquial Spain expressions:** *quedarse de piedra* / *quedarse a cuadros* / *quedarse flipando* (be gobsmacked), *quedarse con la boca abierta* (be amazed), *quedarse frito* (crash out asleep), *quedarse más tranquilo* (feel reassured), *quedarse corto* (fall short, underestimate: *me quedé corto con la comida*), *quedarse con la copla* (get the gist, catch on). **Other meanings:** stay (*me quedo en casa*), keep (*quédate con el cambio* = keep the change, *me quedo con este* = I'll take this one), and without se, *quedar* = meet up (*¿quedamos?*). Regular -ar verb.",
+   "exAlts": [
+    [
+     "Su abuelo se quedó ciego a los ochenta años.",
+     "His grandfather went blind at eighty."
+    ],
+    [
+     "Me quedé sin batería justo cuando tenía que llamar al taxi.",
+     "My phone died right when I had to call the taxi."
+    ],
+    [
+     "Se quedó embarazada al poco de casarse.",
+     "She got pregnant shortly after getting married."
+    ],
+    [
+     "Me quedé de piedra cuando vi el precio.",
+     "I was gobsmacked when I saw the price."
+    ],
+    [
+     "En el examen me quedé en blanco y no pude escribir nada.",
+     "In the exam my mind went blank and I couldn't write anything."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Con la crisis mucha gente se quedó sin trabajo.",
+     "With the crisis a lot of people lost their jobs."
+    ],
+    [
+     "Me quedo más tranquilo sabiendo que habéis llegado bien.",
+     "I feel better knowing you've got there OK."
+    ],
+    [
+     "Se quedó viuda muy joven y crió sola a tres hijos.",
+     "She was widowed very young and raised three kids on her own."
+    ],
+    [
+     "Al ver a su ex con otro, se quedó helado.",
+     "Seeing his ex with someone else, he froze."
+    ],
+    [
+     "Hoy me he quedado dormido y he llegado tarde al curro.",
+     "Today I overslept and got to work late."
+    ]
+   ]
+  },
+  {
+   "n": 224,
+   "id": "m224-llegar-a-ser",
+   "front": "llegar a ser",
+   "back": "to become, get to be (reaching a status after a long process); puede llegar a ser = it can get (really)...",
+   "example": "Empezó de becario y llegó a ser director general de la empresa.",
+   "exampleEn": "He started as an intern and became the company's CEO.",
+   "practice": "Mi vecino puede llegar a ser muy pesado cuando habla de política.",
+   "practiceEn": "My neighbor can get really tiresome when he talks about politics.",
+   "notes": "Correct and understood everywhere, but a bit wordy and leans formal / written; in conversation you'll hear it less than the others. **Context:** reaching a status, position or level after a long process or effort, often with a sense of achievement: *llegó a ser director*, *llegó a ser una de las mejores del mundo*. **More common everyday versions:** *llegar a* + job without *ser* (*llegó a director*, *llegó a capitán*); *acabar / terminar siendo* (ended up being: *acabó siendo director*); *hacerse* (#221) for a job you chose; *convertirse en* (#225) for a transformation. **The really useful spoken use:** *puede llegar a ser* + adjective = it can get (really)...: *puede llegar a ser muy pesado*, *el tráfico puede llegar a ser horrible*. **Bonus, acabar / terminar + gerund or adjective** = to end up, very common in speech: *acabó trabajando en un bar*, *terminé harto*, *acabamos discutiendo*. Related: *llegar a + infinitive* (#122: *llegué a pensar que...* = I even came to think). **Irregular:** *llegar* only changes spelling (*llegué*, subjunctive *llegue*); *ser* is the irregular part (*llegó a ser*, *llegaría a ser*).",
+   "exAlts": [
+    [
+     "Llegó a ser una de las mejores tenistas del mundo.",
+     "She became one of the best tennis players in the world."
+    ],
+    [
+     "Nunca pensé que llegaría a ser tan importante para mí.",
+     "I never thought he'd become so important to me."
+    ],
+    [
+     "Con mucho esfuerzo llegó a ser jefe de cocina en un restaurante con estrella Michelin.",
+     "With a lot of effort he became head chef at a Michelin-starred restaurant."
+    ],
+    [
+     "El calor en agosto puede llegar a ser insoportable.",
+     "The heat in August can get unbearable."
+    ],
+    [
+     "Su sueño era llegar a ser piloto de aviones.",
+     "His dream was to become an airline pilot."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Quería ser futbolista, pero acabó trabajando en un bar.",
+     "He wanted to be a footballer, but he ended up working in a bar."
+    ],
+    [
+     "Entró en el banco a los veinte años y llegó a director de sucursal.",
+     "He joined the bank at twenty and made it to branch manager."
+    ],
+    [
+     "Esto puede llegar a ser un problema serio si no lo arreglamos ya.",
+     "This could become a serious problem if we don't fix it now."
+    ],
+    [
+     "Al final terminé harto de tantas reuniones.",
+     "In the end I got fed up with so many meetings."
+    ],
+    [
+     "Si sigues así, llegarás a ser alguien en este mundillo.",
+     "If you keep this up, you'll become someone in this business."
+    ]
+   ]
+  },
+  {
+   "n": 225,
+   "id": "m225-convertirse-en",
+   "front": "convertirse en + sustantivo",
+   "back": "to turn into, become (a transformation into something else; only with nouns): se convirtió en un problema = it turned into a problem",
+   "example": "Lo que empezó como una broma se convirtió en un problema serio.",
+   "exampleEn": "What started as a joke turned into a serious problem.",
+   "practice": "En pocos años Madrid se ha convertido en una ciudad carísima.",
+   "practiceEn": "In just a few years Madrid has become a really expensive city.",
+   "notes": "Common in speech and very common in writing and on the news, neutral register. **Context:** a transformation into something different, and it only goes with nouns, never adjectives: *se convirtió en un problema*, *la casa se convirtió en un hotel*, *el agua se convierte en hielo*, *se ha convertido en mi mejor amigo*. **Key preposition:** always *en* (not 'a'). **vs. the others:** with an adjective use *ponerse* (#219) or *volverse* (#222) (*se volvió loco*, never *se convirtió en loco*); for a chosen job *hacerse* (#221) is more natural (*se hizo médico*; *se convirtió en médico* sounds like a big life story). **Irregular e→ie / e→i** (like *sentir*): *me convierto, se convierte*; preterite *se convirtió, se convirtieron*; gerund *convirtiendo*; subjunctive *se convierta*. **Related:** *convertir algo en algo* (to turn something into something: *convirtieron la fábrica en pisos*), *la conversión*, *transformarse en* (a bit more formal). Expressions: *convertirse en un infierno* (turn into hell), *convertirse en una costumbre* (become a habit). **Skip:** *devenir* exists but it's literary / philosophical, nobody says it.",
+   "exAlts": [
+    [
+     "Mi compañero de piso se ha convertido en mi mejor amigo.",
+     "My flatmate has become my best friend."
+    ],
+    [
+     "Cuando hace mucho frío, el agua se convierte en hielo.",
+     "When it's very cold, water turns into ice."
+    ],
+    [
+     "Han convertido la antigua fábrica del barrio en un hotel de lujo.",
+     "They've turned the neighborhood's old factory into a luxury hotel."
+    ],
+    [
+     "El vídeo se convirtió en lo más visto del día.",
+     "The video became the most-watched thing of the day."
+    ],
+    [
+     "La cena familiar se convirtió en una discusión de dos horas.",
+     "The family dinner turned into a two-hour argument."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Correr se ha convertido en mi forma de desconectar.",
+     "Running has become my way of switching off."
+    ],
+    [
+     "Este piso se convierte en un horno en verano.",
+     "This flat turns into an oven in summer."
+    ],
+    [
+     "La mudanza se convirtió en un infierno.",
+     "The move turned into hell."
+    ],
+    [
+     "No quiero que esto se convierta en una costumbre.",
+     "I don't want this to become a habit."
+    ],
+    [
+     "El chico tímido de clase se convirtió en el alma de la fiesta.",
+     "The shy kid from class became the life of the party."
     ]
    ]
   }
