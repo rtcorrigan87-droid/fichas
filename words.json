@@ -1,6 +1,6 @@
 {
- "version": "2026-12-15a",
- "updated": "2026-12-15",
+ "version": "2026-12-16a",
+ "updated": "2026-12-16",
  "decks": [
   {
    "id": "fight-club",
@@ -10553,7 +10553,7 @@
    "exampleEn": "I was blown away by the concert, it was the best thing I've seen in years.",
    "practice": "¿Le has dicho eso a tu jefe? ¡Estoy flipando!",
    "practiceEn": "You said that to your boss? I can't believe it!",
-   "notes": "Very common, colloquial (Spain). *Flipar (con algo)* = to be amazed or shocked. *¡Flipas!* = you'll freak / can you believe it. *Me flipa...* = I'm crazy about, I love (works like *gustar*: *me flipan las motos*). *Estoy flipando* = I can't believe it (shock or annoyance). *Flipar en colores* = to be totally blown away. *¡Tú flipas!* = you're dreaming / are you crazy? Adjectives: *flipante* (amazing, mind-blowing); *flipado/a* (someone full of themselves or delusional: *es un flipado*). From English 'flip (out)'. Synonyms: *alucinar* (*alucino*, very common too), *quedarse loco*, *molar* (#193) for liking. Regular -ar.",
+   "notes": "Very common, colloquial (Spain). *Flipar (con algo)* = to be amazed or shocked. *¡Flipas!* = you'll freak / can you believe it. *Me flipa...* = I'm crazy about, I love (works like *gustar*: *me flipan las motos*). *Estoy flipando* = I can't believe it (shock or annoyance). *Flipar en colores* = to be totally blown away. *¡Tú flipas!* = you're dreaming / are you crazy? Adjectives: *flipante* (amazing, mind-blowing); *flipado/a* (someone full of themselves or delusional: *es un flipado*). From English 'flip (out)'. Synonyms: *alucinar* (*alucino*, very common too), *quedarse loco*, *molar* (#193) for liking. Regular -ar. **As 'excited':** flipar is more 'blown away' than looking-forward excitement, so use it for the buzz during or after something (*flipé con el concierto*, *los niños flipan con la nieve*). For looking forward to something use *hacer ilusión* (#229) or *tener ganas de*; for a plan or new stage *estar ilusionado* (#230). *Estar flipado con algo* = to be crazy about / obsessed with it (*está flipado con su moto nueva*).",
    "exAlts": [
     [
      "Vas a flipar cuando veas el piso nuevo.",
@@ -12411,6 +12411,336 @@
     [
      "El chico tímido de clase se convirtió en el alma de la fiesta.",
      "The shy kid from class became the life of the party."
+    ]
+   ]
+  },
+  {
+   "n": 226,
+   "id": "m226-alegrarse-de",
+   "front": "alegrarse (de / por)",
+   "back": "to be glad, happy (about news or something that happens); ¡me alegro! = I'm glad / good to hear",
+   "example": "—Al final me han dado el trabajo. —¡Me alegro mucho por ti!",
+   "exampleEn": "—In the end they gave me the job. —I'm so happy for you!",
+   "practice": "Me alegro de que hayas venido, te echábamos de menos.",
+   "practiceEn": "I'm glad you came, we missed you.",
+   "notes": "Very common, everyday, all registers. **When to use it:** reacting to news or something that happens, yours or someone else's. It's THE reply when someone tells you good news: *¡Me alegro!*, *Me alegro mucho por ti*. Also for seeing someone: *me alegro de verte*. It's a reaction, not a mood: for a general state use *estar contento* or *ser feliz*, never *me alegro*. **Key prepositions:** *alegrarse de* + noun / infinitive (*me alegro de verte*), *alegrarse de que* + subjunctive (*me alegro de que estés bien*), *alegrarse por* + person (*me alegro por ti*). In speech the *de* often drops before *que* (*me alegro que...*), very common even if the 'proper' form is *de que*. **Related:** *alegre* (cheerful person or place; *un poco alegre* also = tipsy), *la alegría* (joy; *¡qué alegría!* = how lovely!), *alegrar* (to cheer up: *me alegró el día* = it made my day). **Opposite reaction:** *lo siento* / *¡qué pena!* for bad news. Regular -ar verb.",
+   "exAlts": [
+    [
+     "Me alegro de verte, ¡cuánto tiempo!",
+     "Good to see you, it's been ages!"
+    ],
+    [
+     "Nos alegramos mucho cuando nos dieron la noticia.",
+     "We were really happy when they gave us the news."
+    ],
+    [
+     "Me alegro de que te haya gustado la cena.",
+     "I'm glad you liked the dinner."
+    ],
+    [
+     "Esa llamada me alegró el día.",
+     "That call made my day."
+    ],
+    [
+     "¡Qué alegría verte por aquí!",
+     "How lovely to see you here!"
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me alegro de que todo haya salido bien en la operación.",
+     "I'm glad everything went well with the operation."
+    ],
+    [
+     "Mi madre se alegró muchísimo cuando le dije que iba a ir en Navidad.",
+     "My mom was over the moon when I told her I was going home for Christmas."
+    ],
+    [
+     "—He aprobado el examen de conducir. —¡Me alegro un montón!",
+     "—I passed my driving test. —That's great news!"
+    ],
+    [
+     "Me alegro por ellos, se lo merecen.",
+     "I'm happy for them, they deserve it."
+    ],
+    [
+     "No sabes cuánto me alegro de oír eso.",
+     "You have no idea how glad I am to hear that."
+    ]
+   ]
+  },
+  {
+   "n": 227,
+   "id": "m227-estar-encantado",
+   "front": "estar encantado/a (con / de)",
+   "back": "to be delighted, really pleased (with something); happy to (do something); encantado/a = nice to meet you",
+   "example": "Estamos encantados con el piso nuevo, tiene muchísima luz.",
+   "exampleEn": "We're delighted with the new apartment, it gets loads of light.",
+   "practice": "—¿Te importa ayudarme con la mudanza? —No, qué va, encantado.",
+   "practiceEn": "—Do you mind helping me with the move? —Not at all, happy to.",
+   "notes": "Very common, everyday Spain. **When to use it:** being really pleased with something you have or how something turned out (*estoy encantado con el resultado / con el gimnasio / con mi jefe*), or happily agreeing to do something (*encantado de ayudarte*, or just *¡encantado!* = happy to / I'd love to). Stronger than *contento*, lighter and less emotional than *feliz*. Also the standard thing to say when you meet someone: *encantado* (man) / *encantada* (woman) = nice to meet you. **Agreement:** it matches the speaker: you say *encantado*, Cristina says *encantada*; plural *encantados/as*. **ser vs estar:** *estar encantado* = delighted; *ser encantador/a* = to be charming (*tu madre es encantadora*). **Key prepositions:** *encantado con* + thing / person, *encantado de* + infinitive (*encantado de conocerte*), *encantado de que* + subjunctive. **Related:** *encantar* (to love, works like *gustar*: *me encanta*), *encantador/a* (charming), *el encanto* (charm; *es un encanto* = he / she is a sweetheart). **Expression:** *encantado de la vida* = thrilled to bits, often a bit ironic (*y él, encantado de la vida*).",
+   "exAlts": [
+    [
+     "Encantado de conocerte, Cristina me ha hablado mucho de ti.",
+     "Nice to meet you, Cristina has told me a lot about you."
+    ],
+    [
+     "Mis padres están encantados con el nuevo médico.",
+     "My parents are delighted with their new doctor."
+    ],
+    [
+     "Si necesitas algo, me lo dices, encantado de ayudarte.",
+     "If you need anything, just tell me, happy to help."
+    ],
+    [
+     "Está encantada con su trabajo nuevo, por fin cobra lo que se merece.",
+     "She's thrilled with her new job, she's finally getting paid what she deserves."
+    ],
+    [
+     "Le dijeron que podía salir antes y él, encantado de la vida.",
+     "They told him he could leave early and he was thrilled to bits."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Estoy encantado con el gimnasio nuevo, nunca hay que esperar para las máquinas.",
+     "I'm really happy with the new gym, you never have to wait for the machines."
+    ],
+    [
+     "Duqui está encantado con su cama nueva.",
+     "Duqui loves his new bed."
+    ],
+    [
+     "Los clientes quedaron encantados con la presentación.",
+     "The clients were delighted with the presentation."
+    ],
+    [
+     "—¿Vienes a cenar el sábado? —¡Encantada!",
+     "—Are you coming to dinner on Saturday? —I'd love to!"
+    ],
+    [
+     "Tu madre es encantadora, me cayó genial.",
+     "Your mom is lovely, I really liked her."
+    ]
+   ]
+  },
+  {
+   "n": 228,
+   "id": "m228-estar-de-buen-rollo",
+   "front": "estar de buen rollo / estar de buenas",
+   "back": "to be in a good mood, in good spirits; (between people) to be on good terms",
+   "example": "Hoy todo el mundo está de buen rollo en la oficina porque es viernes.",
+   "exampleEn": "Everyone's in a good mood at the office today because it's Friday.",
+   "practice": "Hoy el jefe está de buenas, aprovecha para pedirle el día libre.",
+   "practiceEn": "The boss is in a good mood today, take the chance to ask for the day off.",
+   "notes": "Colloquial and very common in Spain. Great with friends, family and relaxed coworkers; a bit too casual for formal settings, where you'd say *estar de buen humor*. **When to use it:** someone's mood right now, especially when it's noticeable or useful (*está de buenas, pídeselo ahora*). *Estar / quedar de buen rollo* also means no tension between people: *al final quedamos de buen rollo* (we ended on good terms). **vs. contento:** *contento* is about something specific (*contento con el piso*); *de buen rollo / de buenas* is your general mood that day. **Versions:** *estar de buenas* (very common, all ages) ↔ *estar de malas* (in a bad mood); *estar de buen humor* (neutral, works anywhere) ↔ *estar de mal humor*; *estar de mal rollo* (in a bad mood, or bad vibes between people); *tener el día tonto* (be in a funny / off mood). **Related:** *buen rollo* (#87, good vibes, good atmosphere; *tener buen rollo con alguien* = get on well), *ser un rollo* (#79). **Careful:** *rollo* has other meanings: *¡qué rollo!* = what a drag, *tener un rollo con alguien* = have a fling.",
+   "exAlts": [
+    [
+     "Desde que empezó las vacaciones está de buen rollo con todo el mundo.",
+     "Since he started his holidays he's been in a great mood with everyone."
+    ],
+    [
+     "Al final hablamos y quedamos de buen rollo.",
+     "In the end we talked and left things on good terms."
+    ],
+    [
+     "No le digas nada hoy, que está de malas.",
+     "Don't say anything to him today, he's in a bad mood."
+    ],
+    [
+     "Me levanté de buen humor y no paré de cantar en la ducha.",
+     "I woke up in a good mood and didn't stop singing in the shower."
+    ],
+    [
+     "Estás muy de buenas hoy, ¿te ha tocado la lotería?",
+     "You're in a really good mood today, did you win the lottery?"
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina está de buen rollo desde que le dieron las vacaciones.",
+     "Cristina's been in a good mood since she got her holidays."
+    ],
+    [
+     "Si está de malas, mejor no le pidas nada.",
+     "If he's in a bad mood, better not ask him for anything."
+    ],
+    [
+     "Después del gimnasio siempre estoy de buen rollo.",
+     "After the gym I'm always in a good mood."
+    ],
+    [
+     "Terminamos la reunión de buen rollo, sin discusiones.",
+     "We finished the meeting on good terms, no arguments."
+    ],
+    [
+     "Mi vecino hoy está de buenas, hasta me ha saludado.",
+     "My neighbor's in a good mood today, he even said hi to me."
+    ]
+   ]
+  },
+  {
+   "n": 229,
+   "id": "m229-hacer-ilusion",
+   "front": "hacer ilusión (a alguien)",
+   "back": "to be excited about, really look forward to; to mean a lot to someone (works like gustar): me hace mucha ilusión = I'm really excited about it",
+   "example": "Me hace mucha ilusión el viaje a Japón, llevo años queriendo ir.",
+   "exampleEn": "I'm really excited about the trip to Japan, I've wanted to go for years.",
+   "practice": "A mi madre le hizo mucha ilusión que la llamaras por su cumpleaños.",
+   "practiceEn": "It meant a lot to my mom that you called her on her birthday.",
+   "notes": "Extremely common and very Spanish, all ages and registers: one of the most useful phrases on the list. **When to use it:** (1) excitement about something nice coming up: *me hace ilusión el concierto*, *me hace ilusión verte*; (2) something that touches you or means a lot: *me hizo mucha ilusión tu regalo*. No perfect English match: it's that warm, happy, looking-forward-to-it feeling. This is the default for 'I'm excited about...' in Spain. **Grammar:** works like *gustar*: the thing is the subject, the person is *me / te / le*. Plural thing → *hacen*: *me hacen mucha ilusión las Navidades*. With a verb: infinitive if it's the same person (*me hace ilusión ir*), *que* + subjunctive if not (*me hace ilusión que vengas*). Intensify with *mucha*, *muchísima*, *una ilusión tremenda*. **vs. tener ganas de:** *tener ganas* = you want it, can't wait; *hacer ilusión* adds a warmer, more emotional touch. **vs. estar ilusionado (#230):** same feeling, but there you're the subject. **Related:** *la ilusión* (excitement, hope), *¡qué ilusión!* (how exciting / how lovely!), *hacerse ilusiones* (to get your hopes up: *no te hagas ilusiones*), *ilusionarse*, *la desilusión* (disappointment). **False friend:** in daily talk *ilusión* is almost never 'illusion' (only *ilusión óptica* and the like). **Irregular hacer:** *hizo*, *hará*, *haga*.",
+   "exAlts": [
+    [
+     "¡Qué ilusión! Hace años que no voy a un concierto.",
+     "How exciting! I haven't been to a concert in years."
+    ],
+    [
+     "Me hizo mucha ilusión tu mensaje, gracias.",
+     "Your message meant a lot to me, thanks."
+    ],
+    [
+     "A los niños les hacen mucha ilusión los Reyes Magos.",
+     "The kids get really excited about the Three Kings."
+    ],
+    [
+     "No te hagas ilusiones, seguramente no nos den el piso.",
+     "Don't get your hopes up, they probably won't give us the flat."
+    ],
+    [
+     "Me hace ilusión que conozcas a mis amigos.",
+     "I'm really looking forward to you meeting my friends."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me hace muchísima ilusión volver a ver a mis padres en Navidad.",
+     "I'm so excited to see my parents again at Christmas."
+    ],
+    [
+     "¿Te hace ilusión la boda de tu hermano?",
+     "Are you excited about your brother's wedding?"
+    ],
+    [
+     "Le hizo una ilusión tremenda que nos acordáramos de su cumpleaños.",
+     "She was really touched that we remembered her birthday."
+    ],
+    [
+     "No me hace mucha ilusión la cena de empresa, la verdad.",
+     "I'm not exactly looking forward to the work dinner, to be honest."
+    ],
+    [
+     "Nos hace mucha ilusión ir a la playa este verano con Duqui.",
+     "We're really looking forward to going to the beach this summer with Duqui."
+    ]
+   ]
+  },
+  {
+   "n": 230,
+   "id": "m230-estar-ilusionado",
+   "front": "estar ilusionado/a (con)",
+   "back": "to be excited, full of hope (about a plan, project or new stage in life)",
+   "example": "Está muy ilusionada con el trabajo nuevo, empieza el lunes.",
+   "exampleEn": "She's really excited about the new job, she starts on Monday.",
+   "practice": "Estamos muy ilusionados con la idea de comprar una casa en el campo.",
+   "practiceEn": "We're really excited about the idea of buying a house in the countryside.",
+   "notes": "Common in Spain, neutral register; you hear it in conversation and all the time on the news (footballers: *estoy muy ilusionado con este proyecto*). **When to use it:** excitement about something new and ongoing that you have hopes for: a job, a project, a relationship, a move, a baby on the way. **vs. hacer ilusión (#229):** same feeling, different grammar. *Me hace ilusión el viaje* (the trip is the subject) = *estoy ilusionado con el viaje* (you're the subject). In everyday chat *me hace ilusión* is more common; *estar ilusionado* fits better for a bigger plan or a new stage of life. **Agreement:** *ilusionado* (man), *ilusionada* (woman), *-os / -as*. **ser vs estar:** always *estar*. **Key preposition:** *con* (*ilusionado con el bebé*, *con la idea de* + infinitive). **Related:** *ilusionarse* (to get excited, get your hopes up: *no te ilusiones mucho*), *ilusionar* (to excite: *me ilusiona el proyecto*), *ilusionante* (exciting, big in sports / news talk), *desilusionado* (disappointed). **Synonyms:** *entusiasmado* (correct but more formal / bookish), *emocionado* (#231, often leans to 'moved').",
+   "exAlts": [
+    [
+     "Los dos están muy ilusionados con el bebé.",
+     "They're both really excited about the baby."
+    ],
+    [
+     "Al principio estaba muy ilusionado, pero ahora el proyecto me tiene harto.",
+     "At first I was really excited, but now I'm fed up with the project."
+    ],
+    [
+     "El nuevo entrenador dice que está ilusionado con el equipo.",
+     "The new coach says he's excited about the team."
+    ],
+    [
+     "No te ilusiones mucho, todavía no es seguro.",
+     "Don't get too excited, it's not certain yet."
+    ],
+    [
+     "Me ilusiona mucho empezar algo desde cero.",
+     "Starting something from scratch really excites me."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi hermana está muy ilusionada con su nuevo piso en Valencia.",
+     "My sister is really excited about her new apartment in Valencia."
+    ],
+    [
+     "Estoy ilusionado con la idea de hablar más español en casa.",
+     "I'm excited about the idea of speaking more Spanish at home."
+    ],
+    [
+     "Llegó muy ilusionado a su primer día de trabajo.",
+     "He turned up to his first day at work full of excitement."
+    ],
+    [
+     "Se ilusionó con el viaje y al final lo cancelaron.",
+     "She got her hopes up about the trip and in the end they cancelled it."
+    ],
+    [
+     "Es un proyecto muy ilusionante para toda la empresa.",
+     "It's a really exciting project for the whole company."
+    ]
+   ]
+  },
+  {
+   "n": 231,
+   "id": "m231-estar-emocionado",
+   "front": "estar emocionado/a (¡nunca excitado!)",
+   "back": "to be moved, touched (often close to tears); also excited, mostly about something big",
+   "example": "Estaba tan emocionada en la boda de su hija que no podía ni hablar.",
+   "exampleEn": "She was so moved at her daughter's wedding that she couldn't even speak.",
+   "practice": "Los niños están emocionadísimos porque mañana vienen los Reyes Magos.",
+   "practiceEn": "The kids are super excited because the Three Kings come tomorrow.",
+   "notes": "Very common, neutral register. **When to use it:** strong emotion, often the lump-in-your-throat kind: weddings, births, goodbyes, a speech, a surprise (*me emocioné*, *se emocionó y se puso a llorar*). It also means excited, but mostly for big moments or kids (*los niños están emocionados con la Navidad*). For everyday 'I'm excited for dinner / the weekend' use *me hace ilusión* (#229) or *tengo ganas de*. **FALSE FRIEND:** *excitado/a* = sexually aroused (or overexcited, hyper), so never *estoy excitado por el viaje*! *Emocionante* = exciting, thrilling (*un partido emocionante*) is totally fine. **Related:** *emocionarse* (to get emotional, see #220: *me emociono con las películas de perros*), *emocionar* (to move: *me emocionó su discurso*), *la emoción* (emotion; also excitement: *¡qué emoción!* = how exciting!), *emocionante* (exciting), *emotivo/a* (moving, for events or speeches: *una despedida muy emotiva*). **Agreement:** *emocionado / -a / -os / -as*. **ser vs estar:** always *estar*. **Expressions:** *se le saltaron las lágrimas* (tears came to his eyes), *se me puso la piel de gallina* (I got goosebumps). **Synonyms:** *conmovido* (more formal / literary), *tocado* (affected).",
+   "exAlts": [
+    [
+     "Me emocioné un montón cuando vi a mi padre en el aeropuerto.",
+     "I got really emotional when I saw my dad at the airport."
+    ],
+    [
+     "Fue una despedida muy emotiva, todo el mundo acabó llorando.",
+     "It was a really moving goodbye, everyone ended up crying."
+    ],
+    [
+     "¡Qué emoción! Mañana nos dan las llaves del piso.",
+     "How exciting! We get the keys to the apartment tomorrow."
+    ],
+    [
+     "El partido fue emocionante hasta el último minuto.",
+     "The match was thrilling right up to the last minute."
+    ],
+    [
+     "Estaba tan emocionado que se le saltaron las lágrimas.",
+     "He was so moved that tears came to his eyes."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi abuela se emociona cada vez que hablamos de mi abuelo.",
+     "My grandmother gets emotional every time we talk about my grandfather."
+    ],
+    [
+     "Estaba muy emocionada antes de su primer concierto.",
+     "She was really excited before her first concert."
+    ],
+    [
+     "Me emocionó mucho lo que dijiste en la cena.",
+     "What you said at dinner really moved me."
+    ],
+    [
+     "Cristina estaba tan emocionada con la sorpresa que no sabía qué decir.",
+     "Cristina was so touched by the surprise that she didn't know what to say."
+    ],
+    [
+     "Cuando nació su hijo, estaba emocionadísimo.",
+     "When his son was born, he was over the moon."
     ]
    ]
   }
