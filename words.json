@@ -1,6 +1,6 @@
 {
- "version": "2026-12-16a",
- "updated": "2026-12-16",
+ "version": "2026-12-17a",
+ "updated": "2026-12-17",
  "decks": [
   {
    "id": "fight-club",
@@ -12741,6 +12741,116 @@
     [
      "Cuando nació su hijo, estaba emocionadísimo.",
      "When his son was born, he was over the moon."
+    ]
+   ]
+  },
+  {
+   "n": 232,
+   "id": "m232-estropearse",
+   "front": "estropearse (estropear)",
+   "back": "to break down, stop working, get damaged; (food) to go bad, go off. estropear = to break, ruin, spoil something",
+   "example": "Se nos estropeó la lavadora justo antes de irnos de vacaciones.",
+   "exampleEn": "Our washing machine broke down right before we went on holiday.",
+   "practice": "Si dejas la leche fuera de la nevera, se va a estropear.",
+   "practiceEn": "If you leave the milk out of the fridge, it's going to go off.",
+   "notes": "Extremely common and useful in Spain, all registers. Your go-to verb when something stops working: the car, the fridge, the boiler, the phone. **estropearse vs estropear:** *estropearse* = it breaks down by itself (*se ha estropeado el coche*); *estropear* = someone breaks or ruins something (*has estropeado la tele*, *la lluvia nos estropeó el plan*). **The 'se me' trick:** *se me ha estropeado el móvil* = my phone's broken (on me), no blame. **Other uses:** food going off (*la fruta se estropea rápido*), and ruining plans or moments (*no me estropees la sorpresa*, *estropearlo todo*). **Adjective:** *estar estropeado/a* = to be broken, out of order (always *estar*). **Synonyms by register:** *averiarse* (more formal/technical: the news, a mechanic, signs saying *averiado*), *romperse* (break into pieces, also very common for machines: *se ha roto el portátil*), *no funcionar* / *no va* (super casual: *el ascensor no va*), *joderse* (vulgar: *se ha jodido el coche*), *pudrirse* (food rotting, stronger than *estropearse*). **Related:** *cargarse algo* (colloquial, to break or wreck something: *te has cargado la impresora*), *la avería* (breakdown, fault). **Not for people:** a person breaking down crying is *derrumbarse* or *venirse abajo*. Regular verb.",
+   "exAlts": [
+    [
+     "Se ha estropeado la caldera y no tenemos agua caliente.",
+     "The boiler's broken down and we don't have hot water."
+    ],
+    [
+     "Se me ha estropeado el móvil, así que no te pude contestar.",
+     "My phone broke, so I couldn't reply to you."
+    ],
+    [
+     "No quiero estropear la sorpresa, así que no digo nada.",
+     "I don't want to ruin the surprise, so I'm not saying anything."
+    ],
+    [
+     "El ascensor lleva dos semanas estropeado.",
+     "The lift has been out of order for two weeks."
+    ],
+    [
+     "La lluvia nos estropeó la barbacoa del domingo.",
+     "The rain ruined our Sunday barbecue."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Con este calor, la fruta se estropea en dos días.",
+     "With this heat, fruit goes off in two days."
+    ],
+    [
+     "El coche se estropeó en mitad de la autopista.",
+     "The car broke down in the middle of the motorway."
+    ],
+    [
+     "Lo estabas haciendo genial y al final lo estropeaste todo.",
+     "You were doing great and in the end you ruined everything."
+    ],
+    [
+     "Llamé al técnico porque la nevera estaba estropeada.",
+     "I called the repair guy because the fridge was broken."
+    ],
+    [
+     "Ten cuidado con el portátil, que no quiero que se estropee.",
+     "Be careful with the laptop, I don't want it to get damaged."
+    ]
+   ]
+  },
+  {
+   "n": 233,
+   "id": "m233-explicar-paso-a-paso",
+   "front": "explicar (algo) paso a paso",
+   "back": "to break something down step by step, explain it one step at a time",
+   "example": "Las instrucciones lo explican todo paso a paso, así que no te vas a perder.",
+   "exampleEn": "The instructions break everything down step by step, so you won't get lost.",
+   "practice": "Mi compañero me explicó paso a paso cómo hacer la declaración de la renta.",
+   "practiceEn": "My coworker walked me through how to do my tax return one step at a time.",
+   "notes": "Very common, neutral, works anywhere: the most natural way to say 'break it down step by step' about instructions or explaining. **paso a paso** also works with other verbs: *ir paso a paso* (take it step by step), *hacerlo paso a paso*, *una guía paso a paso*. **Other ways to say 'break down':** *desglosar* (very common at work, for numbers: *desglosar el presupuesto*, *una factura desglosada* = itemised bill; businessy for instructions), *detallar* (set out in detail, a bit formal / written: *las instrucciones detallan cada paso*), *descomponer* (split a problem or task into parts, technical / school-ish), *ir por partes* (colloquial, great in conversation: *vamos por partes* = let's take it one bit at a time), *explicar con pelos y señales* (explain in great detail, colloquial). **Don't mix up:** a machine breaking down = *estropearse* (#232) or *averiarse*; a person breaking down = *derrumbarse* / *venirse abajo*. **Grammar:** *explicar algo a alguien* → *me lo explicas paso a paso?* (pronoun order: *me* before *lo*; *le* + *lo* becomes *se lo*: *se lo expliqué*). **Related:** *la explicación*, *explicarse* (to make yourself understood: *no sé si me explico*), *¿me explico?* (do you see what I mean?). Regular verb, but spelling change *expliqué*.",
+   "exAlts": [
+    [
+     "¿Me lo puedes explicar paso a paso? Es que no me entero.",
+     "Can you break it down for me step by step? I'm just not getting it."
+    ],
+    [
+     "El vídeo explica paso a paso cómo montar el armario.",
+     "The video shows step by step how to put the wardrobe together."
+    ],
+    [
+     "Vamos por partes: primero el presupuesto y luego las fechas.",
+     "Let's take it one bit at a time: first the budget and then the dates."
+    ],
+    [
+     "Pedí que me desglosaran la factura porque no entendía el total.",
+     "I asked them to itemise the bill because I didn't understand the total."
+    ],
+    [
+     "No te agobies, lo vamos haciendo paso a paso.",
+     "Don't stress, we'll do it step by step."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La profesora nos explicó paso a paso cómo resolver el problema.",
+     "The teacher walked us through how to solve the problem one step at a time."
+    ],
+    [
+     "Se lo expliqué paso a paso y aun así no lo entendió.",
+     "I explained it to him step by step and he still didn't get it."
+    ],
+    [
+     "Busca una receta que lo explique todo paso a paso.",
+     "Look for a recipe that breaks everything down step by step."
+    ],
+    [
+     "Si vamos paso a paso, lo terminamos antes del viernes.",
+     "If we take it step by step, we'll finish it before Friday."
+    ],
+    [
+     "¿Te explico paso a paso cómo funciona la app?",
+     "Do you want me to walk you through how the app works?"
     ]
    ]
   }
