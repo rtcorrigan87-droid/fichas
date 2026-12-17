@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17d",
+ "version": "2026-12-17e",
  "updated": "2026-12-17",
  "decks": [
   {
@@ -13181,6 +13181,116 @@
     [
      "Rodeamos la montaña por el sur para evitar la nieve.",
      "We went around the mountain on the south side to avoid the snow."
+    ]
+   ]
+  },
+  {
+   "n": 240,
+   "id": "m240-tirar-el-dinero-derrochar-malgastar",
+   "front": "tirar el dinero / gastarse el dinero en tonterías / derrochar / malgastar (el dinero)",
+   "back": "to waste money (4 ways). tirar = the everyday one; en tonterías = on silly stuff; derrochar = blow a lot; malgastar = more formal",
+   "example": "Comprar esa máquina de café fue tirar el dinero: la usamos dos veces.",
+   "exampleEn": "Buying that coffee machine was throwing money away: we used it twice.",
+   "practice": "Cada vez que cobra se lo gasta todo en tonterías y a fin de mes no tiene ni para el alquiler.",
+   "practiceEn": "Every time he gets paid he blows it all on junk, and by the end of the month he can't even cover rent.",
+   "notes": "**Which one when:** **1. tirar el dinero** = throw money away. The most natural in speech, use it by default: *eso es tirar el dinero*, *he tirado 50 pavos en esa mierda*. Noun versions: *es dinero tirado* / *es una tirada de dinero* (it's a waste of money). **2. gastarse el dinero en tonterías** = spend money on silly stuff, junk. Super everyday, a bit of a moan about someone's habits: *se lo gasta todo en tonterías*. Swap *tonterías* for *chorradas* (more colloquial) or *caprichos* (treats, whims). **3. derrochar** = blow, splurge, squander a LOT. Common, stronger, about big spending: *derrocharon una fortuna en la boda*. Noun *el derroche* (*¡qué derroche!*). Also positive: *derrochar simpatía / energía* (to ooze charm, energy). **4. malgastar** (#156) = to waste, squander. Correct but sounds more careful or written; you'll see it in the news: *malgastar el dinero público*. **Also:** *despilfarrar* = same as derrochar, a bit more formal (*el despilfarro*). *Gastar* alone just means to spend; *gastarse* = to spend it all, often a lot (*me he gastado 200 euros*). **Food:** *tirar comida* (everyday) / *desperdiciar comida* (a bit more proper). **Opposite:** *ahorrar* (to save), *ser un tacaño / un agarrado* (stingy). **Grammar:** regular verbs; *gastarse algo EN algo* takes *en*.",
+   "exAlts": [
+    [
+     "No pienso pagar 80 euros por una camiseta, eso es tirar el dinero.",
+     "I'm not paying 80 euros for a T-shirt, that's throwing money away."
+    ],
+    [
+     "Se gasta un dineral en tonterías que luego ni usa.",
+     "She spends a fortune on junk she doesn't even use afterward."
+    ],
+    [
+     "Derrocharon una fortuna en la boda y ahora están pagando el préstamo.",
+     "They blew a fortune on the wedding and now they're paying off the loan."
+    ],
+    [
+     "El ayuntamiento ha malgastado millones en una pista de patinaje que nadie usa.",
+     "The city council has wasted millions on a skating rink nobody uses."
+    ],
+    [
+     "Ese gimnasio fue dinero tirado: fui tres veces en todo el año.",
+     "That gym was money down the drain: I went three times the whole year."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Si no lo vas a ver, no pagues otra plataforma, que es tirar el dinero.",
+     "If you're not going to watch it, don't pay for another streaming service, it's money down the drain."
+    ],
+    [
+     "De joven me lo gastaba todo en tonterías; ahora intento ahorrar algo cada mes.",
+     "When I was young I blew everything on silly stuff; now I try to save a bit every month."
+    ],
+    [
+     "¡Qué derroche! Han dejado todas las luces encendidas toda la noche.",
+     "What a waste! They've left all the lights on all night."
+    ],
+    [
+     "Los vecinos se quejan de que el ayuntamiento malgasta el dinero público.",
+     "The neighbors complain that the city council wastes public money."
+    ],
+    [
+     "Cristina dice que comprar lotería es tirar el dinero, pero yo siempre compro un décimo en Navidad.",
+     "Cristina says buying lottery tickets is throwing money away, but I always buy a ticket at Christmas."
+    ]
+   ]
+  },
+  {
+   "n": 241,
+   "id": "m241-perder-el-tiempo-perdida-desperdiciar",
+   "front": "perder el tiempo / una pérdida de tiempo / desperdiciar / malgastar (el tiempo)",
+   "back": "to waste time; a waste of time (4 ways). perder = the everyday one; una pérdida de tiempo = the noun; desperdiciar = chances and time you could use; malgastar = more formal",
+   "example": "No pierdas el tiempo intentando convencerlo, ya ha decidido.",
+   "exampleEn": "Don't waste your time trying to convince him, he's already made up his mind.",
+   "practice": "La reunión fue una pérdida de tiempo: dos horas para no decidir nada.",
+   "practiceEn": "The meeting was a waste of time: two hours to decide nothing.",
+   "notes": "**Which one when:** **1. perder el tiempo** = waste time. The big one, use it by default: *estoy perdiendo el tiempo*, *no me hagas perder el tiempo* (don't waste my time), *no hay tiempo que perder* (there's no time to lose). **2. una pérdida de tiempo** = a waste of time, the noun: *esto es una pérdida de tiempo*. Very common. **3. desperdiciar** = to waste something you could have made use of: time, a chance, talent, food. *Desperdició la oportunidad*, *estás desperdiciando tu talento*. Noun *un desperdicio* (*¡qué desperdicio!*). Neutral, common. For chances you'll also hear *dejar pasar / perder una oportunidad*. **4. malgastar el tiempo** (#156) = correct, sounds a bit more careful or written. **Trap:** *matar el tiempo* = to kill time (on purpose, while waiting), not the same as wasting it. *Hacer tiempo* = to kill time before something (*hicimos tiempo en un bar*). **Colloquial slacking:** *no dar golpe*, *rascarse la barriga*, *tocarse los huevos* (vulgar) = to do nothing at all. **Grammar:** *perder* stem change e → ie (*pierdo, pierdes*; *no pierdas*); *perder el tiempo* + gerund (*perdí el tiempo esperando*). **Opposite:** *aprovechar el tiempo* (make good use of your time).",
+   "exAlts": [
+    [
+     "Estoy perdiendo el tiempo con este curso, no aprendo nada.",
+     "I'm wasting my time with this course, I'm not learning anything."
+    ],
+    [
+     "Ver la tele toda la tarde es una pérdida de tiempo.",
+     "Watching TV all afternoon is a waste of time."
+    ],
+    [
+     "Desperdició la oportunidad de trabajar en Londres por miedo.",
+     "He wasted the chance to work in London out of fear."
+    ],
+    [
+     "No me hagas perder el tiempo, dime ya qué quieres.",
+     "Don't waste my time, just tell me what you want."
+    ],
+    [
+     "Con lo bien que cantas, es una pena que desperdicies tu talento.",
+     "With how well you sing, it's a shame you're wasting your talent."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Perdí toda la mañana esperando al técnico, que al final no vino.",
+     "I wasted the whole morning waiting for the repairman, who didn't show up in the end."
+    ],
+    [
+     "Hacer cola en Correos es una pérdida de tiempo, mejor pide cita por internet.",
+     "Standing in line at the post office is a waste of time, better book an appointment online."
+    ],
+    [
+     "No hay tiempo que perder: el tren sale en diez minutos.",
+     "There's no time to lose: the train leaves in ten minutes."
+    ],
+    [
+     "Si no aprovechas esta beca, la estarás desperdiciando.",
+     "If you don't take advantage of this scholarship, you'll be throwing it away."
+    ],
+    [
+     "Llevo una hora en el móvil sin hacer nada útil; estoy malgastando el día.",
+     "I've been on my phone for an hour doing nothing useful; I'm wasting the day."
     ]
    ]
   }
