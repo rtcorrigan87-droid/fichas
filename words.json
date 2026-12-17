@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17c",
+ "version": "2026-12-17d",
  "updated": "2026-12-17",
  "decks": [
   {
@@ -12961,6 +12961,226 @@
     [
      "Lo que me toca los cojones de este piso es que no hay ascensor.",
      "What pisses me off about this flat is that there's no lift."
+    ]
+   ]
+  },
+  {
+   "n": 236,
+   "id": "m236-darse-la-vuelta-girarse",
+   "front": "darse la vuelta / girarse",
+   "back": "to turn around (your body)",
+   "example": "Me di la vuelta y estaba ahí, mirándome.",
+   "exampleEn": "I turned around and there he was, looking at me.",
+   "practice": "Cuando oí mi nombre, me giré, pero no había nadie.",
+   "practiceEn": "When I heard my name, I turned around, but there was nobody there.",
+   "notes": "Both very common, everyday and neutral in Spain; in most cases either works. **The difference:** *darse la vuelta* = turn all the way round, to face the other way (also roll over in bed or on a beach towel: *date la vuelta, que te quemas*). *Girarse* = turn, which can be just partway: turning your head and shoulders to look at someone, or turning to one side (*gírate un poco para la foto*, *se giró hacia mí*). Turned 180° and walked off = *darse la vuelta* sounds most natural; just turned to look = *girarse*. **Grammar:** reflexive because you're turning yourself: *me di la vuelta*, *se dio la vuelta*, *date la vuelta* (command), *me giré*, *gírate*, *no te gires*. *Dar* is irregular in the preterite: *di, diste, dio, dimos, disteis, dieron* (no accents). **Without se:** *girar* = turn (a corner, the wheel, a key): *gira a la derecha en el semáforo*; *dar la vuelta* = turn back or flip something (#237). **Expressions:** *dar media vuelta* (turn on your heel), *dar vueltas en la cama* (toss and turn, #238), *dar la espalda a alguien* (turn your back on someone). **Skip in speech:** *volverse* for 'turn around' is more written or literary (and it also means 'become', #222). *Voltearse* is Latin American, not used like this in Spain.",
+   "exAlts": [
+    [
+     "Date la vuelta, que te ato el delantal.",
+     "Turn around and I'll tie your apron."
+    ],
+    [
+     "Se giró hacia mí y me guiñó un ojo.",
+     "She turned toward me and winked."
+    ],
+    [
+     "No te gires, pero el tío de atrás nos está mirando.",
+     "Don't turn around, but the guy behind us is staring at us."
+    ],
+    [
+     "Date la vuelta, que te vas a quemar la espalda.",
+     "Turn over, you're going to burn your back."
+    ],
+    [
+     "Duqui se da la vuelta tres veces antes de tumbarse.",
+     "Duqui turns around three times before lying down."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me giré un momento y el perro ya se había comido el bocadillo.",
+     "I turned around for a second and the dog had already eaten the sandwich."
+    ],
+    [
+     "Se dio la vuelta sin decir nada y se fue.",
+     "He turned around without saying anything and left."
+    ],
+    [
+     "Gírate un poco a la izquierda para la foto.",
+     "Turn a little to the left for the photo."
+    ],
+    [
+     "Si te das la vuelta, verás la catedral.",
+     "If you turn around, you'll see the cathedral."
+    ],
+    [
+     "Me giré para saludarla, pero ya se había ido.",
+     "I turned to say hi to her, but she'd already left."
+    ]
+   ]
+  },
+  {
+   "n": 237,
+   "id": "m237-dar-la-vuelta",
+   "front": "dar la vuelta",
+   "back": "to turn back / turn around (in a car or on foot); to flip something over",
+   "example": "Nos hemos equivocado de calle, da la vuelta.",
+   "exampleEn": "We've taken the wrong street, turn around.",
+   "practice": "Dale la vuelta a la tortilla con un plato.",
+   "practiceEn": "Flip the omelet using a plate.",
+   "notes": "Very common, everyday, neutral. **Two main uses:** 1) turn back or turn around when you're going somewhere, by car or on foot: *da la vuelta*, *tuvimos que dar la vuelta*. On the road, *cambiar de sentido* is the sign and GPS version ('cambio de sentido' on motorway signs); *dar media vuelta* = turn round and head back. 2) flip or turn something over: *darle la vuelta a algo* (*a la tortilla, al colchón, a la hoja*). Also turn inside out or right side out: *dale la vuelta al calcetín*; *del revés* = inside out. **Note the le:** with an object you almost always add *le*: *dale la vuelta a la tortilla*, *le di la vuelta al filete*. **vs. darse la vuelta (#236):** with *se* it's your own body turning; without *se* it's turning back on a route, or turning something else over. **Expressions:** *dar la vuelta a la tortilla* (turn the tables), *darle la vuelta a un partido / a la situación* (turn a game or situation around), *a la vuelta* (on the way back), *a la vuelta de la esquina* (just around the corner, also 'coming up soon'), *de ida y vuelta* (round trip). **Careful:** *dar una vuelta* (with *una*) = go for a stroll or a drive (#238); *dar la vuelta a un sitio* = go all the way round it (#239). *Dar* is irregular: preterite *di, dio, dimos, dieron*; subjunctive *dé*.",
+   "exAlts": [
+    [
+     "A mitad de camino tuvimos que dar la vuelta porque se me olvidó la cartera.",
+     "Halfway there we had to turn back because I forgot my wallet."
+    ],
+    [
+     "Aquí no puedes dar la vuelta, sigue hasta la rotonda.",
+     "You can't turn around here, keep going to the roundabout."
+    ],
+    [
+     "Dale la vuelta al colchón de vez en cuando.",
+     "Flip the mattress every now and then."
+    ],
+    [
+     "Llevas la camiseta del revés, dale la vuelta.",
+     "Your T-shirt is inside out, turn it right side out."
+    ],
+    [
+     "Dale la vuelta a la hoja, las respuestas están detrás.",
+     "Turn the page over, the answers are on the back."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Empezó a llover tanto que dimos la vuelta y volvimos a casa.",
+     "It started raining so hard that we turned back and went home."
+    ],
+    [
+     "Dale la vuelta a los filetes cuando estén dorados.",
+     "Flip the steaks when they're golden."
+    ],
+    [
+     "El GPS me dijo que diera la vuelta en cuanto pudiera.",
+     "The GPS told me to turn around as soon as I could."
+    ],
+    [
+     "Si ves que hay mucha cola, da la vuelta y vamos a otro sitio.",
+     "If you see there's a long line, turn around and we'll go somewhere else."
+    ],
+    [
+     "Iban perdiendo dos a cero, pero en la segunda parte le dieron la vuelta al partido.",
+     "They were losing two-nil, but in the second half they turned the game around."
+    ]
+   ]
+  },
+  {
+   "n": 238,
+   "id": "m238-dar-vueltas",
+   "front": "dar vueltas",
+   "back": "to go around in circles, spin; (darle vueltas a algo) to overthink something",
+   "example": "Llevamos media hora dando vueltas buscando aparcamiento.",
+   "exampleEn": "We've been driving around in circles for half an hour looking for parking.",
+   "practice": "No le des más vueltas, ya está hecho.",
+   "practiceEn": "Stop overthinking it, it's done.",
+   "notes": "Very common, everyday, neutral, literal and figurative. **Literal:** go around in circles (*dar vueltas buscando aparcamiento*), spin (*la rueda da vueltas*), pace (*dar vueltas por la habitación*), toss and turn (*dar vueltas en la cama*). **Figurative, super common:** *darle vueltas a algo* = keep thinking about it, overthink it, mull it over: *no le des más vueltas* (stop overthinking it), *le estoy dando vueltas* (I'm mulling it over). Same family as *rayarse* (#191) and *comerse la cabeza* (#163). *Dar vueltas y vueltas* = go round and round getting nowhere. **Dizzy:** *me da vueltas la cabeza* / *todo me da vueltas* = my head is spinning (also *estoy mareado/a*). **Careful, singular vs plural:** *dar una vuelta* = go for a walk or a drive (*¿damos una vuelta?*, *voy a dar una vuelta con Duqui*), very common and nothing to do with circles. *Dar la vuelta* = turn back or flip (#237). **Fun one:** *ir como pollo sin cabeza* / *dar vueltas como un pollo sin cabeza* (run around like a headless chicken). *Ir en círculos* exists but *dar vueltas* covers it. **Related:** *la vuelta* = lap, turn, return, and change from a payment (*quédese con la vuelta* = keep the change). *Dar* irregular preterite: *di, dio, dimos, dieron*.",
+   "exAlts": [
+    [
+     "El perro da vueltas sobre sí mismo intentando morderse la cola.",
+     "The dog spins around trying to bite its tail."
+    ],
+    [
+     "Nos perdimos y estuvimos una hora dando vueltas por el centro.",
+     "We got lost and spent an hour going around in circles downtown."
+    ],
+    [
+     "Me da vueltas la cabeza, creo que me he levantado muy rápido.",
+     "My head is spinning, I think I got up too fast."
+    ],
+    [
+     "Llevo toda la semana dándole vueltas a lo que me dijiste.",
+     "I've been turning over what you said all week."
+    ],
+    [
+     "La reunión no sirvió para nada, dimos vueltas y vueltas sin decidir nada.",
+     "The meeting was useless, we went round and round without deciding anything."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Anoche estuve dando vueltas en la cama hasta las cuatro.",
+     "Last night I was tossing and turning in bed until four."
+    ],
+    [
+     "Deja de dar vueltas por el salón, que me pones nerviosa.",
+     "Stop pacing around the living room, you're making me nervous."
+    ],
+    [
+     "Le he dado muchas vueltas y creo que voy a aceptar el trabajo.",
+     "I've thought about it a lot and I think I'm going to take the job."
+    ],
+    [
+     "La lavadora hace un ruido rarísimo cuando da vueltas.",
+     "The washing machine makes a really weird noise when it spins."
+    ],
+    [
+     "Dimos tres vueltas a la rotonda porque no encontrábamos la salida.",
+     "We went around the roundabout three times because we couldn't find the exit."
+    ]
+   ]
+  },
+  {
+   "n": 239,
+   "id": "m239-rodear-dar-la-vuelta-a",
+   "front": "rodear / dar la vuelta a algo",
+   "back": "to go around something (rodear also = to surround)",
+   "example": "Hay obras en la puerta, tenemos que rodear el edificio.",
+   "exampleEn": "There's construction at the entrance, we have to go around the building.",
+   "practice": "Dimos la vuelta a la manzana dos veces buscando el portal.",
+   "practiceEn": "We went around the block twice looking for the front door.",
+   "notes": "Both common and neutral. For 'go around something' they often overlap, but there's a difference. **dar la vuelta a algo** = go all the way round it, a full loop: *dar la vuelta a la manzana* (go around the block), *al parque, a la pista, al mundo*. Very natural in speech. **rodear** = go around something to get past it or avoid it, not necessarily the whole way: *rodear el edificio, el charco, la montaña*. Its other big meaning is to surround: *la policía rodeó la casa*, *está rodeado de amigos*, *rodearse de buena gente* (surround yourself with good people). **Quick test:** full lap = *dar la vuelta a*; get around an obstacle, or surround = *rodear*. **Easy everyday option:** *alrededor (de)* = around (*caminamos alrededor del lago*). **Related:** *los alrededores* = the surrounding area, outskirts; *dar un rodeo* = take a detour, go the long way (*tuvimos que dar un rodeo por las obras*); *sin rodeos* = bluntly, straight out; *andarse con rodeos* = beat around the bush; *esquivar* = dodge, avoid (an obstacle, a person, a question: *esquivó la pregunta*). **Grammar:** *rodear* is regular -ar; *rodeado/a de* (surrounded by) takes *de*. Careful: plain *dar la vuelta* with no *a algo* = turn back or flip (#237).",
+   "exAlts": [
+    [
+     "El camino rodea el lago y vuelve al pueblo.",
+     "The path goes around the lake and back to the village."
+    ],
+    [
+     "La policía rodeó la casa en pocos minutos.",
+     "The police surrounded the house within minutes."
+    ],
+    [
+     "Le dimos la vuelta entera a la isla en bici.",
+     "We went all the way around the island by bike."
+    ],
+    [
+     "Rodea el charco, que te vas a mojar los zapatos.",
+     "Go around the puddle, you'll get your shoes wet."
+    ],
+    [
+     "La casa está rodeada de pinos.",
+     "The house is surrounded by pine trees."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Para llegar a la playa hay que rodear el puerto.",
+     "To get to the beach you have to go around the port."
+    ],
+    [
+     "Se rodeó de gente que solo quería su dinero.",
+     "He surrounded himself with people who only wanted his money."
+    ],
+    [
+     "Cada mañana damos la vuelta al parque con Duqui.",
+     "Every morning we do a lap of the park with Duqui."
+    ],
+    [
+     "El atleta tardó menos de un minuto en dar la vuelta a la pista.",
+     "The athlete took less than a minute to go around the track."
+    ],
+    [
+     "Rodeamos la montaña por el sur para evitar la nieve.",
+     "We went around the mountain on the south side to avoid the snow."
     ]
    ]
   }
