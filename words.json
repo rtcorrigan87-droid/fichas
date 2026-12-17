@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17b",
+ "version": "2026-12-17c",
  "updated": "2026-12-17",
  "decks": [
   {
@@ -12906,6 +12906,61 @@
     [
      "Nos jodieron con la reforma y tuvimos que pagar el doble.",
      "They screwed us over on the renovation and we had to pay double."
+    ]
+   ]
+  },
+  {
+   "n": 235,
+   "id": "m235-tocar-los-cojones",
+   "front": "tocar los cojones (a alguien)",
+   "back": "to piss someone off, get on someone's nerves, annoy the hell out of someone",
+   "example": "Me tocó los cojones toda la fiesta con su actitud de sabelotodo.",
+   "exampleEn": "She pissed me off the whole party with her know-it-all attitude.",
+   "practice": "Lo que más me toca los cojones es que llegue tarde y encima no pida perdón.",
+   "practiceEn": "What pisses me off most is that he shows up late and doesn't even say sorry.",
+   "notes": "Very common in Spain, vulgar (*cojones* = balls) but totally everyday among friends, at home, ranting about work or neighbours. Not for your boss, a job interview or your partner's grandparents. **Grammar:** works like *gustar*: the annoying thing or person is the subject. *Me toca los cojones que...* (it pisses me off that... + subjunctive), *me tocas los cojones* (you're pissing me off), *nos tocó los cojones*. *Cojones* is always plural here. **Clean swap:** *tocar las narices* (same structure, fine almost anywhere: *me toca las narices que...*). Same level as cojones: *tocar los huevos*, *tocar las pelotas*. Milder: *tocar la moral* (jokey). **Big trap:** reflexive *tocarse los cojones* (or *las narices*, *los huevos*) means to sit on your arse doing nothing: *se pasa el día tocándose los cojones* = he spends all day doing fuck all. **Other cojones expressions:** *estar hasta los cojones de algo* (to be fed up to the back teeth), *¡manda cojones!* (unbelievable!), *de cojones* (really / amazing: *hace un frío de cojones*, *la cena estuvo de cojones*), *por cojones* (no matter what, whether you like it or not), *no me sale de los cojones* (I don't fucking feel like it), *tener cojones* (to have guts; also *¡qué cojones tiene!* = what a nerve!), *¿qué cojones...?* (what the fuck...?), *un cojón* (a shitload: *cuesta un cojón*). **Other ways to say 'piss off', by register:** *cabrear* (the go-to, colloquial not vulgar; see *cabrearse* in #220), *mosquear* (annoy, a bit milder; *estar mosqueado*), *sacar de quicio* (drive up the wall, clean), *joder* (#234: *me jode que...*, vulgar), *poner de mala leche* (put in a foul mood), *enfadar* (neutral 'make angry'), *molestar* / *fastidiar* (annoy, clean). Related on your list: *¡vaya tela!* (#188), *rayarse* (#191).",
+   "exAlts": [
+    [
+     "Deja de tocarme los cojones, que hoy no estoy de humor.",
+     "Stop pissing me off, I'm not in the mood today."
+    ],
+    [
+     "Me toca mucho los cojones que la gente hable por el móvil en el cine.",
+     "It really pisses me off when people talk on their phones at the cinema."
+    ],
+    [
+     "El vecino nos está tocando los cojones con la música a las tres de la mañana.",
+     "The neighbour is pissing us off with his music at three in the morning."
+    ],
+    [
+     "¿Tú me estás tocando los cojones o qué?",
+     "Are you messing with me or what?"
+    ],
+    [
+     "Me tocaron los cojones en el banco con tanto papeleo.",
+     "They really pissed me off at the bank with all that paperwork."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi jefe me toca los cojones cada vez que me manda correos el domingo.",
+     "My boss pisses me off every time he sends me emails on a Sunday."
+    ],
+    [
+     "No le toques los cojones a tu hermana, que luego se pone insoportable.",
+     "Don't wind your sister up, she gets unbearable afterwards."
+    ],
+    [
+     "Me tocó los cojones que nadie me ayudara con la mudanza.",
+     "It pissed me off that nobody helped me with the move."
+    ],
+    [
+     "Si sigues tocándome los cojones, me voy a casa.",
+     "If you keep pissing me off, I'm going home."
+    ],
+    [
+     "Lo que me toca los cojones de este piso es que no hay ascensor.",
+     "What pisses me off about this flat is that there's no lift."
     ]
    ]
   }
