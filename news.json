@@ -1,0 +1,59 @@
+{
+  "days": [
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "headline": "La policía entra en la sede de Vox por orden de la Fiscalía Europea",
+          "source": "20minutos",
+          "url": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html",
+          "vocab": [
+            {"es": "la sede", "en": "headquarters, main office", "note": "Very common: la sede del partido, la sede de la empresa. No better everyday word."},
+            {"es": "personarse", "en": "to turn up officially (police, lawyers)", "note": "Legal/newsy. Day to day: *presentarse* or just *ir*."},
+            {"es": "la malversación", "en": "embezzlement of public money", "note": "Legal/newsy, but it's in the news constantly. Casual: *meter la mano en la caja*."},
+            {"es": "levantar la inmunidad", "en": "to lift (someone's) immunity", "note": "Newsy, only for politicians. *Levantar* here = to remove, as in *levantar una prohibición*."},
+            {"es": "hacerse la víctima", "en": "to play the victim", "note": "Very common and useful in everyday Spanish."}
+          ],
+          "text": "Agentes de la UDEF, la unidad de la Policía Nacional que investiga delitos económicos, se personaron el jueves en la sede de Vox en Madrid, en la calle Bambú. Actuaban por orden de la Fiscalía Europea, que investiga unos contratos de asistentes de los eurodiputados del partido, pagados con dinero de la UE, por una posible malversación y fraude. Un día antes, la Fiscalía había pedido al Parlamento Europeo que le levante la inmunidad al eurodiputado Jorge Buxadé para poder investigarlo. Vox dice que todos los contratos son legales, se hace la víctima y acusa a Sánchez de montar una persecución contra el partido."
+        },
+        {
+          "headline": "Vuelve el AVE entre Madrid y Andalucía, 50 días después del accidente de Urda",
+          "source": "20minutos y EFE",
+          "url": "https://www.20minutos.es/",
+          "vocab": [
+            {"es": "restablecer", "en": "to restore (a service)", "note": "Formal/newsy. Everyday: *volver a funcionar*, *volver* (*ya vuelve el AVE*)."},
+            {"es": "la frecuencia", "en": "service (train/bus runs)", "note": "Newsy/transport jargon: *el 60 % de las frecuencias*. Everyday: *los trenes*, *los horarios*."},
+            {"es": "un parón", "en": "a sudden stop, a standstill", "note": "Very common and colloquial: *un parón de 18 minutos*, *el parón de Navidad*."},
+            {"es": "a la altura de", "en": "near, level with (a place on a route)", "note": "Very common for roads and trains: *hay un atasco a la altura de Getafe*."}
+          ],
+          "text": "Después de casi dos meses sin servicio, la línea de alta velocidad entre Madrid y Andalucía se ha restablecido, aunque de momento solo con alrededor del 60 % de las frecuencias. La vía estaba cortada desde el accidente del 28 de octubre en Urda (Toledo), en el que murieron 69 personas. El primer día no fue perfecto: uno de los primeros trenes sufrió una incidencia a la altura de Adamuz (Córdoba) y tuvo un parón de unos 18 minutos. Para los viajeros es una buena noticia justo antes de Navidad, cuando miles de personas vuelven a casa por las fiestas."
+        },
+        {
+          "headline": "Vox apunta a la inmigración y choca con los empresarios",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
+          "vocab": [
+            {"es": "chocar con", "en": "to clash with", "note": "Very common, literal (cars) and figurative (people, ideas)."},
+            {"es": "la mano de obra", "en": "labor, workforce", "note": "Common in news and at work. Everyday: *trabajadores*, *gente para trabajar*."},
+            {"es": "cubrir una vacante", "en": "to fill a vacancy", "note": "Work/HR register. Everyday: *encontrar a alguien para un puesto*."},
+            {"es": "la regularización", "en": "legalization of undocumented immigrants", "note": "Newsy. Everyday: *dar los papeles*, *tener papeles*."},
+            {"es": "cotizar / el cotizante", "en": "to pay social security / a contributor", "note": "Super useful in Spain: *¿cuántos años has cotizado?*"}
+          ],
+          "text": "Mientras negocia con el PP un acuerdo para entrar en el próximo Gobierno, Vox ha puesto la inmigración en el centro de su discurso. Eso le hace chocar con la CEOE, la gran patronal española, que insiste en que el país necesita mano de obra extranjera para cubrir las vacantes que no se llenan. Según los datos de EFE, la última regularización de inmigrantes ha sumado más de 100.000 cotizantes solo en la hostelería. Eso sí, el sector también pide que se forme mejor a los trabajadores. Es uno de los temas que más fricción puede crear entre los dos futuros socios."
+        },
+        {
+          "headline": "Récord de ventas de lotería en Adamuz y Urda, los pueblos de los accidentes de tren",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
+          "vocab": [
+            {"es": "el décimo", "en": "a lottery ticket (a tenth share)", "note": "Very common at Christmas: *¿has comprado décimo?* Not *billete* in everyday talk."},
+            {"es": "el Gordo", "en": "the jackpot of the Christmas lottery", "note": "Everyone says it. *Le ha tocado el Gordo* = they won the big one."},
+            {"es": "tocar (la lotería)", "en": "to win (the lottery)", "note": "Very common: *me ha tocado*, *no nos toca nunca*. Much more natural than *ganar*."},
+            {"es": "volcarse con", "en": "to rally around, go all out for", "note": "Common and useful: *todo el pueblo se volcó con la familia*."}
+          ],
+          "text": "Adamuz (Córdoba) y Urda (Toledo), los dos pueblos donde se produjeron los accidentes de tren que costaron la vida a 115 personas este año, están batiendo récords de venta de lotería de Navidad. Gente de toda España compra allí su décimo, en parte por superstición y en parte como gesto de apoyo. Es una costumbre muy española: después de una tragedia, mucha gente se vuelca con el lugar comprando lotería allí, con la idea de que, si toca el Gordo, el premio lleve un poco de alegría a esas zonas. El sorteo es el 22 de diciembre."
+        }
+      ]
+    }
+  ]
+}

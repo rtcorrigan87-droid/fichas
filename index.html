@@ -99,6 +99,19 @@ textarea{min-height:70px;resize:vertical}
 .done{text-align:center;padding:40px 10px}
 .done .big{margin-bottom:8px}
 em{font-style:italic}
+/* noticias */
+.story{background:var(--card);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.story h2{font-size:19px;margin:0 0 10px;line-height:1.3}
+.story .txt{font-size:17px;line-height:1.55;margin:12px 0 8px}
+.story .src{font-size:13px;color:var(--muted)}
+.story .src a{color:var(--accent)}
+.vocab{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:15px}
+.vocab div{padding:5px 0;border-bottom:1px solid var(--line)}
+.vocab div:last-child{border-bottom:0}
+.vocab .n{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}
+.days button{flex:none;border:0;background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px}
+.days button.on{background:var(--accent);color:var(--accent-ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -123,6 +136,8 @@ let userWeeks = S.get('userWeeks',[]);
 let srs       = S.get('srs',{});            // cardKey -> {ef,iv,reps,due}
 let settings  = S.get('settings',{newPerDay:10,reverse:false});
 let daily     = S.get('daily',{day:0,newSeen:0});
+let news      = S.get('news',{days:[]});      // Noticias del día, from news.json
+let newsSeen  = S.get('newsSeen','');
 let synced    = S.get('synced',{version:'',at:0,words:[]}); // words from words.json (master list order)
 let pick      = S.get('pick',{});           // wordId -> {e:i,p:i}: which alternative sentence is showing
 // Each word can carry extra sentences (exAlts / prAlts) from words.json; "Otra frase" flips between them.
@@ -198,11 +213,19 @@ let syncing=false;
 async function syncNow(manual){
   if(syncing||location.protocol==='file:')return;syncing=true;
   try{const r=await fetch('words.json',{cache:'no-store'});if(!r.ok)throw 0;const changed=applySync(await r.json());
+    syncNews(manual);
     if(view.name!=='srs')sess=null;
     if(manual||changed)toast(changed?'¡Frases nuevas de la semana! ✓':'Ya está todo al día ✓');
     if(['home','settings','words'].includes(view.name))render();
   }catch(e){if(manual)toast('No hay conexión. Prueba más tarde.')}
   syncing=false;
+}
+async function syncNews(manual){
+  try{const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();
+    if(!Array.isArray(d.days))return;const had=(news.days[0]||{}).date;news=d;S.set('news',news);
+    if(['home','news'].includes(view.name))render();
+    if(!manual&&d.days[0]&&d.days[0].date!==had&&had)toast('Noticias nuevas ✓');
+  }catch(e){}
 }
 function fmtDate(iso){if(!iso)return '';const [y,m,d]=iso.split('-').map(Number);const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return d+' '+ms[m-1]}
 
@@ -293,6 +316,7 @@ function render(){
   if(v==='paste') return pasteView();
   if(v==='newweek') return newWeekView();
   if(v==='settings') return settingsView();
+  if(v==='news') return newsView();
 }
 
 function home(){
@@ -302,6 +326,8 @@ function home(){
      <div class="row"><h2 style="flex:1">Repaso diario</h2>${d.total?`<span class="badge">${d.total}</span>`:''}</div>
      <p>${d.total?`${d.due.length} para repasar · ${d.newLeft} nuevas hoy`:'¡Todo al día! Vuelve mañana.'}</p>
    </button>
+   ${(()=>{const n=news.days[0];if(!n)return '';const fresh=n.date!==newsSeen;
+      return `<button class="tile" data-go="news"><div class="row"><h2 style="flex:1">📰 Noticias</h2>${fresh?'<span class="badge">nuevas</span>':''}</div><p>${n.stories.length} noticias de España · ${fmtDate(n.date)}</p></button>`})()}
    ${bookDecks().map(w=>{
       const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
       return `<div class="section">${esc(w.name)}</div><button class="tile" data-week="${w.id}"><h2>📖 ${esc(w.name)}</h2><p>${w.words.length} palabras · ${w.words.length*2} fichas${known?` · ${known} marcadas «lo sé»`:''}</p></button>`}).join('')}
@@ -322,6 +348,24 @@ function home(){
    <div class="section">Ajustes</div>
    <button class="btn ghost full" data-go="settings">Ajustes y copia de seguridad</button>
    <p class="muted" style="font-size:13px;text-align:center;margin-top:24px">Tu progreso se guarda en este móvil. Funciona sin conexión.</p>`;
+}
+
+// --- Noticias (4 mini stories a day, vocab first) ---
+function newsView(){
+  const days=news.days||[];
+  if(!days.length){app.innerHTML=head('Noticias','home')+`<div class="tile done"><p>Todavía no hay noticias. Dale a Sincronizar ↻.</p></div>`;return}
+  const day=days.find(d=>d.date===view.date)||days[0];
+  if(day.date===days[0].date&&newsSeen!==day.date){newsSeen=day.date;S.set('newsSeen',newsSeen)}
+  app.innerHTML=head('Noticias','home')+`
+    <div class="days">${days.map(d=>`<button class="${d.date===day.date?'on':''}" data-nday="${d.date}">${fmtDate(d.date)}</button>`).join('')}</div>
+    ${day.stories.map((s,i)=>`<div class="story">
+      <div class="kind" style="text-align:left;margin-bottom:8px">Noticia ${i+1} de ${day.stories.length}</div>
+      ${s.vocab&&s.vocab.length?`<div class="vocab">${s.vocab.map(v=>`<div><b>${md(v.es)}</b> = ${md(v.en)}${v.note?`<span class="n">${md(v.note)}</span>`:''}</div>`).join('')}</div>`:''}
+      <h2 style="margin-top:14px">${md(s.headline)}</h2>
+      <div class="txt">${md(s.text)}</div>
+      ${s.source?`<div class="src">Fuente: ${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a>`:esc(s.source)}</div>`:''}
+    </div>`).join('')}
+    <p class="muted" style="font-size:13px;text-align:center">Textos escritos para ti a partir de las noticias del día.</p>`;
 }
 
 // --- SRS session ---
@@ -542,7 +586,8 @@ function settingsView(){
 
 // ===== Events =====
 app.addEventListener('click',e=>{
-  const t=e.target.closest('[data-alt],[data-allalt],[data-sync],[data-go],[data-week],[data-rate],[data-wk],[data-edit],[data-delweek],[data-reveal],#flash');if(!t)return;
+  const t=e.target.closest('[data-alt],[data-allalt],[data-sync],[data-go],[data-week],[data-rate],[data-wk],[data-edit],[data-delweek],[data-reveal],[data-nday],#flash');if(!t)return;
+  if(t.dataset.nday){view.date=t.dataset.nday;render();return window.scrollTo(0,0)}
   if(t.dataset.alt) return nextSentence(t.dataset.id,t.dataset.alt);
   if(t.dataset.allalt) return nextAll();
   if(t.dataset.sync) return syncNow(true);
