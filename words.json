@@ -1,10 +1,11 @@
 {
- "version": "2026-12-17e",
+ "version": "2026-12-17f",
  "updated": "2026-12-17",
  "decks": [
   {
    "id": "fight-club",
-   "name": "Fight Club"
+   "name": "Fight Club",
+   "chapters": "Capítulos 11–12"
   }
  ],
  "words": [

@@ -163,7 +163,7 @@ function words(){
 function wordById(id){return words().find(w=>w.id===id)}
 function weeks(){return [...BUILTIN_WEEKS.filter(w=>!deleted.includes(w.id)),...userWeeks]}
 // Book decks (e.g. Fight Club) come from words.json: "decks":[{id,name}] + each word's "deck" field. New words with that tag join automatically.
-function bookDecks(){const ws=words();const list=synced.decks||[...new Set(ws.map(w=>w.deck).filter(Boolean))].map(id=>({id,name:id==='fight-club'?'Fight Club':id}));return list.map(d=>({id:'libro-'+d.id,name:d.name,book:true,words:ws.filter(w=>w.deck===d.id).map(w=>w.id)})).filter(d=>d.words.length)}
+function bookDecks(){const ws=words();const list=synced.decks||[...new Set(ws.map(w=>w.deck).filter(Boolean))].map(id=>({id,name:id==='fight-club'?'Fight Club':id}));return list.map(d=>({id:'libro-'+d.id,name:d.name,chapters:d.chapters||'',book:true,words:ws.filter(w=>w.deck===d.id).map(w=>w.id)})).filter(d=>d.words.length)}
 function allDecks(){return [...weeks(),...bookDecks()]}
 function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
 
@@ -328,9 +328,10 @@ function home(){
    </button>
    ${(()=>{const n=news.days[0];if(!n)return '';const fresh=n.date!==newsSeen;
       return `<button class="tile" data-go="news"><div class="row"><h2 style="flex:1">📰 Noticias</h2>${fresh?'<span class="badge">nuevas</span>':''}</div><p>${n.stories.length} noticias de España · ${fmtDate(n.date)}</p></button>`})()}
+   ${bookDecks().length?'<div class="section">Book vocab</div>':''}
    ${bookDecks().map(w=>{
       const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
-      return `<div class="section">${esc(w.name)}</div><button class="tile" data-week="${w.id}"><h2>📖 ${esc(w.name)}</h2><p>${w.words.length} palabras · ${w.words.length*2} fichas${known?` · ${known} marcadas «lo sé»`:''}</p></button>`}).join('')}
+      return `<button class="tile" data-week="${w.id}"><h2>📖 ${esc(w.name)}</h2><p>${w.chapters?esc(w.chapters)+' · ':''}${w.words.length} palabras · ${w.words.length*2} fichas${known?` · ${known} marcadas «lo sé»`:''}</p></button>`}).join('')}
    <div class="section">Mazos semanales</div>
    ${weeks().slice().reverse().map(w=>{
       const m=S.get('week.'+w.id,{});const known=Object.values(m.marks||{}).filter(x=>x==='k').length;
