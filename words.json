@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17a",
+ "version": "2026-12-17b",
  "updated": "2026-12-17",
  "decks": [
   {
@@ -12851,6 +12851,61 @@
     [
      "¿Te explico paso a paso cómo funciona la app?",
      "Do you want me to walk you through how the app works?"
+    ]
+   ]
+  },
+  {
+   "n": 234,
+   "id": "m234-joder-a-alguien",
+   "front": "joder a alguien (jodérsela a alguien)",
+   "back": "to fuck someone over, screw someone over",
+   "example": "Me ha jodido bien con el contrato: me prometió una cosa y luego firmó otra.",
+   "exampleEn": "He really fucked me over with the contract: he promised me one thing and then signed something else.",
+   "practice": "Mi casero me jodió con la fianza y no me devolvió ni un euro.",
+   "practiceEn": "My landlord screwed me over on the deposit and didn't give me back a single euro.",
+   "notes": "Very common in Spain, vulgar but completely everyday among friends, at home, ranting about work. Not for a job interview or with your boss's boss. **Meaning:** to screw someone over, do them a bad turn, wreck things for them (*me han jodido*, *nos ha jodido el plan*). **jodérsela a alguien:** same idea, a bit stronger / more deliberate (*se la ha jodido a su socio*). **Other senses of joder:** to annoy, bug (*deja de joder*, *no me jodas* = you're kidding me / don't do this to me), to break or wreck something (*has jodido la impresora*; *se ha jodido el coche* = it's broken, see #232), and the all-purpose *¡joder!* (fuck! / damn!). Also literally to have sex (vulgar), but in Spain the 'screw over' and 'annoy' senses are far more common. **Adjective:** *estar jodido/a* = to be screwed, in a bad way, or hurting (*estoy jodido de la espalda*); *ser jodido* = to be tough/tricky (*es jodido de explicar*). **Expressions:** *¡no te jode!* (sarcastic: well, obviously! / how convenient!), *hay que joderse* (unbelievable, give me a break), *jódete* (screw you / tough luck), *¡qué jodido!*. **Related on your list:** *¡qué putada!* (#126, what a rotten thing to do), *cagarla* (#137). **Other ways to say it by register:** *putear a alguien* (vulgar, keep treating someone badly over time: *en ese curro me putearon*), *hacerle una faena / una jugarreta a alguien* (colloquial but clean: *menuda faena me ha hecho*), *dejar tirado a alguien* (to leave someone in the lurch, not vulgar), *clavársela a alguien* (to rip someone off on price: *en ese bar te la clavan*), *fastidiar a alguien* (the clean everyday swap: *me ha fastidiado el plan*), *perjudicar* (neutral/formal: to harm someone's interests), *traicionar* / *apuñalar por la espalda* (betray, stab in the back). **Grammar:** regular verb; with the pronoun: *me jodió*, *te jodieron*, *nos han jodido*.",
+   "exAlts": [
+    [
+     "Nos jodió a todos cuando se fue de la empresa sin avisar.",
+     "He screwed us all over when he left the company without warning."
+    ],
+    [
+     "La aerolínea nos ha jodido: vuelo cancelado y ni un hotel.",
+     "The airline has really screwed us: flight cancelled and not even a hotel."
+    ],
+    [
+     "No te fíes de él, que a mí ya me la jodió una vez.",
+     "Don't trust him, he already screwed me over once."
+    ],
+    [
+     "Si le haces eso, se la estás jodiendo pero bien.",
+     "If you do that to him, you're really screwing him over."
+    ],
+    [
+     "¡No me jodas! ¿Te han subido el alquiler otra vez?",
+     "You're kidding me! They've put your rent up again?"
+    ]
+   ],
+   "prAlts": [
+    [
+     "Mi socio me jodió y se quedó con todos los clientes.",
+     "My business partner screwed me over and kept all the clients."
+    ],
+    [
+     "Me sentí fatal porque sin querer jodí a mi mejor amigo.",
+     "I felt awful because I accidentally screwed my best friend over."
+    ],
+    [
+     "Esa empresa jode a sus trabajadores con los contratos basura.",
+     "That company screws its workers over with crappy contracts."
+    ],
+    [
+     "¿Por qué me haces esto? ¿Me quieres joder o qué?",
+     "Why are you doing this to me? Are you trying to screw me over or what?"
+    ],
+    [
+     "Nos jodieron con la reforma y tuvimos que pagar el doble.",
+     "They screwed us over on the renovation and we had to pay double."
     ]
    ]
   }
