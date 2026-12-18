@@ -210,9 +210,20 @@ function applySync(data){
   return changed;
 }
 let syncing=false;
+// words.json "weekAdds": [{key, deck:"Semana del 14 de diciembre", after:"m156-malgastar", ids:[...]}]
+// puts words into a weekly deck on the phone (matched by name), each entry only once.
+function applyWeekAdds(data){
+  if(!Array.isArray(data.weekAdds))return;const done=S.get('weekAddsDone',[]);let n=0;
+  data.weekAdds.forEach(a=>{if(!a||!a.key||done.includes(a.key)||!a.deck||!Array.isArray(a.ids))return;
+    const wk=weeks().find(w=>w.name.trim().toLowerCase()===a.deck.trim().toLowerCase());if(!wk)return;
+    const ids=a.ids.filter(id=>words().some(w=>w.id===id));if(!ids.length)return;
+    if(a.after&&wk.words.includes(a.after))placeAfter(wk.id,a.after,ids);else addToWeek(wk.id,ids);
+    done.push(a.key);n++});
+  if(n){S.set('weekAddsDone',done);toast('Mazo semanal actualizado ✓')}
+}
 async function syncNow(manual){
   if(syncing||location.protocol==='file:')return;syncing=true;
-  try{const r=await fetch('words.json',{cache:'no-store'});if(!r.ok)throw 0;const changed=applySync(await r.json());
+  try{const r=await fetch('words.json',{cache:'no-store'});if(!r.ok)throw 0;const data=await r.json();const changed=applySync(data);applyWeekAdds(data);
     syncNews(manual);
     if(view.name!=='srs')sess=null;
     if(manual||changed)toast(changed?'¡Frases nuevas de la semana! ✓':'Ya está todo al día ✓');

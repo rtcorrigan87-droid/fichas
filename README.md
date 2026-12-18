@@ -8,3 +8,5 @@ Ryan's Spanish flashcards phone app (offline web app, hosted on GitHub Pages).
 - `sw.js`: offline cache. Bump the `CACHE` name when `index.html` changes.
 
 Never change a word's `id`: that is what links it to Ryan's progress.
+
+- `weekAdds` (optional, in words.json): `[{key, deck, after, ids}]` puts words into a weekly deck that lives on Ryan's phone (matched by deck name), right after the word id in `after` if it's in the deck, otherwise at the end. Each `key` runs once per phone, so use a new key for each request.

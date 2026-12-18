@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18b",
+ "version": "2026-12-18c",
  "updated": "2026-12-18",
  "decks": [
   {
@@ -13293,6 +13293,17 @@
      "Llevo una hora en el móvil sin hacer nada útil; estoy malgastando el día.",
      "I've been on my phone for an hour doing nothing useful; I'm wasting the day."
     ]
+   ]
+  }
+ ],
+ "weekAdds": [
+  {
+   "key": "2026-12-18-malgastar",
+   "deck": "Semana del 14 de diciembre",
+   "after": "m156-malgastar",
+   "ids": [
+    "m240-tirar-el-dinero-derrochar-malgastar",
+    "m241-perder-el-tiempo-perdida-desperdiciar"
    ]
   }
  ]
