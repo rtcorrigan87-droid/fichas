@@ -1,6 +1,133 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "headline": "Illa recibe a Puigdemont en el Palau de la Generalitat",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "recibir a alguien",
+              "en": "to meet with / host someone (officially)",
+              "note": "Newsy in this sense (*el presidente recibe al líder de Junts*). Everyday: *reunirse con*, *quedar con*."
+            },
+            {
+              "es": "la amnistía",
+              "en": "amnesty",
+              "note": "Legal/political, but one of the most-used words in Spanish news of recent years. No everyday alternative."
+            },
+            {
+              "es": "de forma definitiva",
+              "en": "for good, once and for all",
+              "note": "A bit formal. Everyday: *ya del todo*, *para siempre*."
+            },
+            {
+              "es": "el pleno",
+              "en": "plenary session (of a parliament or council)",
+              "note": "Newsy, but you'll hear it all the time: *el pleno del Congreso*, *el pleno del ayuntamiento*."
+            },
+            {
+              "es": "pisar (un sitio)",
+              "en": "to set foot in (a place)",
+              "note": "Very common and colloquial: *hace años que no piso un gimnasio*."
+            }
+          ],
+          "text": "Carles Puigdemont, el líder de Junts, ha vuelto a Cataluña esta semana, una vez que la amnistía se le ha aplicado de forma definitiva. Este viernes el presidente catalán, Salvador Illa, lo recibe en el Palau de la Generalitat, una reunión que hace unos años habría parecido imposible. Además, Puigdemont asiste a un pleno del Parlament por primera vez en nueve años, es decir, desde que se marchó de España tras el procés. Para muchos es una imagen con mucha carga simbólica: el expresident que vivió casi una década fuera vuelve a pisar las instituciones catalanas, ahora sin miedo a ser detenido."
+        },
+        {
+          "headline": "La secretaria de Estado de Seguridad declara como investigada por la entrada masiva en Ceuta",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "declarar como investigado/a",
+              "en": "to testify as a formal suspect",
+              "note": "Legal/newsy. The old word was *imputado*, which people still use in conversation."
+            },
+            {
+              "es": "en funciones",
+              "en": "acting, caretaker",
+              "note": "Newsy but constant right now, with the Government on its way out."
+            },
+            {
+              "es": "la entrada masiva",
+              "en": "mass entry, mass arrival (of people)",
+              "note": "Newsy. Everyday: *entraron miles de personas de golpe*."
+            },
+            {
+              "es": "de golpe",
+              "en": "all at once, suddenly",
+              "note": "Very common and useful: *se me fue la luz de golpe*."
+            }
+          ],
+          "text": "Aina Calvo, secretaria de Estado de Seguridad del Gobierno en funciones, tiene que declarar este viernes como investigada ante la jueza María Tardón, de la Audiencia Nacional. La jueza investiga lo que pasó el 30 y el 31 de julio, cuando miles de personas entraron de golpe en Ceuta desde Marruecos. Que una alta cargo de Interior tenga que sentarse delante de un juez como investigada no es poca cosa, aunque eso no significa que sea culpable. El caso llega en un momento delicado: PP y Vox, que se preparan para gobernar, ya han dicho que quieren cambiar la política migratoria del Gobierno saliente."
+        },
+        {
+          "headline": "Arranca la operación especial de Navidad de la DGT: casi 24 millones de viajes",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "arrancar",
+              "en": "to start, kick off (also: to start a car, to pull out)",
+              "note": "Very common in news and in daily life: *arranca la campaña*, *el coche no arranca*."
+            },
+            {
+              "es": "el desplazamiento",
+              "en": "trip, journey (usually by road)",
+              "note": "Newsy/DGT jargon. Everyday: *viaje*, or *salir con el coche*."
+            },
+            {
+              "es": "la operación salida",
+              "en": "the big holiday getaway on the roads",
+              "note": "Very Spanish and very common every summer, Easter and Christmas."
+            },
+            {
+              "es": "el aviso rojo",
+              "en": "red (weather) warning",
+              "note": "Newsy but useful. Also *alerta roja*. Levels: *amarillo*, *naranja*, *rojo*."
+            },
+            {
+              "es": "el chubasco",
+              "en": "heavy shower (rain)",
+              "note": "Common on the weather forecast. Everyday: *un chaparrón*, *cae una buena*."
+            }
+          ],
+          "text": "A las tres de la tarde de este viernes arranca la operación especial de Navidad de la DGT, que durará hasta la medianoche del 6 de enero, Día de Reyes. Tráfico calcula que habrá unos 23,9 millones de desplazamientos por carretera en estas fiestas. Y el tiempo no va a ayudar mucho: se esperan chubascos fuertes en el Estrecho, Grazalema y Baleares, nevadas importantes en las montañas del norte y del centro, y viento muy fuerte en varias zonas. Durante el fin de semana podría haber aviso rojo en casi toda la costa cantábrica. Así que, si vas a coger el coche, mira bien la previsión antes de salir."
+        },
+        {
+          "headline": "205 millones de décimos para el Gordo, y Hacienda se lleva su parte",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "imprimir",
+              "en": "to print",
+              "note": "Common. Watch the participle: both *imprimido* and *impreso* are correct; *impreso* is more common as an adjective."
+            },
+            {
+              "es": "ceder (un cuadro)",
+              "en": "to lend, loan (a painting)",
+              "note": "Formal in this sense. Everyday: *prestar*."
+            },
+            {
+              "es": "Hacienda",
+              "en": "the tax authorities (the Treasury)",
+              "note": "Everyday and essential: *Hacienda somos todos*, *hacer la declaración de Hacienda*."
+            },
+            {
+              "es": "quedarse con",
+              "en": "to keep, take (for oneself)",
+              "note": "Very common and useful: *Hacienda se queda con una parte*, *me quedo con este*."
+            }
+          ],
+          "text": "Loterías ha impreso 205 millones de décimos para el sorteo de Navidad, que se celebra el 22 de diciembre. Desde hace 70 años, los décimos llevan una pintura del nacimiento de Jesús que cede el Museo del Prado. Pero, ojo, si te toca el Gordo, no te lo llevas entero: Hacienda se queda con 72.000 euros de cada décimo premiado. Aun así, casi nadie se queja demasiado, porque lo importante en estas fechas es compartir un décimo con la familia, los compañeros del trabajo o el bar de siempre, y soñar un poco hasta que salga el número."
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "stories": [
         {
@@ -8,11 +135,31 @@
           "source": "20minutos",
           "url": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html",
           "vocab": [
-            {"es": "la sede", "en": "headquarters, main office", "note": "Very common: la sede del partido, la sede de la empresa. No better everyday word."},
-            {"es": "personarse", "en": "to turn up officially (police, lawyers)", "note": "Legal/newsy. Day to day: *presentarse* or just *ir*."},
-            {"es": "la malversación", "en": "embezzlement of public money", "note": "Legal/newsy, but it's in the news constantly. Casual: *meter la mano en la caja*."},
-            {"es": "levantar la inmunidad", "en": "to lift (someone's) immunity", "note": "Newsy, only for politicians. *Levantar* here = to remove, as in *levantar una prohibición*."},
-            {"es": "hacerse la víctima", "en": "to play the victim", "note": "Very common and useful in everyday Spanish."}
+            {
+              "es": "la sede",
+              "en": "headquarters, main office",
+              "note": "Very common: la sede del partido, la sede de la empresa. No better everyday word."
+            },
+            {
+              "es": "personarse",
+              "en": "to turn up officially (police, lawyers)",
+              "note": "Legal/newsy. Day to day: *presentarse* or just *ir*."
+            },
+            {
+              "es": "la malversación",
+              "en": "embezzlement of public money",
+              "note": "Legal/newsy, but it's in the news constantly. Casual: *meter la mano en la caja*."
+            },
+            {
+              "es": "levantar la inmunidad",
+              "en": "to lift (someone's) immunity",
+              "note": "Newsy, only for politicians. *Levantar* here = to remove, as in *levantar una prohibición*."
+            },
+            {
+              "es": "hacerse la víctima",
+              "en": "to play the victim",
+              "note": "Very common and useful in everyday Spanish."
+            }
           ],
           "text": "Agentes de la UDEF, la unidad de la Policía Nacional que investiga delitos económicos, se personaron el jueves en la sede de Vox en Madrid, en la calle Bambú. Actuaban por orden de la Fiscalía Europea, que investiga unos contratos de asistentes de los eurodiputados del partido, pagados con dinero de la UE, por una posible malversación y fraude. Un día antes, la Fiscalía había pedido al Parlamento Europeo que le levante la inmunidad al eurodiputado Jorge Buxadé para poder investigarlo. Vox dice que todos los contratos son legales, se hace la víctima y acusa a Sánchez de montar una persecución contra el partido."
         },
@@ -21,10 +168,26 @@
           "source": "20minutos y EFE",
           "url": "https://www.20minutos.es/",
           "vocab": [
-            {"es": "restablecer", "en": "to restore (a service)", "note": "Formal/newsy. Everyday: *volver a funcionar*, *volver* (*ya vuelve el AVE*)."},
-            {"es": "la frecuencia", "en": "service (train/bus runs)", "note": "Newsy/transport jargon: *el 60 % de las frecuencias*. Everyday: *los trenes*, *los horarios*."},
-            {"es": "un parón", "en": "a sudden stop, a standstill", "note": "Very common and colloquial: *un parón de 18 minutos*, *el parón de Navidad*."},
-            {"es": "a la altura de", "en": "near, level with (a place on a route)", "note": "Very common for roads and trains: *hay un atasco a la altura de Getafe*."}
+            {
+              "es": "restablecer",
+              "en": "to restore (a service)",
+              "note": "Formal/newsy. Everyday: *volver a funcionar*, *volver* (*ya vuelve el AVE*)."
+            },
+            {
+              "es": "la frecuencia",
+              "en": "service (train/bus runs)",
+              "note": "Newsy/transport jargon: *el 60 % de las frecuencias*. Everyday: *los trenes*, *los horarios*."
+            },
+            {
+              "es": "un parón",
+              "en": "a sudden stop, a standstill",
+              "note": "Very common and colloquial: *un parón de 18 minutos*, *el parón de Navidad*."
+            },
+            {
+              "es": "a la altura de",
+              "en": "near, level with (a place on a route)",
+              "note": "Very common for roads and trains: *hay un atasco a la altura de Getafe*."
+            }
           ],
           "text": "Después de casi dos meses sin servicio, la línea de alta velocidad entre Madrid y Andalucía se ha restablecido, aunque de momento solo con alrededor del 60 % de las frecuencias. La vía estaba cortada desde el accidente del 28 de octubre en Urda (Toledo), en el que murieron 69 personas. El primer día no fue perfecto: uno de los primeros trenes sufrió una incidencia a la altura de Adamuz (Córdoba) y tuvo un parón de unos 18 minutos. Para los viajeros es una buena noticia justo antes de Navidad, cuando miles de personas vuelven a casa por las fiestas."
         },
@@ -33,11 +196,31 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
           "vocab": [
-            {"es": "chocar con", "en": "to clash with", "note": "Very common, literal (cars) and figurative (people, ideas)."},
-            {"es": "la mano de obra", "en": "labor, workforce", "note": "Common in news and at work. Everyday: *trabajadores*, *gente para trabajar*."},
-            {"es": "cubrir una vacante", "en": "to fill a vacancy", "note": "Work/HR register. Everyday: *encontrar a alguien para un puesto*."},
-            {"es": "la regularización", "en": "legalization of undocumented immigrants", "note": "Newsy. Everyday: *dar los papeles*, *tener papeles*."},
-            {"es": "cotizar / el cotizante", "en": "to pay social security / a contributor", "note": "Super useful in Spain: *¿cuántos años has cotizado?*"}
+            {
+              "es": "chocar con",
+              "en": "to clash with",
+              "note": "Very common, literal (cars) and figurative (people, ideas)."
+            },
+            {
+              "es": "la mano de obra",
+              "en": "labor, workforce",
+              "note": "Common in news and at work. Everyday: *trabajadores*, *gente para trabajar*."
+            },
+            {
+              "es": "cubrir una vacante",
+              "en": "to fill a vacancy",
+              "note": "Work/HR register. Everyday: *encontrar a alguien para un puesto*."
+            },
+            {
+              "es": "la regularización",
+              "en": "legalization of undocumented immigrants",
+              "note": "Newsy. Everyday: *dar los papeles*, *tener papeles*."
+            },
+            {
+              "es": "cotizar / el cotizante",
+              "en": "to pay social security / a contributor",
+              "note": "Super useful in Spain: *¿cuántos años has cotizado?*"
+            }
           ],
           "text": "Mientras negocia con el PP un acuerdo para entrar en el próximo Gobierno, Vox ha puesto la inmigración en el centro de su discurso. Eso le hace chocar con la CEOE, la gran patronal española, que insiste en que el país necesita mano de obra extranjera para cubrir las vacantes que no se llenan. Según los datos de EFE, la última regularización de inmigrantes ha sumado más de 100.000 cotizantes solo en la hostelería. Eso sí, el sector también pide que se forme mejor a los trabajadores. Es uno de los temas que más fricción puede crear entre los dos futuros socios."
         },
@@ -46,10 +229,26 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
           "vocab": [
-            {"es": "el décimo", "en": "a lottery ticket (a tenth share)", "note": "Very common at Christmas: *¿has comprado décimo?* Not *billete* in everyday talk."},
-            {"es": "el Gordo", "en": "the jackpot of the Christmas lottery", "note": "Everyone says it. *Le ha tocado el Gordo* = they won the big one."},
-            {"es": "tocar (la lotería)", "en": "to win (the lottery)", "note": "Very common: *me ha tocado*, *no nos toca nunca*. Much more natural than *ganar*."},
-            {"es": "volcarse con", "en": "to rally around, go all out for", "note": "Common and useful: *todo el pueblo se volcó con la familia*."}
+            {
+              "es": "el décimo",
+              "en": "a lottery ticket (a tenth share)",
+              "note": "Very common at Christmas: *¿has comprado décimo?* Not *billete* in everyday talk."
+            },
+            {
+              "es": "el Gordo",
+              "en": "the jackpot of the Christmas lottery",
+              "note": "Everyone says it. *Le ha tocado el Gordo* = they won the big one."
+            },
+            {
+              "es": "tocar (la lotería)",
+              "en": "to win (the lottery)",
+              "note": "Very common: *me ha tocado*, *no nos toca nunca*. Much more natural than *ganar*."
+            },
+            {
+              "es": "volcarse con",
+              "en": "to rally around, go all out for",
+              "note": "Common and useful: *todo el pueblo se volcó con la familia*."
+            }
           ],
           "text": "Adamuz (Córdoba) y Urda (Toledo), los dos pueblos donde se produjeron los accidentes de tren que costaron la vida a 115 personas este año, están batiendo récords de venta de lotería de Navidad. Gente de toda España compra allí su décimo, en parte por superstición y en parte como gesto de apoyo. Es una costumbre muy española: después de una tragedia, mucha gente se vuelca con el lugar comprando lotería allí, con la idea de que, si toca el Gordo, el premio lleve un poco de alegría a esas zonas. El sorteo es el 22 de diciembre."
         }
