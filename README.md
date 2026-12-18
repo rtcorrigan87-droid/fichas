@@ -10,3 +10,5 @@ Ryan's Spanish flashcards phone app (offline web app, hosted on GitHub Pages).
 Never change a word's `id`: that is what links it to Ryan's progress.
 
 - `weekAdds` (optional, in words.json): `[{key, deck, after, ids}]` puts words into a weekly deck that lives on Ryan's phone (matched by deck name), right after the word id in `after` if it's in the deck, otherwise at the end. Each `key` runs once per phone, so use a new key for each request.
+
+**Language on each side (Ryan, 2026-12-18):** `back` is also the front of the English→Spanish card, so it must be pure English, with no Spanish words at all (not "ascender a = to amount to" or "me mola = I like it"; write "(+ an amount) to amount to", "(works like gustar) to like something", "e.g. he went red"). `front` must be pure Spanish, with no English. Put Spanish examples in `notes`. The English side of every sentence must not contain the Spanish target word either.
