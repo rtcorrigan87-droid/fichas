@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18e",
+ "version": "2026-12-18f",
  "updated": "2026-12-18",
  "decks": [
   {
@@ -13292,6 +13292,116 @@
     [
      "Si no vas a estudiar, no pierdas el tiempo en la biblioteca y vente a tomar algo.",
      "If you're not going to study, don't waste your time at the library, come have a drink."
+    ]
+   ]
+  },
+  {
+   "n": 242,
+   "id": "m242-sobrar",
+   "front": "sobrar",
+   "back": "(works like 'to like': the thing is the subject) to be left over; to have more than you need; to be unnecessary, not wanted",
+   "example": "Hice demasiada paella y nos sobró media sartén.",
+   "exampleEn": "I made too much paella and we had half a pan left over.",
+   "practice": "Si te sobra algo de dinero a final de mes, mételo en la cuenta de ahorro.",
+   "practiceEn": "If you've got any money left over at the end of the month, put it in the savings account.",
+   "notes": "**Very common, everyday, neutral in Spain.** No better word to swap in: this IS the normal way. **Grammar:** works like *gustar*: the leftover thing is the subject, so the verb agrees with it: *me sobra uno*, *me sobran dos euros*, *¿te sobra un boli?* Regular -ar (*sobró, sobraba, que sobre*). **Three main senses:** 1) left over: *ha sobrado comida*; 2) more than enough: *nos sobra tiempo*, *a ella le sobra talento*; 3) unnecessary / not wanted: *sobran las palabras* (words are unnecessary), *ese comentario sobraba*, *aquí sobras tú* (you're not wanted here, harsh). **Related forms:** *las sobras* (#243, leftovers), *de sobra* (#174, plenty; *lo sé de sobra* = I know full well), *sobrado/a* (more than enough: *vamos sobrados de tiempo*; also cocky: *va de sobrado*, #105), *el sobrante* (surplus, formal/technical). **Expressions:** *lo que sobra* (what's left), *sobra decir que...* (needless to say), *me sobra y me basta* (I've got more than enough, a bit set-phrase). **Opposite:** *faltar* (same gustar-style grammar: *me falta un euro*). Compare *quedar*: *me quedan dos* = I've got two left (neutral), *me sobran dos* = I've got two extra (more than I needed).",
+   "exAlts": [
+    [
+     "¿A alguien le sobra un cargador? Me he dejado el mío en casa.",
+     "Does anyone have a spare charger? I left mine at home."
+    ],
+    [
+     "Tranquilo, nos sobra tiempo para llegar al aeropuerto.",
+     "Relax, we've got more than enough time to get to the airport."
+    ],
+    [
+     "Ese último comentario sobraba, no hacía falta decirlo.",
+     "That last comment was uncalled for, there was no need to say it."
+    ],
+    [
+     "Compré tres barras de pan y al final sobraron dos.",
+     "I bought three baguettes and in the end two were left over."
+    ],
+    [
+     "A mi hermana le sobra paciencia con los niños; a mí, no tanto.",
+     "My sister has patience to spare with kids; me, not so much."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Sobra decir que no puedes contarle esto a nadie.",
+     "Needless to say, you can't tell anyone about this."
+    ],
+    [
+     "Me sobran dos entradas para el concierto del sábado, ¿te vienes?",
+     "I've got two extra tickets for Saturday's concert, want to come?"
+    ],
+    [
+     "En esta reunión sobra gente: con tres personas bastaba.",
+     "There are too many people at this meeting: three would have been enough."
+    ],
+    [
+     "Si sobra pintura, la guardamos para retocar las paredes más adelante.",
+     "If there's paint left over, we'll keep it to touch up the walls later on."
+    ],
+    [
+     "Con lo que gana, le sobra para vivir sin preocuparse por nada.",
+     "With what she earns, she has more than enough to live without worrying about anything."
+    ]
+   ]
+  },
+  {
+   "n": 243,
+   "id": "m243-las-sobras",
+   "front": "las sobras",
+   "back": "leftovers (food); scraps",
+   "example": "Esta noche cenamos las sobras de ayer, que no me apetece cocinar.",
+   "exampleEn": "Tonight we're having yesterday's leftovers for dinner, I don't feel like cooking.",
+   "practice": "Mi madre nunca tira nada: con las sobras del cocido hace croquetas.",
+   "practiceEn": "My mum never throws anything away: she makes croquettes with what's left of the stew.",
+   "notes": "**Very common, everyday, neutral in Spain.** Almost always plural: *las sobras*. In speech people also just say *lo que ha sobrado* or *los restos* (*los restos de la comida*); all three are fine. **Gender:** feminine, *las sobras*; singular *la sobra* is rare on its own, it lives in *de sobra* (#174, plenty). **From:** *sobrar* (#242, to be left over). **Common expressions:** *aprovechar las sobras* (use up leftovers), *llevar las sobras en un táper* (take the leftovers in a tupperware), *la cocina de aprovechamiento* (cooking with leftovers; *la ropa vieja* = a classic dish made from leftover stew meat). **Figurative:** scraps, what nobody else wanted: *no quiero tus sobras*, *vivir de las sobras de otros*. For pets: *darle las sobras al perro*. **Related:** *las migas* (crumbs; also a dish), *el resto* (the rest), *recalentar* (reheat: *recalentar las sobras en el micro*).",
+   "exAlts": [
+    [
+     "Guarda las sobras en la nevera, que mañana me las llevo al trabajo.",
+     "Put the leftovers in the fridge, I'll take them to work tomorrow."
+    ],
+    [
+     "Siempre le damos las sobras al perro, aunque el veterinario dice que no deberíamos.",
+     "We always give the leftovers to the dog, even though the vet says we shouldn't."
+    ],
+    [
+     "Después de la fiesta había tantas sobras que comimos de ellas toda la semana.",
+     "After the party there were so many leftovers that we ate them all week."
+    ],
+    [
+     "Las sobras de pizza fría para desayunar son lo mejor del mundo.",
+     "Cold leftover pizza for breakfast is the best thing in the world."
+    ],
+    [
+     "No pienso conformarme con las sobras: o me dan un puesto de verdad o me voy.",
+     "I'm not going to settle for scraps: either they give me a real position or I'm leaving."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Calienta las sobras en el micro dos minutos y ya está.",
+     "Heat up the leftovers in the microwave for two minutes and that's it."
+    ],
+    [
+     "En Navidad cocinamos tanto que las sobras nos duran hasta Reyes.",
+     "At Christmas we cook so much that the leftovers last us until Epiphany."
+    ],
+    [
+     "¿Te importa si me llevo las sobras en un táper? Está buenísimo.",
+     "Do you mind if I take the leftovers in a tupperware? It's delicious."
+    ],
+    [
+     "Con las sobras del pollo asado hago un arroz para el domingo.",
+     "I make a rice dish for Sunday with the leftover roast chicken."
+    ],
+    [
+     "Esa empresa vive de las sobras de los contratos grandes que otras no quieren.",
+     "That company lives off the scraps of big contracts that others don't want."
     ]
    ]
   }
