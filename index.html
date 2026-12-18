@@ -481,6 +481,12 @@ function editView(){
     toast('Eliminada');go('words')};
 }
 function saveWord(w){userWords=userWords.filter(x=>x.id!==w.id);userWords.push(w);S.set('userWords',userWords);deleted=deleted.filter(x=>x!==w.id);S.set('deleted',deleted)}
+// Paste "Mazo: X" then a word already in X, then other words: those go (or move) right after it, in paste order.
+function placeAfter(weekId,anchorId,ids){
+  addToWeek(weekId,[]);const wk=userWeeks.find(x=>x.id===weekId);if(!wk)return;
+  ids=ids.filter(id=>id!==anchorId);wk.words=wk.words.filter(id=>!ids.includes(id));
+  const i=wk.words.indexOf(anchorId);wk.words.splice(i<0?wk.words.length:i+1,0,...ids);S.set('userWeeks',userWeeks);
+}
 function addToWeek(weekId,ids){
   let wk=userWeeks.find(x=>x.id===weekId);
   if(!wk){const b=BUILTIN_WEEKS.find(x=>x.id===weekId);if(!b)return;wk={...b,words:b.words.slice()};
@@ -525,7 +531,7 @@ function pasteView(){
         if(!id){const ex=words().find(w=>w.front.toLowerCase()===it.front.toLowerCase());if(ex)id=ex.id;else missing++}
         if(id&&!dids.includes(id))dids.push(id)});
       const existing=weeks().find(w=>w.name.toLowerCase()===d.name.toLowerCase());
-      if(existing)addToWeek(existing.id,dids);else{userWeeks.push({id:'u-week-'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:d.name,words:dids});S.set('userWeeks',userWeeks)}});
+      if(existing){if(dids.length>1&&existing.words.includes(dids[0]))placeAfter(existing.id,dids[0],dids.slice(1));else addToWeek(existing.id,dids)}else{userWeeks.push({id:'u-week-'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:d.name,words:dids});S.set('userWeeks',userWeeks)}});
     const wk=document.getElementById('wk');if(wk&&wk.value)addToWeek(wk.value,ids);
     const msg=[];if(res.words.length)msg.push(`${res.words.length} palabra${res.words.length>1?'s':''}`);
     if(res.decks.length)msg.push(`${res.decks.length} mazo${res.decks.length>1?'s':''}`);
