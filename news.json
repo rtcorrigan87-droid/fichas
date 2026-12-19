@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "stories": [
+        {
+          "headline": "2026, el peor año de incendios: Niebla, el mayor fuego jamás registrado en España",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el balance",
+              "en": "(year-end) review, final tally",
+              "note": "Common in news and at work: *hacer balance del año*. Everyday: *un repaso*."
+            },
+            {
+              "es": "las víctimas mortales",
+              "en": "fatalities",
+              "note": "Newsy. Everyday: *los muertos*, *la gente que murió*."
+            },
+            {
+              "es": "declarar (una emergencia)",
+              "en": "to declare (an emergency)",
+              "note": "Newsy/official. Same verb as *declarar* in court or *la declaración de la renta*."
+            },
+            {
+              "es": "calcinar / quemarse",
+              "en": "to burn to the ground / to burn",
+              "note": "*Calcinar* is newsy. Everyday: *quemarse*, *arder*: *ardieron 300.000 hectáreas*."
+            }
+          ],
+          "text": "EFE hace balance del verano y los datos dan miedo. El incendio de Niebla, en Huelva, ha sido el mayor que se ha registrado nunca en España, y en todo el año se han quemado más de 300.000 hectáreas. Por primera vez se llegó a declarar una emergencia nacional por incendios forestales. El fuego dejó 22 víctimas mortales en 2026, y 15 de ellas murieron en una sola tragedia, la de Los Gallardos, en Almería. Muchos expertos lo relacionan con un año de calor extremo y sequía, y piden que se invierta más en prevenir durante el invierno, no solo en apagar fuegos en verano."
+        },
+        {
+          "headline": "Navidad sobre ruedas: más de 24 millones de viajes y la borrasca Diane de camino",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la borrasca",
+              "en": "storm, low-pressure system",
+              "note": "Very common on the weather forecast; storms get names like *Diane*. Everyday: *un temporal*, *viene mal tiempo*."
+            },
+            {
+              "es": "el temporal (marítimo)",
+              "en": "storm (at sea), rough seas",
+              "note": "Common, especially on the coast: *hay temporal*."
+            },
+            {
+              "es": "las rachas de viento",
+              "en": "gusts of wind",
+              "note": "Weather-forecast vocab, but useful. Everyday: *sopla muchísimo*, *hace un viento que te lleva*."
+            },
+            {
+              "es": "generalizado/a",
+              "en": "widespread",
+              "note": "A bit formal but common: *lluvias generalizadas*, *un enfado generalizado*."
+            },
+            {
+              "es": "la movilidad",
+              "en": "travel, people moving around",
+              "note": "Newsy/official. Everyday: *va a haber muchísima gente viajando*."
+            }
+          ],
+          "text": "Estas fiestas se espera muchísima movilidad: más de 24 millones de viajes por carretera, y más de 9 millones de ellos en autobús. También hay más vuelos que otros años, y el AVE recupera plazas ahora que ha vuelto a abrir la línea entre Madrid y Andalucía. El problema es el tiempo. La borrasca Diane traerá temporal en el mar en el norte, lluvias casi generalizadas en toda la península y rachas de viento muy fuertes. Si te toca conducir estos días para ir a ver a la familia, lo mejor es salir con tiempo, mirar el estado de las carreteras y no jugársela."
+        },
+        {
+          "headline": "Un matemático lo tiene claro: la mejor forma de jugar a la lotería es no jugar",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la participación",
+              "en": "a share of a lottery ticket (sold by bars, clubs, etc.)",
+              "note": "Very common at Christmas: *una participación de 5 euros del bar*."
+            },
+            {
+              "es": "la terminación",
+              "en": "the last digit(s) of a number",
+              "note": "Lottery talk, very common: *¿en qué termina?*, *me gusta la terminación en 7*."
+            },
+            {
+              "es": "repartir el riesgo",
+              "en": "to spread the risk",
+              "note": "Fairly common. Everyday: *no jugártelo todo a una carta*."
+            },
+            {
+              "es": "jugársela",
+              "en": "to take a risk, chance it",
+              "note": "Very common and colloquial: *no te la juegues*."
+            }
+          ],
+          "text": "Santi García Cremades, un matemático muy conocido por divulgar en redes, lo dice sin rodeos: si piensas en la lotería como inversión, lo más rentable es no jugar. Pero como en España casi nadie se libra de comprar algo en Navidad, da unos consejos para perder menos. Según él, es mejor jugar poco dinero a muchos números distintos que mucho dinero a uno solo, variar las terminaciones y compartir décimos o comprar participaciones, para repartir el riesgo. En resumen: si vas a jugártela, que sea con cabeza. El sorteo es el martes 22."
+        },
+        {
+          "headline": "Vinos sin alcohol, blancos y hasta con oro: lo que se beberá en las cenas de Navidad",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la tendencia",
+              "en": "trend",
+              "note": "Very common: *estar de moda* is the everyday equivalent (*se lleva el vino blanco*)."
+            },
+            {
+              "es": "ser protagonista",
+              "en": "to take centre stage, be the star",
+              "note": "Newsy/journalistic. Everyday: *ser lo que más se ve*, *triunfar*."
+            },
+            {
+              "es": "la lámina",
+              "en": "thin sheet, leaf (of metal)",
+              "note": "Fairly technical. *Pan de oro* is also used for gold leaf."
+            },
+            {
+              "es": "el quilate",
+              "en": "carat",
+              "note": "Only for gold and gems. Note the spelling with *q*."
+            }
+          ],
+          "text": "Según el sector del vino, estas Navidades los protagonistas en la mesa serán los vinos sin alcohol o con poco alcohol, y también los blancos, que cada vez se llevan más frente al tinto de siempre. Las bodegas también intentan llamar la atención con novedades bastante curiosas, como vinos de colores o botellas con láminas de oro de 23 quilates dentro. Es una tendencia que refleja un cambio de hábitos: mucha gente quiere brindar en las cenas familiares, pero sin acabar la noche con dolor de cabeza. Eso sí, en muchas casas el cava seguirá siendo imprescindible para las uvas."
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "stories": [
         {
