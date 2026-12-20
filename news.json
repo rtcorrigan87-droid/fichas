@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "headline": "Último Consejo de Ministros de Sánchez: carburantes más baratos y el indulto, en el aire",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "estar en el aire",
+              "en": "to be up in the air, undecided",
+              "note": "Very common and useful: *lo del viaje sigue en el aire*."
+            },
+            {
+              "es": "la rebaja fiscal",
+              "en": "tax cut",
+              "note": "Newsy. Everyday: *bajar los impuestos*."
+            },
+            {
+              "es": "los carburantes",
+              "en": "fuel (petrol, diesel)",
+              "note": "Newsy/technical. Everyday: *la gasolina*, *el gasoil*."
+            },
+            {
+              "es": "la moratoria",
+              "en": "moratorium, temporary suspension",
+              "note": "Legal/newsy. Everyday: *aplazar*, *dar más tiempo*."
+            },
+            {
+              "es": "previsiblemente",
+              "en": "in all likelihood, foreseeably",
+              "note": "Formal/newsy. Everyday: *seguramente*, *lo más probable es que*."
+            }
+          ],
+          "text": "El lunes se celebrará, previsiblemente, el último Consejo de Ministros presidido por Pedro Sánchez antes de que el PP y Vox formen el nuevo Gobierno. Sobre la mesa hay dos medidas económicas: alargar la moratoria contable para las empresas y ampliar la rebaja fiscal a los carburantes, algo que notará cualquiera que llene el depósito. Lo que sigue en el aire es el posible indulto al exfiscal general Álvaro García Ortiz, una decisión que el PP ya ha criticado. Mientras tanto, esta semana se constituyen las nuevas Cortes, el primer paso para que haya investidura."
+        },
+        {
+          "headline": "La borrasca Diane trae rachas huracanadas al Cantábrico y al Bajo Ebro",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "huracanado/a",
+              "en": "hurricane-force",
+              "note": "Weather-forecast vocab. Everyday: *un viento bestial*, *un vendaval*."
+            },
+            {
+              "es": "el litoral",
+              "en": "coastline, coast",
+              "note": "Formal/newsy. Everyday: *la costa*."
+            },
+            {
+              "es": "las (temperaturas) máximas",
+              "en": "daytime highs",
+              "note": "Common on the forecast: *las máximas bajan*, *las mínimas suben*."
+            },
+            {
+              "es": "no asomar la nariz",
+              "en": "to not stick your nose out (of the house)",
+              "note": "Colloquial and handy: *con este tiempo no asomo la nariz*."
+            }
+          ],
+          "text": "La borrasca Diane sigue dando guerra este domingo. Se esperan rachas huracanadas en el Bajo Ebro y en el litoral cantábrico, y viento muy fuerte en buena parte del este y el sureste de la península, en las montañas del interior, en Baleares y en Melilla. En los Pirineos y en el Cantábrico lloverá con fuerza, y las máximas bajarán en casi todo el país. En resumen, un domingo para quedarse en casa con una manta y no asomar la nariz, sobre todo si vives en la costa norte. Si tienes que viajar estos días, mira la previsión antes de salir."
+        },
+        {
+          "headline": "El jamón llega a Navidad más caro, y muchas familias tiran de ofertas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la campaña (navideña)",
+              "en": "the (Christmas) season, sales period",
+              "note": "Common in retail and news: *la campaña de Navidad*, *la campaña de rebajas*."
+            },
+            {
+              "es": "tirar de",
+              "en": "to fall back on, resort to",
+              "note": "Very common and colloquial: *tiramos de ahorros*, *tira de ofertas*."
+            },
+            {
+              "es": "compensar",
+              "en": "to make up for, offset",
+              "note": "Common and useful: *no me compensa* = it's not worth it to me."
+            },
+            {
+              "es": "el ibérico / el serrano",
+              "en": "Iberian ham / cured mountain ham",
+              "note": "Everyday Spain vocab. *Ibérico* comes from Iberian pigs and costs more; *serrano* is the regular one."
+            }
+          ],
+          "text": "El jamón, ibérico o serrano, es casi obligatorio en muchas mesas españolas en Navidad, pero este año llega con subidas de precio en varias categorías. Para compensarlo, muchas familias han tirado de las ofertas del Black Friday, que este año también han ofrecido algunas distribuidoras. Es una estrategia cada vez más habitual: comprar la pata con semanas de antelación y guardarla hasta las fiestas. Eso sí, no todo el mundo está dispuesto a recortar en esto. Para mucha gente, un buen plato de jamón en Nochebuena es de esas cosas que siempre compensan."
+        },
+        {
+          "headline": "¿Y si un niño de San Ildefonso se equivoca al cantar el Gordo?",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "cantar (un número)",
+              "en": "to call out (a number)",
+              "note": "Lottery/bingo vocab: *cantar el Gordo*, *cantar bingo*. Very common at Christmas."
+            },
+            {
+              "es": "el bombo",
+              "en": "the lottery drum (also a bass drum)",
+              "note": "Common: the Christmas draw uses two big *bombos*. Colloquial *estar con bombo* = to be pregnant."
+            },
+            {
+              "es": "de repuesto",
+              "en": "spare",
+              "note": "Very common and useful: *rueda de repuesto*, *llaves de repuesto*."
+            },
+            {
+              "es": "enmoquetado/a",
+              "en": "carpeted",
+              "note": "From *la moqueta* (fitted carpet). A loose rug is *una alfombra*."
+            }
+          ],
+          "text": "El martes 22 se celebra el sorteo de Navidad en el Teatro Real de Madrid, y EFE resuelve algunas dudas curiosas sobre el ritual. Por ejemplo, qué pasa si uno de los niños del colegio de San Ildefonso se equivoca al cantar el número del Gordo, por qué el escenario está enmoquetado, si hay bombos y bolas de repuesto por si algo falla, y si alguna vez han salido dos Gordos en el mismo sorteo. Para millones de españoles, escuchar a los niños cantar los números por la radio o la tele esa mañana es una de las señales de que la Navidad ha empezado de verdad."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "stories": [
         {
