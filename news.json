@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "stories": [
+        {
+          "headline": "Hoy toca el Gordo: 2.870 millones en premios y bolas nuevas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/hoy-sera-noticia-martes-22-de-diciembre/",
+          "vocab": [
+            {
+              "es": "repartir (premios)",
+              "en": "to hand out, pay out (prizes)",
+              "note": "Very common: *el sorteo reparte 2.870 millones*. Also *repartir el Gordo* = the jackpot is spread around."
+            },
+            {
+              "es": "estrenarse / el estreno",
+              "en": "to be used for the first time / premiere",
+              "note": "Very common and useful: *hoy estreno zapatos*, *el estreno de la peli*."
+            },
+            {
+              "es": "el boj",
+              "en": "boxwood",
+              "note": "Rare word; you'll only hear it with the lottery balls or gardening."
+            },
+            {
+              "es": "con respecto a",
+              "en": "compared with, regarding",
+              "note": "A bit formal. Everyday: *más que el año pasado*."
+            }
+          ],
+          "text": "Hoy es el día: el sorteo extraordinario de Navidad reparte 2.870 millones de euros en premios, unos 98 millones más que el año pasado. Se han emitido unos 205 millones de décimos, siete millones más que en 2025, aunque el precio sigue siendo el mismo, 20 euros, y los premios tampoco cambian. Como siempre, los niños de San Ildefonso cantarán los números desde el Teatro Real de Madrid, en un sorteo que dura unas cuatro horas. La novedad de este año es que se estrenan bolas nuevas: más de 100.000, hechas de madera de boj. A ver si hay suerte."
+        },
+        {
+          "headline": "Última sesión antes del cambio: pensiones, permisos y el impuesto a la banca",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/hoy-sera-noticia-martes-22-de-diciembre/",
+          "vocab": [
+            {
+              "es": "la Diputación Permanente",
+              "en": "standing committee of Congress (works when the chamber is dissolved)",
+              "note": "Pure parliamentary jargon. Comes up mostly between elections."
+            },
+            {
+              "es": "el real decreto-ley",
+              "en": "government emergency decree (needs parliament's approval)",
+              "note": "Legal/newsy, very frequent in Spanish politics. People just say *el decreto*."
+            },
+            {
+              "es": "el permiso por fallecimiento",
+              "en": "bereavement leave",
+              "note": "Useful work vocab. Also *permiso de nacimiento*, *pedir unos días*."
+            },
+            {
+              "es": "salir adelante",
+              "en": "to pass, go ahead; to get by",
+              "note": "Very common: *la ley salió adelante*, *como podemos, salimos adelante*."
+            },
+            {
+              "es": "por los pelos",
+              "en": "by a hair, just barely",
+              "note": "Very colloquial and useful: *aprobé por los pelos*."
+            }
+          ],
+          "text": "La Diputación Permanente del Congreso celebra hoy su última reunión de la legislatura, y tiene que votar cinco reales decretos-ley del Gobierno en funciones. Incluyen la subida de las pensiones, descuentos en el transporte público, un permiso por fallecimiento más largo, un impuesto a la banca sobre intereses y comisiones, y límites a los créditos al consumo. Se espera que salgan adelante, pero por los pelos: 35 votos a favor (PSOE, Sumar, ERC, EH Bildu, PNV y Podemos) frente a 34 en contra (PP, Vox y Junts). Al día siguiente se constituyen las nuevas Cortes, con mayoría de PP y Vox."
+        },
+        {
+          "headline": "PP y Vox se reparten el Congreso y el Senado",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2022/",
+          "vocab": [
+            {
+              "es": "presidir",
+              "en": "to chair, preside over",
+              "note": "Formal but common in news. Everyday: *estar al frente de*, *mandar*."
+            },
+            {
+              "es": "la Mesa (del Congreso)",
+              "en": "the governing board of parliament",
+              "note": "Parliamentary jargon. It decides the agenda and the rules of the chamber."
+            },
+            {
+              "es": "el traspaso",
+              "en": "handover",
+              "note": "Newsy in *traspaso de poderes*. *Se traspasa* on a shop means it's up for takeover."
+            },
+            {
+              "es": "quejarse de",
+              "en": "to complain about",
+              "note": "Very common. Newsy version: *criticar*, *denunciar*."
+            }
+          ],
+          "text": "PP y Vox han cerrado su primer acuerdo: el PP presidirá tanto el Congreso como el Senado, y Vox tendrá sitio en la Mesa de las dos cámaras. La Mesa del Congreso, con nueve miembros, se elige mañana. Mientras tanto, los equipos de Feijóo y Abascal siguen negociando cómo será el nuevo Gobierno. Y el traspaso de poderes tampoco va del todo fino: hoy hay reuniones técnicas en Moncloa sobre economía y política exterior, pero PP y Vox se quejan de que casi todo lo que les ha dado el Gobierno saliente, el 98,9 % de las páginas, ya estaba publicado en internet."
+        },
+        {
+          "headline": "Ola de ciberataques: el Incibe pide vigilar las cuentas del banco",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2022/",
+          "vocab": [
+            {
+              "es": "el ciberataque",
+              "en": "cyberattack",
+              "note": "Newsy but common now. Everyday: *un hackeo*, *nos han hackeado*."
+            },
+            {
+              "es": "desconfiar de",
+              "en": "to distrust, be wary of",
+              "note": "Very common and useful: *desconfía de los SMS que te pidan datos*. Colloquial: *no fiarse de*."
+            },
+            {
+              "es": "la estafa",
+              "en": "scam, fraud",
+              "note": "Very common: *me intentaron estafar*, *es una estafa*. Colloquial: *un timo*."
+            },
+            {
+              "es": "estar ojo avizor",
+              "en": "to keep a sharp lookout",
+              "note": "Set phrase, a bit old-fashioned but still heard. Everyday: *estar atento*, *ojo con…*."
+            }
+          ],
+          "text": "En las últimas semanas, varios ciberataques han afectado a servicios que usamos casi todos: Redsys, Renfe, la DGT y la Agencia Tributaria. Félix Barrios, director del Incibe, el instituto nacional de ciberseguridad, cree que tiene que ver con que a final de año se compra mucho más por internet. Su consejo es sencillo: revisar a menudo los movimientos de la cuenta del banco y desconfiar de cualquier mensaje raro, sobre todo si te pide datos o que pinches en un enlace. En estas fechas, entre regalos y envíos, hay que estar más atento que nunca a las estafas."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "stories": [
         {
