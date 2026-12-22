@@ -60,10 +60,11 @@ button{font:inherit;cursor:pointer}
 .ex .en{color:var(--muted);margin-top:4px}
 .notes{margin-top:10px;text-align:left;font-size:15px;color:var(--muted)}
 .hint{margin-top:18px;color:var(--muted);font-size:14px}
-.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
-.rate button{border:0;border-radius:12px;padding:12px 4px;color:#fff;font-weight:700;font-size:15px}
+.rate{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.rate button{border:0;border-radius:12px;padding:10px 2px;color:#fff;font-weight:700;font-size:13px;line-height:1.15}
+.hist{margin-top:14px;font-size:12px;color:var(--muted,#888);text-align:center}
 .rate small{display:block;font-weight:400;opacity:.9;font-size:12px}
-.r0{background:var(--again)}.r1{background:var(--hard)}.r2{background:var(--good)}.r3{background:var(--easy)}
+.r0{background:var(--again)}.r1{background:var(--hard)}.r2{background:var(--good)}.r3{background:color-mix(in srgb,var(--good) 50%,var(--easy))}.r4{background:var(--easy)}
 .nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
 .marks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .mark-know{background:var(--good)!important;color:#fff!important}
@@ -252,37 +253,71 @@ function srsCards(){
   return out;
 }
 function rollDay(){const t=today();if(daily.day!==t){daily={day:t,newSeen:0};S.set('daily',daily)}}
-function dueInfo(){
-  rollDay();const t=today();const all=srsCards();
-  const due=all.filter(c=>srs[c.key]&&srs[c.key].due<=t);
-  const fresh=all.filter(c=>!srs[c.key]);
-  const newLeft=Math.max(0,Math.min(fresh.length,settings.newPerDay-daily.newSeen));
+// The Spanish→English and English→Spanish versions of the same card are "twins".
+// Twins never show up on the same day: only one of them goes into a day's review.
+function twinKey(key){const i=key.lastIndexOf('|');const id=key.slice(0,i),t=key.slice(i+1);return id+((t==='f'||t==='r')?'|w':'|s')}
+function twinOf(key){const i=key.lastIndexOf('|');const id=key.slice(0,i),t=key.slice(i+1);return id+'|'+({f:'r',r:'f',p:'pr',pr:'p'}[t])}
+function dueInfo(shuffled){
+  rollDay();const t=today();const all=srsCards();const used=new Set();
+  const take=c=>{const k=twinKey(c.key);if(used.has(k))return false;used.add(k);return true};
+  let due=all.filter(c=>srs[c.key]&&srs[c.key].due<=t);
+  if(shuffled) due=shuffle(due);
+  due=due.filter(take);
+  const freshAll=all.filter(c=>!srs[c.key]);
+  const newMax=Math.max(0,settings.newPerDay-daily.newSeen);
+  // A new card waits if its twin is already in today's review or was studied today.
+  const fresh=[];
+  for(const c of freshAll){if(fresh.length>=newMax)break;const tw=srs[twinOf(c.key)];if(tw&&tw.last===t)continue;if(take(c))fresh.push(c)}
+  const newLeft=fresh.length;
   return {due,fresh,newLeft,total:due.length+newLeft};
 }
-function grade(card,q){ // q: 0 again, 1 hard, 2 good, 3 easy
-  const isNew=!srs[card.key];
-  const s=srs[card.key]||{ef:2.5,iv:0,reps:0,due:today()};
-  const quality=[1,3,4,5][q];
-  if(quality<3){s.reps=0;s.iv=0;s.due=today()}
+// q: 0 otra vez, 1 difícil, 2 bien, 3 muy bien, 4 fácil
+const RATE_LABELS=['Otra vez','Difícil','Bien','Muy bien','Fácil'];
+const RATE_QUALITY=[1,3,4,4.5,5];
+function nextIv(s,q){
+  const reps=s.reps+1;
+  if(reps===1) return [0,1,2,3,4][q];
+  if(reps===2) return [0,3,4,5,6][q];
+  return Math.max(1,Math.round(s.iv*[0,1.2,s.ef,s.ef*1.15,s.ef*1.3][q]));
+}
+// Moves a due date off the day its twin is due (one day later, or earlier for long gaps).
+function avoidTwin(key,iv){
+  const tw=srs[twinOf(key)];const t=today();
+  if(!tw||tw.due!==t+iv) return iv;
+  if(iv>=5&&tw.due!==t+iv-1) return iv-1;
+  return iv+1;
+}
+function grade(card,q){
+  const isNew=!srs[card.key];const t=today();
+  const s=srs[card.key]||{ef:2.5,iv:0,reps:0,due:t};
+  const quality=RATE_QUALITY[q];
+  if(q===0){s.reps=0;s.iv=0;s.due=t}
   else{
+    s.iv=avoidTwin(card.key,nextIv(s,q));
     s.reps+=1;
-    if(s.reps===1) s.iv = q===3?3:1;
-    else if(s.reps===2) s.iv = q===3?6:(q===1?3:4);
-    else s.iv=Math.max(1,Math.round(s.iv*(q===1?1.2:s.ef)*(q===3?1.3:1)));
-    s.due=today()+s.iv;
+    s.due=t+s.iv;
   }
   s.ef=Math.max(1.3,s.ef+(0.1-(5-quality)*(0.08+(5-quality)*0.02)));
+  if(isNew) s.first=t;
+  s.last=t;
   srs[card.key]=s;S.set('srs',srs);
   if(isNew){daily.newSeen++;S.set('daily',daily)}
-  return quality<3;
+  return q===0;
 }
 function nextLabel(card,q){
   const s=srs[card.key]||{ef:2.5,iv:0,reps:0};
   if(q===0) return 'otra vez';
-  const reps=s.reps+1; let iv;
-  if(reps===1) iv=q===3?3:1; else if(reps===2) iv=q===3?6:(q===1?3:4);
-  else iv=Math.max(1,Math.round(s.iv*(q===1?1.2:s.ef)*(q===3?1.3:1)));
+  const iv=avoidTwin(card.key,nextIv(s,q));
   return iv===1?'1 día':iv<30?iv+' días':Math.round(iv/30)+' mes'+(iv>=45?'es':'');
+}
+// "Vista por primera vez / Último repaso" line. Tracking started 22 Dec 2026.
+const TRACK_START=Math.floor(Date.UTC(2026,11,22)/86400000);
+function dayStr(n){const d=new Date(n*86400000);const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return d.getUTCDate()+' '+ms[d.getUTCMonth()]}
+function historyLine(key){
+  const s=srs[key];if(!s) return 'Ficha nueva: es la primera vez que la ves';
+  const first=s.first!=null?dayStr(s.first):'antes del '+dayStr(TRACK_START);
+  const last=s.last!=null?dayStr(s.last):'antes del '+dayStr(TRACK_START);
+  return 'Vista por primera vez: '+first+' · Último repaso: '+last;
 }
 
 // ===== Card faces =====
@@ -384,9 +419,8 @@ function newsView(){
 let sess=null;
 function srsView(){
   if(!sess||sess.day!==today()){
-    const d=dueInfo();
-    const fresh=d.fresh.slice(0,d.newLeft);
-    sess={day:today(),queue:shuffle(d.due).concat(fresh),done:0,flipped:false,start:d.total};
+    const d=dueInfo(true);
+    sess={day:today(),queue:d.due.concat(d.fresh),done:0,flipped:false,start:d.total};
   }
   const c=sess.queue[0];
   if(!c){
@@ -399,8 +433,8 @@ function srsView(){
     <div class="progress"><i style="width:${pct}%"></i></div>
     <p class="muted" style="margin:0 0 10px;font-size:14px">${sess.queue.length} por delante${srs[c.key]?'':' · nueva'}</p>
     <div class="flash" id="flash"><div class="kind">${f.kind}</div>${f.front}
-      ${sess.flipped?`<div class="ans">${f.back}</div>`:`<div class="hint">Toca para ver la respuesta</div>`}</div>
-    <div class="dock"><div>${sess.flipped?`<div class="rate">${['Otra vez','Difícil','Bien','Fácil'].map((l,i)=>`<button class="r${i}" data-rate="${i}">${l}<small>${nextLabel(c,i)}</small></button>`).join('')}</div>`
+      ${sess.flipped?`<div class="ans">${f.back}<div class="hist">${historyLine(c.key)}</div></div>`:`<div class="hint">Toca para ver la respuesta</div>`}</div>
+    <div class="dock"><div>${sess.flipped?`<div class="rate">${RATE_LABELS.map((l,i)=>`<button class="r${i}" data-rate="${i}">${l}<small>${nextLabel(c,i)}</small></button>`).join('')}</div>`
       :`<button class="btn full reveal" data-reveal="1">Mostrar respuesta</button>`}</div></div>`;
 }
 function rate(q){
