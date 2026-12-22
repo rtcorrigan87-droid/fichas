@@ -1,6 +1,6 @@
 {
- "version": "2026-12-18f",
- "updated": "2026-12-18",
+ "version": "2026-12-22a",
+ "updated": "2026-12-22",
  "decks": [
   {
    "id": "fight-club",
@@ -13402,6 +13402,61 @@
     [
      "Esa empresa vive de las sobras de los contratos grandes que otras no quieren.",
      "That company lives off the scraps of big contracts that others don't want."
+    ]
+   ]
+  },
+  {
+   "n": 244,
+   "id": "m244-sino",
+   "front": "sino",
+   "back": "but rather, but instead (after a negative); not only... but also",
+   "example": "No es que no quiera ir, sino que estoy reventado.",
+   "exampleEn": "It's not that I don't want to go, it's that I'm wiped out.",
+   "practice": "No vinieron sus padres, sino sus abuelos.",
+   "practiceEn": "It wasn't his parents who came, it was his grandparents.",
+   "notes": "**Very common, everyday, neutral in Spain.** Worth having down cold. It means 'but rather' and corrects something you just said no to, so it always comes after a negative. **1. No X, sino Y** (not X but Y): *no es caro, sino carísimo*; *no quiero café, sino té*. **2. Sino que + conjugated verb** (same idea, when a new verb follows): *no me llamó, sino que me escribió*. **3. No solo... sino también / sino que también** (not only... but also): *no solo cocina, sino que también friega*. **4. No... sino = only, nothing but:** *no hace sino quejarse*. This one is literary or formal; in conversation say *no hace más que quejarse* or *solo se queja*. **Sino vs pero:** *sino* when the second part replaces the first (*no es alto, sino bajo*); *pero* when both parts are true (*no es alto, pero juega bien al baloncesto*). **Sino vs si no:** two words = if not / otherwise: *date prisa, si no, llegamos tarde*. **Casual speech:** people often skip it and just say *no quiero café, quiero té*, which sounds totally natural. **Also:** *el sino* (noun) = fate, destiny, literary (*era su sino*); everyday word is *el destino*.",
+   "exAlts": [
+    [
+     "No lo hice por dinero, sino porque me apetecía.",
+     "I didn't do it for the money, I did it because I felt like it."
+    ],
+    [
+     "Ese bar no solo es barato, sino que también ponen unas tapas enormes.",
+     "That bar isn't just cheap, they also give you huge tapas."
+    ],
+    [
+     "No me lo dijo a la cara, sino que me mandó un audio.",
+     "He didn't tell me to my face, he sent me a voice note instead."
+    ],
+    [
+     "La reunión no es el lunes, sino el martes a las diez.",
+     "The meeting isn't on Monday, it's on Tuesday at ten."
+    ],
+    [
+     "No es tímida, sino que le cuesta abrirse con gente nueva.",
+     "She's not shy, she just finds it hard to open up to new people."
+    ]
+   ],
+   "prAlts": [
+    [
+     "No te estoy criticando, sino intentando ayudarte.",
+     "I'm not criticising you, I'm trying to help you."
+    ],
+    [
+     "Cristina no solo habla inglés, sino también alemán.",
+     "Cristina doesn't just speak English, she speaks German too."
+    ],
+    [
+     "No pedimos una pizza, sino que cocinamos nosotros por una vez.",
+     "We didn't order a pizza, we cooked for ourselves for once."
+    ],
+    [
+     "El problema no es el sueldo, sino el horario.",
+     "The problem isn't the salary, it's the hours."
+    ],
+    [
+     "No se fue de vacaciones, sino que se quedó trabajando todo agosto.",
+     "He didn't go on holiday, he stayed and worked all of August."
     ]
    ]
   }
