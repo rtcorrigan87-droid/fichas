@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "stories": [
+        {
+          "headline": "Arranca la nueva legislatura: Álvarez de Toledo presidirá el Congreso",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/hoy-sera-noticia-miercoles-23-de-diciembre/",
+          "vocab": [
+            {
+              "es": "la legislatura",
+              "en": "parliamentary term",
+              "note": "Newsy, but it's the normal word for it. Everyday: *los próximos cuatro años*."
+            },
+            {
+              "es": "la sesión constitutiva",
+              "en": "opening (inaugural) session",
+              "note": "Parliamentary jargon. *Constituirse* = to be formally set up."
+            },
+            {
+              "es": "el escaño",
+              "en": "seat (in parliament)",
+              "note": "Newsy, and the only word for it. *Sacar 30 escaños*."
+            },
+            {
+              "es": "el/la diputado/a de mayor edad",
+              "en": "the oldest member",
+              "note": "*De mayor edad* is formal. Everyday: *el más mayor*. In Spain *mayor* also politely means old: *una señora mayor*."
+            },
+            {
+              "es": "a cambio de",
+              "en": "in exchange for",
+              "note": "Very common and useful: *te lo dejo a cambio de un café*."
+            }
+          ],
+          "text": "Hoy a las diez de la mañana se constituyen el Congreso y el Senado que salieron de las elecciones del 29 de noviembre, y con eso empieza la XVI legislatura. Lo primero es elegir a los presidentes y a las Mesas de las dos cámaras. Mientras tanto, una mesa provisional dirige la sesión: la preside el diputado de mayor edad, con la ayuda de los más jóvenes. Según el acuerdo entre PP y Vox, la diputada del PP Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán seguirá al frente del Senado. A cambio, Vox tendrá sitio en las dos Mesas. Es el primer paso antes de la investidura de Feijóo."
+        },
+        {
+          "headline": "Récord de mujeres en el Congreso: 169 diputadas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/hoy-sera-noticia-miercoles-23-de-diciembre/",
+          "vocab": [
+            {
+              "es": "la cifra",
+              "en": "figure, number",
+              "note": "Common in news and at work. Everyday: *el número*."
+            },
+            {
+              "es": "estrenarse (en un cargo)",
+              "en": "to be new to a job, debut",
+              "note": "Very common: *se estrena como diputado*, *hoy me estreno en el gimnasio*."
+            },
+            {
+              "es": "rondar",
+              "en": "to be around (a number)",
+              "note": "Very common: *ronda los 50 años*, *el piso ronda los 300.000 euros*."
+            },
+            {
+              "es": "la paridad",
+              "en": "gender parity",
+              "note": "Newsy/political. Everyday: *que haya tantas mujeres como hombres*."
+            }
+          ],
+          "text": "El nuevo Congreso tiene 169 diputadas, la cifra más alta desde que volvió la democracia. De los 350 escaños, el 48,3 % son de mujeres y el 51,7 % (181) de hombres, así que la paridad está cada vez más cerca. Además, es un Congreso con muchas caras nuevas: unos 177 diputados se estrenan en el cargo, es decir, casi la mitad. La edad media ronda los 50 años. Habrá que ver si tanta gente nueva cambia el tono de los debates, que en las últimas legislaturas han sido bastante broncos."
+        },
+        {
+          "headline": "Madrid abre el túnel de la A-5: adiós a casi todo el tráfico en superficie",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/hoy-sera-noticia-miercoles-23-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el soterramiento / soterrar",
+              "en": "putting underground / to bury (a road, railway)",
+              "note": "Technical/newsy. Everyday: *meter la carretera bajo tierra*, *el túnel*."
+            },
+            {
+              "es": "la obra / las obras",
+              "en": "construction work, roadworks",
+              "note": "Essential everyday word: *hay obras en mi calle*, *estamos de obras*."
+            },
+            {
+              "es": "la infraestructura",
+              "en": "infrastructure",
+              "note": "Newsy/formal. Everyday: *la carretera*, *el túnel*, *las obras*."
+            },
+            {
+              "es": "recorrer",
+              "en": "to go along, tour (a place)",
+              "note": "Common: *recorrer el túnel*, *recorrimos media España*."
+            }
+          ],
+          "text": "Después de más de dos años de obras, hoy se abre al tráfico el soterramiento de la A-5 en Madrid, que empezó en octubre de 2024 dentro del proyecto Paseo Verde del Suroeste. Por esa autovía pasan unos 80.000 vehículos al día, y se calcula que el tráfico en superficie bajará un 90 %. La idea es que donde antes había coches y ruido haya un gran paseo verde para los vecinos. El alcalde, José Luis Martínez-Almeida, y el delegado de Urbanismo, Borja Carabante, serán los primeros en recorrer la nueva infraestructura."
+        },
+        {
+          "headline": "Caso Kitchen: los condenados recogen hoy su sentencia en la Audiencia Nacional",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/hoy-sera-noticia-miercoles-23-de-diciembre/",
+          "vocab": [
+            {
+              "es": "la sentencia",
+              "en": "court ruling, sentence",
+              "note": "Legal but very common. Note: *condena* = the punishment itself (*una condena de 12 años*)."
+            },
+            {
+              "es": "condenar / el condenado",
+              "en": "to convict, sentence / the convicted person",
+              "note": "Common in news. Everyday: *le han caído 12 años*."
+            },
+            {
+              "es": "las pruebas",
+              "en": "evidence",
+              "note": "Very common. Also = tests (*pruebas médicas*)."
+            },
+            {
+              "es": "citar (a alguien)",
+              "en": "to summon (to court)",
+              "note": "Legal sense. Everyday *citar* also = to quote or to arrange to meet: *me citaron a las diez*."
+            }
+          ],
+          "text": "El exsecretario de Estado de Interior Francisco Martínez y otros condenados del caso Kitchen tienen que ir hoy a la Audiencia Nacional para recoger en persona su sentencia. Según el tribunal, en 2013 se montó desde Interior una operación para hacerse con las pruebas de la Gürtel que tenía el extesorero del PP Luis Bárcenas. Martínez y el exministro Jorge Fernández Díaz fueron condenados a más de 12 años de cárcel cada uno. Fernández Díaz no está citado hoy, porque vive en Barcelona y la sentencia se le ha enviado allí."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "stories": [
         {
