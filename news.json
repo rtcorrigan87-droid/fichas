@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "stories": [
+        {
+          "headline": "El Rey da su discurso de Nochebuena en un año de tragedias y cambio de Gobierno",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el discurso",
+              "en": "speech",
+              "note": "Common. *Dar un discurso*. Colloquial *soltar un discurso* = to lecture someone."
+            },
+            {
+              "es": "grabado/a",
+              "en": "pre-recorded",
+              "note": "Common: *el discurso está grabado*, *un programa en directo o grabado*."
+            },
+            {
+              "es": "repasar",
+              "en": "to go over, review",
+              "note": "Very common: *repasar para el examen*, *repasar el año*."
+            },
+            {
+              "es": "tener presente(s) a",
+              "en": "to keep in mind, remember",
+              "note": "A bit formal. Everyday: *acordarse de*."
+            },
+            {
+              "es": "marcado/a por",
+              "en": "marked, shaped by",
+              "note": "Newsy. Everyday: *un año en el que pasó de todo*."
+            }
+          ],
+          "text": "Esta noche a las nueve, como cada Nochebuena, Felipe VI dará su discurso de Navidad, grabado y emitido por televisión. Se espera que repase un año muy marcado por todo tipo de cosas: la visita del papa a España, la entrada masiva de migrantes en Ceuta y, sobre todo, los dos accidentes de tren de Adamuz (Córdoba), con 46 muertos, y Urda (Toledo), con 69, cuyas víctimas probablemente tendrá muy presentes. Además, el discurso llega en pleno traspaso de poderes, con un Gobierno que se va y otro que está a punto de llegar. En muchas casas se escucha justo antes de sentarse a cenar."
+        },
+        {
+          "headline": "Sánchez se despide de las tropas: uno de sus últimos actos en Moncloa",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre/",
+          "vocab": [
+            {
+              "es": "despedirse de",
+              "en": "to say goodbye to",
+              "note": "Very common. Noun: *la despedida* (also a farewell party: *despedida de soltero*)."
+            },
+            {
+              "es": "las tropas desplegadas",
+              "en": "deployed troops",
+              "note": "Military/newsy. Everyday: *los soldados que están fuera*."
+            },
+            {
+              "es": "el acto oficial",
+              "en": "official event, engagement",
+              "note": "Newsy. *Acto* = event (*un acto benéfico*); a false friend with *act*."
+            },
+            {
+              "es": "dar por hecho",
+              "en": "to take for granted, consider settled",
+              "note": "Very common and useful: *doy por hecho que vienes*."
+            }
+          ],
+          "text": "Pedro Sánchez, presidente del Gobierno en funciones, hace hoy la tradicional videoconferencia navideña con los militares españoles desplegados en el extranjero. Es uno de sus últimos actos oficiales antes de dejar Moncloa. Así se cierra un año político muy intenso: el PP ganó las elecciones y ya tiene atada la investidura de Alberto Núñez Feijóo con el apoyo de Vox, así que se da por hecho que habrá cambio de Gobierno. Para el PSOE empieza una etapa nueva en la oposición, con un relevo interno pendiente después de casi ocho años en el poder."
+        },
+        {
+          "headline": "La Nochebuena de 1734, cuando ardió el Alcázar de Madrid por freír unos huevos",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre/",
+          "vocab": [
+            {
+              "es": "arder",
+              "en": "to burn",
+              "note": "Common, and more vivid than *quemarse*: *ardió todo*. Colloquial: *la cosa está que arde* = things are heated."
+            },
+            {
+              "es": "un descuido",
+              "en": "a moment of carelessness, oversight",
+              "note": "Very common and useful: *fue un descuido*, *en un descuido me robaron la cartera*."
+            },
+            {
+              "es": "salvarse",
+              "en": "to be saved, survive",
+              "note": "Very common: *se salvó por poco*. *Salvarse de milagro* = to have a miraculous escape."
+            },
+            {
+              "es": "el tapiz",
+              "en": "tapestry",
+              "note": "Specialist/art vocab. Plural *tapices*."
+            }
+          ],
+          "text": "Hoy también se cumple otro aniversario de Nochebuena, mucho menos alegre: el 24 de diciembre de 1734 ardió el Real Alcázar de Madrid, el antiguo palacio de los reyes. Según cuenta a EFE la profesora Helena Pérez Gallardo, de la Complutense, el fuego destruyó más de 500 cuadros de la colección real, además de cientos de esculturas, tapices y muebles. Por suerte, *Las Meninas* de Velázquez se salvó. Y lo más curioso es el origen del desastre: por lo visto, todo empezó por un descuido mientras alguien freía unos huevos. Una buena historia para contar en la cena de esta noche."
+        },
+        {
+          "headline": "Las estaciones de esquí quieren batir el récord de seis millones de visitantes",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre/",
+          "vocab": [
+            {
+              "es": "la estación de esquí",
+              "en": "ski resort",
+              "note": "Common, the standard term. *Ir a esquiar*, *ir a la nieve*."
+            },
+            {
+              "es": "batir un récord",
+              "en": "to break a record",
+              "note": "Very common in news and sport. Everyday too: *hemos batido el récord de gente en casa*."
+            },
+            {
+              "es": "a medio gas",
+              "en": "at half capacity, half-heartedly",
+              "note": "Very colloquial and useful: *la estación funciona a medio gas*, *hoy estoy a medio gas*."
+            },
+            {
+              "es": "depender de",
+              "en": "to depend on",
+              "note": "Very common. *Depende* on its own = it depends."
+            }
+          ],
+          "text": "Las estaciones de esquí españolas empiezan la temporada con un objetivo ambicioso: superar el récord del año pasado, que fue de unos seis millones de visitantes. Pero de momento no lo tienen fácil. No todas han podido abrir para estas fiestas, y las que están abiertas funcionan un poco a medio gas, con solo una parte de las pistas. Como siempre, todo depende muchísimo del tiempo: si nieva bien en las próximas semanas, la temporada puede ser buena; si no, toca esperar. Para quien tenga pensado subir a la nieve en Navidad, mejor mirar antes qué pistas están abiertas."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "stories": [
         {
