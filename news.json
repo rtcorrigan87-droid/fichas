@@ -1,6 +1,133 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "headline": "Los repartidores de Glovo, Uber Eats y Just Eat, en huelga el día de Navidad",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el/la repartidor/a (el rider)",
+              "en": "delivery worker, courier",
+              "note": "*Repartidor* is the standard word; *rider* is used a lot in Spain for app couriers."
+            },
+            {
+              "es": "convocar (una huelga)",
+              "en": "to call (a strike)",
+              "note": "Newsy. Everyday: *hay huelga*, *han montado una huelga*."
+            },
+            {
+              "es": "el plus",
+              "en": "bonus, extra payment",
+              "note": "Very common at work: *plus de nocturnidad*, *plus de peligrosidad*, *cobrar un plus*."
+            },
+            {
+              "es": "el kilometraje",
+              "en": "mileage",
+              "note": "Common for cars and expenses: *pagar el kilometraje*."
+            },
+            {
+              "es": "quedarse sin",
+              "en": "to be left without, run out of",
+              "note": "Very common and useful: *nos quedamos sin pan*, *me quedé sin batería*."
+            }
+          ],
+          "text": "Si hoy pensabas pedir comida a domicilio, puede que no sea tan fácil. Los repartidores de Glovo, Uber Eats y Just Eat están convocados a una huelga de 33 horas justo el día de Navidad. Piden cobrar más, que se les pague el kilometraje y que haya pluses por trabajar de noche y por el riesgo de ir en moto o en bici por la ciudad. Y no será la única: ya han anunciado otra huelga para Año Nuevo. Eligen estas fechas a propósito, porque son de los días en que más pedidos hay, así que mucha gente podría quedarse sin su cena a domicilio."
+        },
+        {
+          "headline": "Pisos turísticos: 2026 termina con IVA del 10 % y más control",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el piso turístico",
+              "en": "holiday rental flat (Airbnb-style)",
+              "note": "Very common and a hot topic in Spain. Also *vivienda de uso turístico (VUT)*, which is official/formal."
+            },
+            {
+              "es": "el IVA",
+              "en": "VAT (sales tax)",
+              "note": "Essential everyday word: *¿lleva IVA?*, *IVA incluido*."
+            },
+            {
+              "es": "endurecer",
+              "en": "to tighten, toughen (rules)",
+              "note": "Newsy: *endurecer las normas*. Everyday: *poner más pegas*, *ser más estricto*."
+            },
+            {
+              "es": "perseguir",
+              "en": "to go after, crack down on (also: chase)",
+              "note": "Common: *perseguir el fraude*. Literal *la policía lo persiguió*."
+            },
+            {
+              "es": "ilegal / en negro",
+              "en": "illegal / off the books",
+              "note": "*En negro* is very common for undeclared work or rentals: *cobrar en negro*."
+            }
+          ],
+          "text": "El año acaba con cambios importantes para los pisos turísticos: ahora pagan un IVA del 10 % y la normativa se ha endurecido. No todas las comunidades autónomas van en la misma dirección, eso sí. Algunas quieren sobre todo perseguir los alquileres ilegales, los que funcionan sin licencia, y otras directamente quieren poner límites a la actividad. Así que, según dónde vivas, las reglas para alquilar un piso a turistas pueden ser muy distintas."
+        },
+        {
+          "headline": "Más de 120 Niños Jesús que solo se pueden ver en Navidad",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el convento",
+              "en": "convent",
+              "note": "Common. *Las Descalzas* = barefoot nuns (an order), and also a well-known spot in central Madrid."
+            },
+            {
+              "es": "la talla",
+              "en": "carved figure; also size (clothes)",
+              "note": "Very common in the clothes sense: *¿qué talla usas?* Here it means a carved statue."
+            },
+            {
+              "es": "el marfil",
+              "en": "ivory",
+              "note": "Fairly rare in daily life. *Torre de marfil* = ivory tower."
+            },
+            {
+              "es": "la vitrina",
+              "en": "display cabinet",
+              "note": "Common: *en la vitrina de la tienda*. Shop window = *escaparate*."
+            }
+          ],
+          "text": "En pleno centro de Madrid, el monasterio de las Descalzas Reales guarda una colección muy especial: más de 120 figuras del Niño Jesús, hechas de madera, marfil, cera y barro. Se exponen en una sala llena de vitrinas que solo se abre al público durante la semana de Navidad. Si te apetece un plan tranquilo después de la comida de Navidad, puede ser una buena excusa para dar un paseo cerca de Sol."
+        },
+        {
+          "headline": "Ciclistas y nadadores valientes: las tradiciones deportivas del día de Navidad",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre/",
+          "vocab": [
+            {
+              "es": "el chapuzón",
+              "en": "a dip, a quick swim",
+              "note": "Very common: *darse un chapuzón*. Kontxapuzón is a play on *Kontxa* (La Concha) + *chapuzón*."
+            },
+            {
+              "es": "benéfico/a",
+              "en": "charity (adj.)",
+              "note": "Common: *una carrera benéfica*, *un concierto benéfico*."
+            },
+            {
+              "es": "helarse / estar helado",
+              "en": "to freeze / to be freezing",
+              "note": "Very common: *el agua está helada*, *me estoy helando*."
+            },
+            {
+              "es": "hacer falta valor",
+              "en": "to take guts",
+              "note": "Common: *hace falta valor para meterse en el agua*. Colloquial: *hay que tener narices*."
+            }
+          ],
+          "text": "El día de Navidad no todo es comer turrón en el sofá. En Segovia se celebra la 91.ª edición de la Carrera del Pavo, una prueba ciclista con muchísima tradición. Y en el agua, los más valientes se dan un chapuzón benéfico: en San Sebastián, el Kontxapuzón en la playa de La Concha recauda dinero para Agipad, una asociación que trabaja en la prevención de adicciones, y en Ibiza se celebra la 15.ª Copa de Nadal de natación en Sant Antoni de Portmany. Con el agua del Cantábrico en diciembre, hace falta valor."
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "stories": [
         {
