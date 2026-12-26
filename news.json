@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "headline": "España cierra 2026 sin resolver el problema de la vivienda",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la vivienda",
+              "en": "housing; a dwelling",
+              "note": "Very common in news and politics. Everyday for your own place: *el piso*, *la casa*."
+            },
+            {
+              "es": "la oferta / la demanda",
+              "en": "supply / demand",
+              "note": "Economic terms, but used a lot. *Hay poca oferta de alquiler* = there aren't many flats to rent."
+            },
+            {
+              "es": "encarecerse",
+              "en": "to get more expensive",
+              "note": "Newsy. Everyday: *subir*, *ponerse por las nubes*."
+            },
+            {
+              "es": "ir a la zaga / no dar abasto",
+              "en": "to lag behind / to be unable to keep up",
+              "note": "*No dar abasto* is very common and useful: *no doy abasto con tanto trabajo*."
+            }
+          ],
+          "text": "El año termina igual que empezó en cuanto a la vivienda: sin solución a la vista. Comprar un piso sigue encareciéndose, cada vez hay menos oferta de alquiler y la construcción de casas nuevas va demasiado lenta para todos los hogares que se forman. Dicho de otra forma, se construye mucho menos de lo que hace falta, y el mercado no da abasto. Será uno de los grandes temas que tendrá encima de la mesa el nuevo Gobierno de PP y Vox."
+        },
+        {
+          "headline": "Nochevieja a lo grande: un 13 % más de reservas en los restaurantes",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la reserva",
+              "en": "booking, reservation",
+              "note": "Very common: *tengo reserva a las nueve*, *hacer una reserva*."
+            },
+            {
+              "es": "el comensal",
+              "en": "diner (at a restaurant)",
+              "note": "Formal/hospitality jargon. Everyday: *gente*, *personas* (*mesa para cuatro*)."
+            },
+            {
+              "es": "la entrada anticipada",
+              "en": "advance ticket",
+              "note": "Common. Everyday: *comprar la entrada antes*. *Agotadas* = sold out."
+            },
+            {
+              "es": "tirar la casa por la ventana",
+              "en": "to splash out, spare no expense",
+              "note": "Very common idiom: *para Nochevieja tiramos la casa por la ventana*."
+            }
+          ],
+          "text": "Parece que este año mucha gente va a tirar la casa por la ventana en Nochevieja. Las reservas en restaurantes para la última noche del año y para el día de Año Nuevo han subido un 13 %, y se esperan un 15 % más de comensales. Las discotecas también están contentas: ya han vendido dos de cada tres entradas anticipadas. Si todavía no tienes plan, mejor espabilar, porque los sitios más populares se llenan rápido. Eso sí, en muchas casas la tradición sigue siendo cenar en familia, tomar las uvas delante de la tele y salir después."
+        },
+        {
+          "headline": "Un año del naufragio en Komodo que mató a cuatro miembros de una familia valenciana",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el naufragio",
+              "en": "shipwreck",
+              "note": "Newsy/literary. Everyday: *se hundió el barco*. *Náufrago* = castaway."
+            },
+            {
+              "es": "hundirse",
+              "en": "to sink",
+              "note": "Very common, also figurative: *se hundió cuando se enteró* (he fell apart)."
+            },
+            {
+              "es": "embarcación de recreo",
+              "en": "pleasure boat",
+              "note": "Formal/technical. Everyday: *un barco*, *una lancha*, *un velero*."
+            },
+            {
+              "es": "se cumple un año",
+              "en": "it's been a year (anniversary)",
+              "note": "Very common: *hoy se cumplen diez años de…*."
+            }
+          ],
+          "text": "Se cumple un año de una tragedia muy triste: el naufragio de una embarcación de recreo en el Parque Nacional de Komodo, en Indonesia. En el barco viajaba una familia valenciana de seis personas, y cuatro de ellas murieron: el padre y tres de los hijos. EFE recuerda lo que pasó en un aniversario muy duro para sus familiares y amigos. Fue una de esas noticias que, por cercanas, se quedan grabadas, porque cualquiera puede imaginarse de vacaciones en un sitio así."
+        },
+        {
+          "headline": "La jota vuelve a estar de moda tras el reconocimiento de la UNESCO",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la jota",
+              "en": "jota (traditional dance/song from Aragón and other regions)",
+              "note": "Cultural vocab. Most associated with Aragón, but there are jotas from many regions."
+            },
+            {
+              "es": "el patrimonio inmaterial",
+              "en": "intangible heritage",
+              "note": "Formal/official. Everyday: *una tradición*."
+            },
+            {
+              "es": "el folclore",
+              "en": "folklore, folk traditions",
+              "note": "Common. Also spelled *folklore*. Adjective *folclórico* (sometimes = tacky, colloquially)."
+            },
+            {
+              "es": "tirar (a alguien)",
+              "en": "to appeal to, draw someone",
+              "note": "Very colloquial: *me tira mucho la música tradicional*, *la tierra tira*."
+            }
+          ],
+          "text": "Desde que la UNESCO reconoció la jota como patrimonio inmaterial, ha vuelto a crecer el interés por los bailes y las canciones tradicionales. Lo cuenta, por ejemplo, el grupo de danzas Estampas Burgalesas, de Burgos, que nota cada vez más entusiasmo. Y no es lo único: en Zamora, la figura enmascarada del Zangarrón de Sanzoles abre la temporada de mascaradas de invierno. Parece que, en tiempos de pantallas y redes sociales, a mucha gente le sigue tirando lo de toda la vida."
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "stories": [
         {
