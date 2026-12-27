@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22a",
- "updated": "2026-12-22",
+ "version": "2026-12-27a",
+ "updated": "2026-12-27",
  "decks": [
   {
    "id": "fight-club",
@@ -13457,6 +13457,116 @@
     [
      "No se fue de vacaciones, sino que se quedó trabajando todo agosto.",
      "He didn't go on holiday, he stayed and worked all of August."
+    ]
+   ]
+  },
+  {
+   "n": 245,
+   "id": "m245-atascarse",
+   "front": "atascarse",
+   "back": "to get stuck (a button, a car in the mud, a drawer); to get stuck on a problem; to get clogged (a pipe, a sink)",
+   "example": "El coche se quedó atascado en el barro y tuvimos que empujarlo entre los tres.",
+   "exampleEn": "The car got stuck in the mud and the three of us had to push it out.",
+   "practice": "Llevo media hora atascado con este ejercicio y no hay manera.",
+   "practiceEn": "I've been stuck on this exercise for half an hour and I just can't do it.",
+   "notes": "**Very common, everyday, neutral in Spain.** This IS the normal word for 'get stuck', no better one to swap in. **Three ways to use it:** *atascarse* (*me he atascado en la pregunta 3*), *estar atascado* (*estoy atascado con este problema*), and *quedarse atascado*, the one you hear most for objects (*el botón se ha quedado atascado*, *el cajón se queda atascado*). **Pipes and sinks:** *el fregadero está atascado* (the sink is clogged), *se ha atascado el váter*; the fix is *desatascar* (*un desatascador* = a plunger). **Related forms:** *el atasco* (traffic jam: *estoy en un atasco*, *he pillado un atasco*), *atascado/a* (stuck, clogged). **Colloquial swap for objects and devices:** *quedarse pillado* (#246: *el botón se ha quedado pillado*, *se me ha quedado pillado el móvil*). **Other kinds of stuck:** trapped somewhere = *quedarse encerrado/atrapado* (*nos quedamos encerrados en el ascensor*); caught on something = *engancharse* (#178: *se me enganchó la manga*); stuck to something = *pegado* (*un chicle pegado al zapato*); song in your head = *se me ha pegado la canción*; stuck doing a chore = *me ha tocado fregar*; tongue-tied = *trabarse*. **Also seen:** *atrancarse* (doors, pipes) and *estancarse* (a project or career that stalls; a bit formal, common in the news). **Grammar:** regular -ar, but c to qu before e: *que se atasque*, *me atasqué*.",
+   "exAlts": [
+    [
+     "Se me ha atascado la cremallera de la chaqueta y no me la puedo quitar.",
+     "My jacket zipper is stuck and I can't take it off."
+    ],
+    [
+     "El fregadero está atascado otra vez, hay que llamar al fontanero.",
+     "The sink is clogged again, we need to call the plumber."
+    ],
+    [
+     "Me atasqué en la última pregunta del examen y la dejé en blanco.",
+     "I got stuck on the last question of the exam and left it blank."
+    ],
+    [
+     "La puerta del balcón se queda atascada cada vez que llueve.",
+     "The balcony door gets stuck every time it rains."
+    ],
+    [
+     "Con la nieve, se quedaron atascados varios camiones en el puerto.",
+     "Because of the snow, several trucks got stuck on the mountain pass."
+    ]
+   ],
+   "prAlts": [
+    [
+     "El cajón de la cocina se ha quedado atascado y no puedo sacar los cubiertos.",
+     "The kitchen drawer is stuck and I can't get the cutlery out."
+    ],
+    [
+     "Cuando me atasco con algo del trabajo, salgo a dar una vuelta con Duqui.",
+     "When I get stuck on something at work, I go out for a walk with Duqui."
+    ],
+    [
+     "Se ha atascado el papel en la impresora y no sale nada.",
+     "Paper's jammed in the printer and nothing's coming out."
+    ],
+    [
+     "Nos quedamos atascados en la arena con la furgo y nos tuvo que sacar un tractor.",
+     "We got stuck in the sand with the van and a tractor had to pull us out."
+    ],
+    [
+     "Llevo una semana atascado con el capítulo doce del libro.",
+     "I've been stuck on chapter twelve of the book for a week."
+    ]
+   ]
+  },
+  {
+   "n": 246,
+   "id": "m246-quedarse-pillado",
+   "front": "quedarse pillado",
+   "back": "(colloquial) to get stuck, to jam (a button, a key); to freeze (a phone, a computer); to go blank, to be left stunned",
+   "example": "Se me ha quedado pillado el móvil y no responde a nada.",
+   "exampleEn": "My phone has frozen and it won't respond to anything.",
+   "practice": "La tecla del espacio se queda pillada y tengo que darle dos veces.",
+   "practiceEn": "The space bar keeps sticking and I have to hit it twice.",
+   "notes": "**Very common, colloquial, everyday in Spain.** Fine with anyone, not rude. The neutral word is *atascarse* (#245); *pillado* sounds more relaxed and is the go-to for buttons and devices. **Devices:** *se me ha quedado pillado el ordenador* (also *se ha colgado el ordenador*, the standard way to say a computer froze; *se ha bloqueado* works too). Note the *se me* pattern: it happened to me (*se me ha quedado pillado*). **People:** *me quedé pillado* = I went blank or froze up, couldn't react (*me preguntó y me quedé pillado*); also *me quedé en blanco*. **Related, different meaning:** *estar pillado por alguien* = to have a crush on someone (*está muy pillado por ella*); *estar pillado* = busy, booked (*el viernes estoy pillado*); *pillar* = to catch, get (*pillar un atasco*, *¿lo pillas?* = get it?). **Swap if you need it:** for traffic you say *estoy en un atasco*, not *pillado*. **Gender:** agrees with the thing: *la puerta se ha quedado pillada*.",
+   "exAlts": [
+    [
+     "El botón del ascensor se ha quedado pillado y no para de pitar.",
+     "The elevator button is stuck and it won't stop beeping."
+    ],
+    [
+     "Cada vez que abro esa aplicación, se queda pillada.",
+     "Every time I open that app, it freezes."
+    ],
+    [
+     "Me preguntó por qué estaba tan serio y me quedé pillado sin saber qué decir.",
+     "She asked me why I was so serious and I froze, not knowing what to say."
+    ],
+    [
+     "La ventanilla del coche se ha quedado pillada a medio subir.",
+     "The car window got stuck halfway up."
+    ],
+    [
+     "Se me quedó pillado el portátil justo en mitad de la videollamada.",
+     "My laptop froze right in the middle of the video call."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Se me ha quedado pillada la tele y no puedo cambiar de canal.",
+     "The TV has frozen on me and I can't change the channel."
+    ],
+    [
+     "El grifo de la ducha se queda pillado y cuesta un montón cerrarlo.",
+     "The shower faucet sticks and it's really hard to turn off."
+    ],
+    [
+     "Cuando vi el precio, me quedé pillado un segundo.",
+     "When I saw the price, I was stunned for a second."
+    ],
+    [
+     "Si el ratón se queda pillado, reinicia el ordenador y ya está.",
+     "If the mouse freezes, restart the computer and that's it."
+    ],
+    [
+     "El pestillo del baño se quedó pillado y Cristina no podía salir.",
+     "The bathroom latch got stuck and Cristina couldn't get out."
     ]
    ]
   }
