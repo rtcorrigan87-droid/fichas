@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27a",
+ "version": "2026-12-27b",
  "updated": "2026-12-27",
  "decks": [
   {
@@ -13567,6 +13567,281 @@
     [
      "El pestillo del baño se quedó pillado y Cristina no podía salir.",
      "The bathroom latch got stuck and Cristina couldn't get out."
+    ]
+   ]
+  },
+  {
+   "n": 247,
+   "id": "m247-salir",
+   "front": "salir (con alguien, en la foto, el sol)",
+   "back": "to date (someone); to appear (in a photo, on TV, in the news); to come out (a movie, a book, the sun)",
+   "example": "Lleva tres meses saliendo con una chica de Sevilla y está encantado.",
+   "exampleEn": "He's been dating a girl from Seville for three months and he's thrilled.",
+   "practice": "Mi sobrino salió ayer en las noticias de la tele y no se lo cree nadie.",
+   "practiceEn": "My nephew was on the TV news yesterday and nobody can believe it.",
+   "notes": "**Very common, everyday, neutral in Spain.** One of the most useful verbs there is. **Irregular:** *salgo* (yo, present), *saldré / saldría* (future and conditional), *sal* (tú command: *¡sal de ahí!*), *que salga* (subjunctive). Preterite is regular: *salí, salió*. **To date:** *salir con alguien* (*¿estáis saliendo?* = are you two together?; *salimos juntos desde hace un año*). Careful: *salgo con mis amigos* usually just means I'm going out with friends, so context decides. Getting together: *empezar a salir*; breaking up: *cortar* or *dejarlo* (*lo hemos dejado*). **To appear:** *salir en la foto, en la tele, en las noticias, en una película* (*sales muy bien en esta foto* = you look great in this photo; *salgo fatal* = I look awful). **To come out:** *la película sale en marzo*, *ha salido el nuevo iPhone*, *ha salido el sol* (opposite: *ponerse el sol*). Also *salir el tema* (the topic came up) and *salir una oferta de trabajo*. **Related forms:** *la salida* (exit; way out; departure; *salida de emergencia*), *saliente* (outgoing: *el presidente saliente*). **Other uses already on your list:** *salir mal* (#202), *salirse* (#248), *no me sale* (#249), *salir a alguien* (#250), *salirse con la suya* (#251). **Also:** *salir caro/barato* (to work out expensive/cheap: *sale a 20 euros por persona*), *salir ganando* (to come out ahead), *salir pitando* (to rush off, colloquial), *salir de fiesta* (go out partying).",
+   "exAlts": [
+    [
+     "¿Sabías que Marta y Luis están saliendo? Yo no tenía ni idea.",
+     "Did you know Marta and Luis are seeing each other? I had no idea."
+    ],
+    [
+     "El nuevo libro de ese autor sale la semana que viene.",
+     "That author's new book comes out next week."
+    ],
+    [
+     "En todas las fotos de la boda salgo con los ojos cerrados.",
+     "I have my eyes closed in every single wedding photo."
+    ],
+    [
+     "Después de tres días de lluvia, por fin ha salido el sol.",
+     "After three days of rain, the sun has finally come out."
+    ],
+    [
+     "Salí con él un par de meses, pero no funcionó.",
+     "I dated him for a couple of months, but it didn't work out."
+    ]
+   ],
+   "prAlts": [
+    [
+     "La segunda temporada de la serie sale en otoño.",
+     "The second season of the show comes out in the fall."
+    ],
+    [
+     "Mi pueblo salió en un documental y ahora está lleno de turistas.",
+     "My village was in a documentary and now it's full of tourists."
+    ],
+    [
+     "Cristina dice que en esta foto salgo guapísimo.",
+     "Cristina says I look really handsome in this photo."
+    ],
+    [
+     "Empezaron a salir en la universidad y ya llevan diez años juntos.",
+     "They started going out in college and they've been together ten years now."
+    ],
+    [
+     "En verano, aquí sale el sol antes de las siete.",
+     "In summer, the sun comes up here before seven."
+    ]
+   ]
+  },
+  {
+   "n": 248,
+   "id": "m248-salirse",
+   "front": "salirse (el agua, de la carretera)",
+   "back": "to leak, overflow, boil over; to go off (the road), come off (the track); to go outside (the lines)",
+   "example": "Se ha salido la leche del cazo y ha dejado la cocina hecha un asco.",
+   "exampleEn": "The milk boiled over and left the stove a total mess.",
+   "practice": "El coche se salió de la carretera por culpa del hielo.",
+   "practiceEn": "The car went off the road because of the ice.",
+   "notes": "**Very common, everyday, neutral in Spain.** The normal way to say liquids leak or overflow. **Liquids:** *se sale el agua* (water's leaking/overflowing), *la bañera se está saliendo* (the bath is overflowing), *el boli se sale* (the pen leaks). For a slow drip in a pipe or roof you'd say *gotear* or *hay una fuga* (#176). Note the *se me* pattern when it happens to you: *se me ha salido el café*. **Going off something:** *salirse de la carretera*, *salirse de la vía* (a train coming off the track), *salirse de la raya / de las líneas* (go outside the lines, coloring or parking), *salirse del tema* (go off topic). **Things popping out:** *se me ha salido la cadena de la bici*, *se le salió el hombro* (he dislocated his shoulder). **Figurative:** *salirse de lo normal* (to be out of the ordinary), *salirse de madre* (to get out of hand, colloquial: *la fiesta se salió de madre*), *salirse* = to drop out of a group or deal (*me salí del grupo de WhatsApp*). **Fixed expression:** *salirse con la suya* (#251). **Colloquial praise:** *¡te has salido!* = you nailed it, you outdid yourself. **Related:** *desbordarse* (a river overflowing; news word), *derramar* (#209, to spill).",
+   "exAlts": [
+    [
+     "Cierra el grifo, que se va a salir el agua de la bañera.",
+     "Turn off the faucet, the bath is about to overflow."
+    ],
+    [
+     "Este boli se sale y me ha manchado la camisa.",
+     "This pen leaks and it's stained my shirt."
+    ],
+    [
+     "El tren se salió de la vía, pero por suerte no hubo heridos.",
+     "The train came off the track, but luckily nobody was hurt."
+    ],
+    [
+     "Se me ha salido la cadena de la bici en plena cuesta.",
+     "My bike chain came off right in the middle of a hill."
+    ],
+    [
+     "Has aparcado fatal, te has salido de la raya.",
+     "You've parked terribly, you're over the line."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Se está saliendo el agua de la lavadora por debajo.",
+     "Water's leaking out from under the washing machine."
+    ],
+    [
+     "Vigila la pasta, que se sale el agua si la dejas tapada.",
+     "Keep an eye on the pasta, the water boils over if you leave the lid on."
+    ],
+    [
+     "Vamos a centrarnos, que nos estamos saliendo del tema.",
+     "Let's focus, we're getting off topic."
+    ],
+    [
+     "La fiesta se salió de madre y acabó viniendo la policía.",
+     "The party got out of hand and the police ended up coming."
+    ],
+    [
+     "Qué paella, ¡te has salido!",
+     "What a paella, you really outdid yourself!"
+    ]
+   ]
+  },
+  {
+   "n": 249,
+   "id": "m249-no-me-sale",
+   "front": "no me sale (algo)",
+   "back": "(works like gustar) I can't get it to come out right; I can't think of it (a word, a name); I can't bring myself to",
+   "example": "Llevo toda la tarde intentándolo, pero no me sale la tortilla redonda.",
+   "exampleEn": "I've been trying all afternoon, but I can't get the omelet to come out round.",
+   "practice": "Lo tengo en la punta de la lengua, pero ahora mismo no me sale el nombre.",
+   "practiceEn": "It's on the tip of my tongue, but right now I can't think of the name.",
+   "notes": "**Very common, everyday, neutral in Spain.** You'll hear it constantly and it doesn't translate word for word. **Grammar:** works like *gustar*: the thing is the subject, the person is the pronoun. *No me sale la tortilla* (singular), *no me salen las cuentas* (plural: the numbers don't add up). Past: *no me salió*, *¿te ha salido?* (did you get it?). **Three meanings:** 1) can't get something right: *no me sale el ejercicio*, *no me sale este acorde*. 2) can't think of a word: *no me sale la palabra* (also *no me viene*; *lo tengo en la punta de la lengua*). 3) can't bring yourself to, don't feel it: *no me sale pedirle perdón*, *no me sale ser borde*. **Positive:** *me sale solo* / *me sale natural* = it comes naturally; *a la primera me salió* = I got it first time. **Money:** *no me salen las cuentas* = I can't make the numbers work. **Vulgar version:** *no me sale de los cojones* (or *de las narices*, milder) = I don't damn well feel like it; only with friends. **Related:** *salir bien / mal* (#202), *conseguir* (to manage, more neutral: *no consigo que me salga*).",
+   "exAlts": [
+    [
+     "He repasado las cuentas tres veces y no me salen.",
+     "I've gone over the numbers three times and they don't add up."
+    ],
+    [
+     "¿Cómo se dice en inglés? Es que no me sale la palabra.",
+     "How do you say it in English? I just can't think of the word."
+    ],
+    [
+     "Sé que debería pedirle perdón, pero no me sale.",
+     "I know I should apologize to him, but I can't bring myself to do it."
+    ],
+    [
+     "Hablar en público me cuesta, pero cocinar me sale solo.",
+     "Public speaking is hard for me, but cooking just comes naturally."
+    ],
+    [
+     "Por fin me ha salido el pan como el de la panadería.",
+     "I finally got my bread to come out like the bakery's."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Llevo una semana practicando este acorde y todavía no me sale.",
+     "I've been practicing this chord for a week and I still can't get it."
+    ],
+    [
+     "Quería ser borde con él, pero no me salió.",
+     "I wanted to be rude to him, but I just couldn't do it."
+    ],
+    [
+     "¿Te ha salido el ejercicio cinco? A mí no hay manera.",
+     "Did you get exercise five? I just can't do it."
+    ],
+    [
+     "Me sé la canción, pero ahora no me sale la letra.",
+     "I know the song, but right now I can't remember the lyrics."
+    ],
+    [
+     "El primer intento fue un desastre, pero el segundo me salió perfecto.",
+     "The first try was a disaster, but the second one came out perfect."
+    ]
+   ]
+  },
+  {
+   "n": 250,
+   "id": "m250-salir-a-alguien",
+   "front": "salir a alguien (a su madre)",
+   "back": "to take after someone (in looks or personality)",
+   "example": "El niño ha salido a su padre: igual de cabezota y con la misma sonrisa.",
+   "exampleEn": "The kid takes after his dad: just as stubborn and with the same smile.",
+   "practice": "En lo testaruda ha salido a su abuela, eso está clarísimo.",
+   "practiceEn": "She gets her stubbornness from her grandmother, that's crystal clear.",
+   "notes": "**Very common, everyday, neutral in Spain.** The go-to way to say 'take after'. **Grammar:** usually in the perfect or preterite: *ha salido a su madre*, *salió a su padre*. Ask *¿a quién ha salido?* (who does he take after?). Add the trait with *en*: *en eso ha salido a ti* (he gets that from you). **Looks only:** *parecerse a* (*se parece mucho a su madre*), *ser clavado/a a* (to be the spitting image of, colloquial: *es clavada a su padre*), *ser igualito/a a*. **Saying:** *de tal palo, tal astilla* (like father, like son; a chip off the old block). **Don't mix up with** *salirle algo a alguien* = to get something on your body: *me ha salido un grano* (I've got a zit), *le están saliendo los dientes* (he's teething), *me han salido canas* (I've got gray hairs). **Related:** *heredar* (to inherit: *ha heredado los ojos de su madre*), *tener los genes de*.",
+   "exAlts": [
+    [
+     "¿A quién ha salido la niña, a ti o a tu marido?",
+     "Who does the little girl take after, you or your husband?"
+    ],
+    [
+     "Mi hermano ha salido a mi madre: no para de hablar.",
+     "My brother takes after my mom: he never stops talking."
+    ],
+    [
+     "En lo despistado has salido a tu padre, como siempre dice tu madre.",
+     "You get your absent-mindedness from your dad, like your mom always says."
+    ],
+    [
+     "Físicamente ha salido a la familia de su madre, todos son altísimos.",
+     "Looks-wise he takes after his mom's side, they're all really tall."
+    ],
+    [
+     "Duqui ha salido a su madre, que también era muy cariñosa.",
+     "Duqui takes after his mom, who was really affectionate too."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Tiene un genio que no veas; ha salido a su abuelo.",
+     "He's got a crazy temper; he takes after his grandfather."
+    ],
+    [
+     "Por suerte, el bebé ha salido a la madre.",
+     "Luckily, the baby takes after the mom."
+    ],
+    [
+     "Yo he salido más a mi padre que a mi madre.",
+     "I take after my dad more than my mom."
+    ],
+    [
+     "En la cocina ha salido a su tía, que tenía un restaurante.",
+     "When it comes to cooking, she takes after her aunt, who had a restaurant."
+    ],
+    [
+     "No sé a quién habrá salido, porque en casa nadie es tan tímido.",
+     "I don't know who he takes after, because nobody at home is that shy."
+    ]
+   ]
+  },
+  {
+   "n": 251,
+   "id": "m251-salirse-con-la-suya",
+   "front": "salirse con la suya",
+   "back": "to get your own way, get what you want (often despite others)",
+   "example": "Siempre acaba saliéndose con la suya, aunque todos estemos en contra.",
+   "exampleEn": "She always ends up getting her own way, even when we're all against it.",
+   "practice": "Esta vez no te vas a salir con la tuya, que ya te conozco.",
+   "practiceEn": "This time you're not going to get your way, I know you too well.",
+   "notes": "**Very common, everyday, neutral in Spain.** Fixed expression; the *suya* changes with the person: *me salí con la mía*, *te sales con la tuya*, *se sale con la suya*, *nos salimos con la nuestra*, *os salís con la vuestra*, *se salen con la suya*. Always feminine *la* (it stands for *la voluntad*, your will). **Typical uses:** *no te vas a salir con la tuya* (you won't get away with it / get your way), *al final se salió con la suya* (in the end he got what he wanted), often about a stubborn kid or a pushy person. **Similar:** *hacer lo que le da la gana* (to do whatever he wants, colloquial), *conseguir lo que quiere*, *salirse de rositas* (to get off scot-free, colloquial; about avoiding punishment, not getting your way). **Opposite:** *dar el brazo a torcer* (to give in: *no da su brazo a torcer*), *ceder*, *rendirse*. **Grammar:** *salir* is irregular (*me salgo con la mía*, *se saldrá con la suya*); with *ir a* the pronoun can go before or after: *no te vas a salir* / *no vas a salirte*.",
+   "exAlts": [
+    [
+     "Mi hija llora hasta que se sale con la suya.",
+     "My daughter cries until she gets her own way."
+    ],
+    [
+     "Discutimos una hora, pero al final me salí con la mía.",
+     "We argued for an hour, but in the end I got my way."
+    ],
+    [
+     "No pienso ceder; no quiero que se salga con la suya otra vez.",
+     "I'm not going to give in; I don't want him getting his way again."
+    ],
+    [
+     "Los vecinos se salieron con la suya y cerraron el bar de abajo.",
+     "The neighbors got their way and got the bar downstairs shut down."
+    ],
+    [
+     "Es tan pesado que siempre se sale con la suya.",
+     "He's so persistent that he always gets what he wants."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina quería ir a la playa y, como siempre, se salió con la suya.",
+     "Cristina wanted to go to the beach and, as always, she got her way."
+    ],
+    [
+     "Si le das todo lo que pide, se acostumbra a salirse con la suya.",
+     "If you give him everything he asks for, he gets used to always getting his way."
+    ],
+    [
+     "Al final nos salimos con la nuestra y elegimos el restaurante.",
+     "In the end we got our way and picked the restaurant."
+    ],
+    [
+     "Lo intentó todo para salirse con la suya, pero el jefe no cedió.",
+     "He tried everything to get what he wanted, but the boss didn't budge."
+    ],
+    [
+     "Duqui se ha salido con la suya y duerme en el sofá.",
+     "Duqui got his way and sleeps on the couch."
     ]
    ]
   }
