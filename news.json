@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "stories": [
+        {
+          "headline": "El Rey empieza la ronda de consultas para la investidura",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la ronda de consultas",
+              "en": "round of consultations",
+              "note": "Political jargon. The King meets each party before proposing a candidate. *Ronda* is everyday too: *esta ronda la pago yo* (this round's on me)."
+            },
+            {
+              "es": "proponer (a un candidato)",
+              "en": "to nominate, put forward",
+              "note": "Common. Everyday: *proponer un plan*."
+            },
+            {
+              "es": "la investidura",
+              "en": "confirmation vote for a new prime minister",
+              "note": "Newsy, but it's the only word for it. *El debate de investidura*."
+            },
+            {
+              "es": "recibir en audiencia",
+              "en": "to receive (officially)",
+              "note": "Formal/royal. Everyday: *reunirse con*."
+            }
+          ],
+          "text": "La semana que viene Felipe VI empieza la ronda de consultas con los partidos que tienen representación en el Congreso. Es el paso previo para que el Rey proponga a un candidato a la investidura. El lunes recibirá en el palacio de la Zarzuela a UPN, Coalición Canaria, PNV, Compromís y Frente Amplio, y después irán pasando el resto. Como PP y Vox suman mayoría, se da por hecho que el candidato será Alberto Núñez Feijóo. Mientras tanto, los dos partidos ya están reorganizando los grupos parlamentarios y preparan una reforma del reglamento del Congreso."
+        },
+        {
+          "headline": "2026, el año en que acabó la era Sánchez",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la era",
+              "en": "era, period",
+              "note": "Newsy/journalistic: *la era Sánchez*. Everyday: *la época de*."
+            },
+            {
+              "es": "la corrupción",
+              "en": "corruption",
+              "note": "Unfortunately very common in Spanish news. *Un caso de corrupción*, *corrupto*."
+            },
+            {
+              "es": "la crisis migratoria",
+              "en": "migration crisis",
+              "note": "Newsy. Everyday: *lo de la inmigración*, *lo de Ceuta*."
+            },
+            {
+              "es": "para colmo",
+              "en": "to top it all off",
+              "note": "Very common and useful: *y para colmo, se puso a llover*."
+            }
+          ],
+          "text": "EFE hace repaso de un 2026 que muchos recordarán como el año en que terminó la era de Pedro Sánchez, después de unas elecciones que dieron la victoria al PP. Pero el año dio para mucho más: varios casos de corrupción, dos accidentes de tren muy graves en Adamuz y Urda, una crisis migratoria en Ceuta y, para colmo, un problema de la vivienda que sigue sin solución. Un año intenso, de esos que cuesta resumir en pocas líneas, y que deja muchos frentes abiertos para el Gobierno que llega."
+        },
+        {
+          "headline": "Los turistas extranjeros quieren pasar la Nochevieja en España",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el alojamiento",
+              "en": "accommodation, lodging",
+              "note": "Common in travel. Everyday: *dónde dormir*, *el hotel*, *el piso*."
+            },
+            {
+              "es": "dispararse",
+              "en": "to shoot up, skyrocket",
+              "note": "Very common: *los precios se han disparado*. Also literal *disparar* = to shoot."
+            },
+            {
+              "es": "la búsqueda",
+              "en": "search",
+              "note": "Common: *búsquedas en internet*. Verb *buscar*."
+            },
+            {
+              "es": "echar las campanadas",
+              "en": "to do the New Year's countdown on TV",
+              "note": "Colloquial. *Las campanadas* = the midnight chimes from Sol, with the 12 grapes."
+            }
+          ],
+          "text": "Cada vez más viajeros extranjeros buscan alojamiento en España para la Nochevieja. Las búsquedas han subido, y entre los que más se han disparado están los turistas italianos, con un aumento del 41 %. Si este año piensas salir a cenar o tomar algo esa noche en una ciudad turística, ten en cuenta que puede haber más gente de lo normal, así que mejor reservar con tiempo."
+        },
+        {
+          "headline": "Una IA valenciana para ver mejor el cerebro en las resonancias",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la resonancia (magnética)",
+              "en": "MRI scan",
+              "note": "Very common: *me tienen que hacer una resonancia*. Also *un TAC* (CT scan)."
+            },
+            {
+              "es": "la nitidez",
+              "en": "sharpness, clarity (of an image)",
+              "note": "Fairly formal. Everyday: *que se vea mejor*, *más claro*."
+            },
+            {
+              "es": "la herramienta",
+              "en": "tool",
+              "note": "Very common, literal and figurative: *una herramienta muy útil*."
+            },
+            {
+              "es": "la esclerosis múltiple",
+              "en": "multiple sclerosis",
+              "note": "Medical term, same as English."
+            }
+          ],
+          "text": "Investigadores de la Universitat Politècnica de València han desarrollado una herramienta de inteligencia artificial que mejora la nitidez de las resonancias magnéticas del cerebro hechas en hospitales. La idea es que, con imágenes más claras, sea más fácil estudiar enfermedades como el alzhéimer o la esclerosis múltiple. Es un buen ejemplo de cómo la IA, más allá de los chatbots, puede ser útil en medicina. Y no es el único proyecto de este tipo: en La Rioja, varios centros de investigación trabajan con IA para reciclar mejor los residuos textiles, es decir, la ropa que tiramos."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "stories": [
         {
