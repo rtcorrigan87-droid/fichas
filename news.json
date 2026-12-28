@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "headline": "Hoy es el Día de los Santos Inocentes: cuidado con las inocentadas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la inocentada",
+              "en": "a prank (Spain's April Fools', on 28 December)",
+              "note": "Very common today. *Gastar una inocentada* = to play a prank; *¡inocente!* = gotcha!"
+            },
+            {
+              "es": "gastar una broma",
+              "en": "to play a joke/prank",
+              "note": "Very common and useful. Note the verb: *gastar*, not *hacer*."
+            },
+            {
+              "es": "picar",
+              "en": "to fall for it, take the bait",
+              "note": "Very colloquial: *¡has picado!* Also *picar* = to sting, itch or nibble."
+            },
+            {
+              "es": "la danza / el baile",
+              "en": "dance",
+              "note": "*Danza* is more formal/traditional; everyday is *baile*. *Bailar* = to dance."
+            }
+          ],
+          "text": "Hoy, 28 de diciembre, es el Día de los Santos Inocentes, el equivalente español del April Fools' Day. Así que ojo con lo que lees y lo que te cuentan: es el día de gastar inocentadas, y hasta algunos medios cuelan alguna noticia falsa para ver quién pica. Pero en algunos pueblos la fecha tiene tradiciones mucho más antiguas. En Fuente Carreteros, en Córdoba, se celebran la Danza de los Locos y el Baile del Oso, unos bailes únicos ligados a los colonos europeos que se instalaron en Andalucía hace siglos. Si hoy alguien te cuenta algo increíble, desconfía un poco."
+        },
+        {
+          "headline": "2026 en la cultura y el deporte: España campeona del Mundial y el año de *La bola negra*",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "proclamarse campeón",
+              "en": "to be crowned champion",
+              "note": "Sports journalism. Everyday: *ganar el Mundial*."
+            },
+            {
+              "es": "el éxito",
+              "en": "success (NOT exit)",
+              "note": "Classic false friend. Exit = *la salida*. *Tener éxito* = to be successful."
+            },
+            {
+              "es": "arrasar",
+              "en": "to sweep, be a huge hit (also: to destroy)",
+              "note": "Very common and colloquial: *la peli arrasó en los premios*, *arrasaron en taquilla*."
+            },
+            {
+              "es": "la taquilla",
+              "en": "box office; ticket window",
+              "note": "Common: *éxito de taquilla* = box-office hit."
+            }
+          ],
+          "text": "EFE hace balance de un 2026 lleno de momentos importantes más allá de la política. En el deporte, el gran recuerdo del año es que la selección española de fútbol se proclamó campeona del Mundial. En el cine, ha sido el año de Los Javis y de *La bola negra*, que ha tenido muchísimo éxito y llega a la temporada de premios con un montón de nominaciones a los Goya. Y en política, el gran cambio: Pedro Sánchez deja paso a Alberto Núñez Feijóo. Para muchos, un año que será difícil de olvidar."
+        },
+        {
+          "headline": "Una ola de aire polar para despedir el año",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la masa de aire polar",
+              "en": "polar air mass",
+              "note": "Weather-forecast vocab. Everyday: *va a hacer un frío que pela*."
+            },
+            {
+              "es": "la helada",
+              "en": "frost",
+              "note": "Common in forecasts and in the countryside: *esta noche va a caer una helada*."
+            },
+            {
+              "es": "abrigarse",
+              "en": "to wrap up warm",
+              "note": "Very common and useful: *abrígate, que hace frío*. *El abrigo* = coat."
+            },
+            {
+              "es": "hacer un frío que pela",
+              "en": "to be freezing cold",
+              "note": "Very colloquial and very Spanish. Also *hace un frío de narices*."
+            }
+          ],
+          "text": "La última semana de diciembre empieza bastante tranquila, aunque con lluvia y nieve en el norte. Lo fuerte llega justo para Nochevieja: se espera la entrada de una masa de aire polar que traerá lluvia, viento, nieve y heladas a buena parte del interior de la península. Así que, si vas a salir a celebrar el Año Nuevo, toca abrigarse bien, porque puede hacer un frío que pela. Quien tenga pensado tomar las uvas en la calle, en la Puerta del Sol o en la plaza de su pueblo, mejor que vaya preparado."
+        },
+        {
+          "headline": "España se adelanta a Europa contra los ciberataques del futuro",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "adelantarse a",
+              "en": "to get ahead of, beat someone to it",
+              "note": "Very common: *se me adelantó y pagó él*."
+            },
+            {
+              "es": "el cifrado",
+              "en": "encryption",
+              "note": "Technical. Verb *cifrar*. Everyday: *que esté protegido*."
+            },
+            {
+              "es": "el ordenador cuántico",
+              "en": "quantum computer",
+              "note": "Technical. Remember *ordenador* (Spain) vs *computadora* (Latin America)."
+            },
+            {
+              "es": "el dominio",
+              "en": "(internet) domain",
+              "note": "Technical. Also *dominar* = to master: *domina el inglés*."
+            }
+          ],
+          "text": "Según EFE, España se está moviendo más rápido que sus socios europeos para protegerse de los ciberataques del futuro. Miles de dominios de internet ya están adoptando un tipo de cifrado pensado para resistir a los ordenadores cuánticos, que algún día podrían romper los sistemas de seguridad actuales. La idea es protegerse de una amenaza muy concreta: que alguien robe hoy datos cifrados y los guarde para descifrarlos dentro de unos años, cuando tenga la tecnología necesaria. Viene muy a cuento después de la ola de ciberataques de este mes."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "stories": [
         {
