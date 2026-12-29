@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "stories": [
+        {
+          "headline": "Último día de consultas: el Rey recibe a Abascal, Armengol y Feijóo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la gestora",
+              "en": "caretaker committee (running a party)",
+              "note": "Political jargon: *la gestora del PSOE*. Comes up when a party leader steps down."
+            },
+            {
+              "es": "cerrar (una ronda)",
+              "en": "to wrap up, finish",
+              "note": "Very common: *cerrar un trato*, *cerrar la semana*."
+            },
+            {
+              "es": "a continuación",
+              "en": "next, right after",
+              "note": "A bit formal. Everyday: *luego*, *después*."
+            },
+            {
+              "es": "el encargo",
+              "en": "assignment, commission; an order",
+              "note": "Common: *hacer un encargo* (place an order). Here the King's task to form a government."
+            }
+          ],
+          "text": "Hoy el Rey cierra su ronda de consultas en el palacio de la Zarzuela con los tres partidos más grandes: a las diez recibe a Santiago Abascal (Vox), a las once a Francina Armengol, que dirige la gestora del PSOE, y a las doce a Alberto Núñez Feijóo (PP). A continuación, Felipe VI tiene que proponer un candidato a la presidencia del Gobierno. Con la mayoría que suman PP y Vox, todo apunta a que el encargo será para Feijóo, que tendrá que someterse después a la votación de investidura en el Congreso."
+        },
+        {
+          "headline": "Veinte años del atentado de ETA en la T-4 de Barajas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el atentado",
+              "en": "(terrorist) attack",
+              "note": "Newsy but the normal word. Not *el ataque* for terrorism. *Atentar contra* = to attack."
+            },
+            {
+              "es": "la banda (terrorista)",
+              "en": "(terrorist) group",
+              "note": "In Spain *la banda* in the news often means ETA. Also *banda* = music band, gang."
+            },
+            {
+              "es": "cumplirse (un aniversario)",
+              "en": "to mark (an anniversary)",
+              "note": "Very common: *se cumplen 20 años de…*."
+            },
+            {
+              "es": "cobrarse (vidas)",
+              "en": "to claim (lives)",
+              "note": "Newsy: *el atentado se cobró dos vidas*. Everyday: *murieron dos personas*."
+            }
+          ],
+          "text": "Hoy se cumplen veinte años del atentado de ETA en la terminal T-4 del aeropuerto de Barajas, en Madrid. La bomba se cobró la vida de dos ciudadanos ecuatorianos. Fue la última acción de la banda en Madrid, una ciudad donde ETA llegó a matar a 122 personas en total."
+        },
+        {
+          "headline": "El tren tiene que recuperar la confianza tras Adamuz y Urda",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "recuperar la confianza",
+              "en": "to regain trust",
+              "note": "Common in news and life: *me costó recuperar su confianza*."
+            },
+            {
+              "es": "el reto",
+              "en": "challenge",
+              "note": "Very common. Also *el desafío* (a bit more formal)."
+            },
+            {
+              "es": "el ferrocarril",
+              "en": "railway",
+              "note": "Formal/newsy. Everyday: *el tren*."
+            },
+            {
+              "es": "no las tener todas consigo",
+              "en": "to have one's doubts, feel uneasy",
+              "note": "Colloquial and useful: *no las tengo todas conmigo* = I'm not too sure about this."
+            }
+          ],
+          "text": "Después de los accidentes de Adamuz (Córdoba) y Urda (Toledo), ocurridos con nueve meses de diferencia en la línea Madrid-Andalucía, el gran reto del tren en España es recuperar la confianza de los viajeros. El AVE entre Madrid y Andalucía volvió a funcionar hace pocas semanas, pero después de dos tragedias así, es normal que algunos viajeros no las tengan todas consigo."
+        },
+        {
+          "headline": "Barcelona, capital de los grandes conciertos de 2027",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "concentrar",
+              "en": "to concentrate, gather (in one place)",
+              "note": "Common: *Barcelona concentra los conciertos*."
+            },
+            {
+              "es": "en exclusiva",
+              "en": "exclusively",
+              "note": "Common: *solo en Barcelona*, *en exclusiva para España*."
+            },
+            {
+              "es": "la gira",
+              "en": "tour",
+              "note": "Very common: *estar de gira*, *la gira europea*."
+            },
+            {
+              "es": "hacerse con (unas entradas)",
+              "en": "to get hold of (tickets)",
+              "note": "Very common and colloquial: *me hice con dos entradas*. Also *pillar entradas*."
+            }
+          ],
+          "text": "Si te gustan los conciertos, 2027 va a ser un buen año, sobre todo si vives cerca de Barcelona. La ciudad concentrará buena parte de los grandes conciertos del año, con artistas como U2, Karol G, Oasis, Olivia Rodrigo y Bruno Mars. Algunos tocarán en exclusiva en Barcelona, y para otros la ciudad será la primera parada de su gira. Eso sí, si quieres ir a alguno, prepárate para pelearte con la web el día que salgan a la venta: hacerse con unas entradas para este tipo de conciertos suele ser complicadísimo."
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "stories": [
         {
