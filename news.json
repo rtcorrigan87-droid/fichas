@@ -1,6 +1,128 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "headline": "Feijóo ya tiene fecha: investidura el 12 y 13 de enero",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el acuerdo programático",
+              "en": "policy agreement",
+              "note": "Political jargon. Everyday: *un pacto*, *ponerse de acuerdo en qué hacer*."
+            },
+            {
+              "es": "el gobierno de coalición",
+              "en": "coalition government",
+              "note": "Newsy but common. *Coalición* = two or more parties governing together."
+            },
+            {
+              "es": "estar fijado/a para",
+              "en": "to be scheduled for",
+              "note": "Formal. Everyday: *es el día…*, *está previsto para*."
+            },
+            {
+              "es": "en juego",
+              "en": "at stake",
+              "note": "Very common: *hay mucho en juego*, *está en juego tu trabajo*."
+            }
+          ],
+          "text": "El debate de investidura de Alberto Núñez Feijóo ya tiene fecha: será el 12 y el 13 de enero. Mientras tanto, PP y Vox siguen negociando un acuerdo programático, y lo que está en juego es si habrá o no un gobierno de coalición entre los dos partidos. Y 2027 viene cargado de política: además de la investidura, habrá elecciones municipales y autonómicas, y el PSOE tendrá que elegir a su nuevo líder después de la salida de Pedro Sánchez. Va a ser un año movidito."
+        },
+        {
+          "headline": "La inflación baja al 4 %, pero sigue alta",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "el IPC",
+              "en": "CPI (consumer price index)",
+              "note": "Newsy but everywhere. People say *el IPC* when they talk about inflation and pay rises."
+            },
+            {
+              "es": "interanual",
+              "en": "year-on-year",
+              "note": "Pure economic jargon. Everyday: *respecto al año pasado*."
+            },
+            {
+              "es": "moderarse",
+              "en": "to ease, slow down",
+              "note": "Newsy. Everyday: *bajar un poco*, *frenar*."
+            },
+            {
+              "es": "la décima",
+              "en": "tenth of a percentage point",
+              "note": "Newsy: *nueve décimas menos*. Also *tener décimas* = to have a slight fever."
+            },
+            {
+              "es": "notar en el bolsillo",
+              "en": "to feel it in your wallet",
+              "note": "Very common and useful: *la subida se nota en el bolsillo*."
+            }
+          ],
+          "text": "Hoy el INE publica el dato adelantado del IPC de diciembre, y todo el mundo estará pendiente. El mes pasado la inflación se moderó hasta el 4 % interanual, nueve décimas menos que en octubre. Es una buena noticia, pero un 4 % sigue siendo alto, y mucha gente lo nota en el bolsillo cada vez que va al súper o llena el depósito. El nuevo Gobierno de Feijóo llegará con este tema encima de la mesa."
+        },
+        {
+          "headline": "¿Uvas con pepitas o sin ellas? El eterno debate de Nochevieja",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "la pepita",
+              "en": "pip, seed (in fruit)",
+              "note": "Very common: *uvas sin pepitas*. Also *pepita de oro* (gold nugget)."
+            },
+            {
+              "es": "las campanadas",
+              "en": "the midnight chimes on New Year's Eve",
+              "note": "Very common: *tomar las uvas con las campanadas*."
+            },
+            {
+              "es": "atragantarse",
+              "en": "to choke (on food)",
+              "note": "Very common and useful, also figurative: *se me ha atragantado este libro*."
+            },
+            {
+              "es": "listo para llevar",
+              "en": "ready to go, takeaway",
+              "note": "Common in shops. Here, ready-made packs of 12 grapes."
+            }
+          ],
+          "text": "Como cada año, vuelve el gran debate de Nochevieja: ¿uvas con pepitas o sin pepitas? Según los productores, hay demanda para las dos, y también crece la venta de formatos listos para llevar, es decir, las clásicas latitas o paquetes con las doce uvas ya preparadas. Lo que está claro es que, con o sin pepitas, el reto es seguir el ritmo de las campanadas sin atragantarse. ¿Tú de qué equipo eres?"
+        },
+        {
+          "headline": "Jabugo, primera Capital Española del Jamón 2027",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026/",
+          "vocab": [
+            {
+              "es": "nombrar",
+              "en": "to name, appoint",
+              "note": "Common: *la han nombrado directora*. Noun: *el nombramiento*."
+            },
+            {
+              "es": "la quesería",
+              "en": "cheese dairy, cheese shop",
+              "note": "Common. Idiazábal is a Basque sheep's cheese."
+            },
+            {
+              "es": "de toda la vida",
+              "en": "traditional, the old-fashioned way",
+              "note": "Very common and useful: *un bar de toda la vida*, *la receta de toda la vida*."
+            },
+            {
+              "es": "presumir de",
+              "en": "to show off, boast about",
+              "note": "Very common: *presume de coche*, *Jabugo puede presumir de jamón*."
+            }
+          ],
+          "text": "Jabugo, el pueblo de Huelva famoso en toda España por su jamón ibérico, ha sido nombrado la primera Capital Española del Jamón para 2027. Y no es el único producto que se celebra hoy: en Ordizia, en Gipuzkoa, se reconoce a las queserías premiadas de queso Idiazábal. Y es que estas fechas son perfectas para darse un homenaje con productos de toda la vida."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "stories": [
         {
