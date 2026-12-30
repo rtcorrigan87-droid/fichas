@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27b",
- "updated": "2026-12-27",
+ "version": "2026-12-30a",
+ "updated": "2026-12-30",
  "decks": [
   {
    "id": "fight-club",
@@ -13842,6 +13842,171 @@
     [
      "Duqui se ha salido con la suya y duerme en el sofá.",
      "Duqui got his way and sleeps on the couch."
+    ]
+   ]
+  },
+  {
+   "n": 252,
+   "id": "m252-pegado-a",
+   "front": "pegado/a (a algo)",
+   "back": "stuck, glued, attached (to something); right up against",
+   "example": "Tengo un pósit pegado a la pantalla para no olvidarme de la reunión.",
+   "exampleEn": "I've got a post-it stuck to the screen so I don't forget the meeting.",
+   "practice": "Hay un chicle pegado debajo de la mesa, qué asco.",
+   "practiceEn": "There's a piece of gum stuck under the table, gross.",
+   "notes": "**Very common, everyday, neutral in Spain.** The default word for anything stuck or glued on. Use *estar*: *está pegado a la nevera*. Agrees in gender and number: *pegado, pegada, pegados, pegadas*. **Takes *a*:** *pegado a la pared*, *pegado al cristal*. **Also means right up close:** *el sofá está pegado a la pared*, *vivimos pegados* (we live right next door), *ir pegado al coche de delante* (to tailgate), *estar pegado al móvil* (glued to your phone). **Colloquial Spain sense:** *estar pegado en algo* = to be clueless at something: *estoy pegadísimo en mates*. **Related forms:** *pegar* (to stick, glue; also to hit; and to go well together: *esa camisa no pega con esos pantalones*), *pegarse* (to stick; to catch an illness or habit: *se me ha pegado el catarro*, *se me ha pegado la canción*), *pegajoso* (sticky), *pegadizo* (catchy), *la pegatina* (sticker), *el pegamento* (glue), *despegar* (to unstick; to take off, see *el despegue* #102). **Other ways to say attached:** *sujeto a* (held in place with screws or straps: *la tele está sujeta a la pared*), *enganchado a* (#177, hooked on), *unido a* (joined to), *adjunto* (only for files: *te mando el archivo adjunto*). **Opposite:** *despegado*, *suelto* (loose).",
+   "exAlts": [
+    [
+     "Se me ha quedado el chicle pegado al zapato.",
+     "I've got gum stuck to my shoe."
+    ],
+    [
+     "La foto está pegada a la nevera con un imán.",
+     "The photo is stuck to the fridge with a magnet."
+    ],
+    [
+     "El arroz se ha quedado pegado a la sartén.",
+     "The rice got stuck to the pan."
+    ],
+    [
+     "Pon la mesa pegada a la ventana, que hay más luz.",
+     "Put the table right up against the window, there's more light."
+    ],
+    [
+     "Mi hermano se pasa el día pegado al móvil.",
+     "My brother spends all day glued to his phone."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Duqui duerme pegado a la puerta esperando a que volvamos.",
+     "Duqui sleeps right up against the door waiting for us to come back."
+    ],
+    [
+     "La etiqueta está tan pegada que no hay manera de quitarla.",
+     "The label is stuck on so hard there's no way to get it off."
+    ],
+    [
+     "El coche de atrás iba pegado a nosotros toda la autopista.",
+     "The car behind was tailgating us the whole way down the highway."
+    ],
+    [
+     "Tenía la camiseta pegada a la espalda del sudor.",
+     "My T-shirt was stuck to my back with sweat."
+    ],
+    [
+     "Nuestro piso está pegado al de mis suegros, así que los vemos a diario.",
+     "Our apartment is right next to my in-laws', so we see them every day."
+    ]
+   ]
+  },
+  {
+   "n": 253,
+   "id": "m253-tenerle-mucho-carino-a",
+   "front": "tenerle mucho cariño a (alguien/algo)",
+   "back": "to be very fond of, to be (emotionally) attached to (someone or something)",
+   "example": "Le tengo mucho cariño a esta chaqueta, me la regaló mi abuela.",
+   "exampleEn": "I'm really attached to this jacket, my grandma gave it to me.",
+   "practice": "Cristina le tiene mucho cariño a su profesora del colegio.",
+   "practiceEn": "Cristina is very fond of her old school teacher.",
+   "notes": "**Very common, everyday, warm and neutral in Spain.** The best everyday way to say you're attached to someone or something. **Grammar:** the person you're fond of gets *a* and usually the pronoun *le/les* too (doubled, like *gustar*-style sentences): *le tengo cariño a mi tío*, *les tengo mucho cariño a mis vecinos*. Short form: *le tengo mucho cariño* (I'm very fond of him/her/it). Not *cariño de*. **To grow fond / get attached:** *cogerle cariño a* (very common in Spain: *le he cogido cariño al barrio*) or *encariñarse con* (#254). **Related forms:** *el cariño* (affection; also *cariño* = honey, darling), *cariñoso/a* (affectionate: *es muy cariñosa*), *con cariño* (with love, as a sign-off), *hacer cariñitos* (to cuddle, pet; colloquial). **Similar:** *querer mucho a alguien* (to love someone a lot), *estar muy unido/a a alguien* (to be close to someone: *está muy unida a su madre*). **Bookish:** *tener apego a* / *el apego* sounds like psychology talk; in conversation use *tenerle cariño a*. **Opposite:** *tenerle manía a alguien* (to have it in for someone, colloquial), *no tragar a alguien* (can't stand someone).",
+   "exAlts": [
+    [
+     "Le tengo mucho cariño a este coche, aunque esté hecho polvo.",
+     "I'm really attached to this car, even though it's falling apart."
+    ],
+    [
+     "Los niños le tienen mucho cariño a su canguro.",
+     "The kids are very fond of their babysitter."
+    ],
+    [
+     "Le tengo mucho cariño a ese bar, allí conocí a mis mejores amigos.",
+     "I'm really fond of that bar, that's where I met my best friends."
+    ],
+    [
+     "Se nota que le tienes mucho cariño a tu perro.",
+     "You can tell you're really attached to your dog."
+    ],
+    [
+     "No lo tiro porque le tengo mucho cariño.",
+     "I won't throw it out because I'm really attached to it."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Le tengo mucho cariño a Duqui, es parte de la familia.",
+     "I'm really attached to Duqui, he's part of the family."
+    ],
+    [
+     "Mi madre le tiene mucho cariño a esa taza, no la rompas.",
+     "My mom is really attached to that mug, don't break it."
+    ],
+    [
+     "Les tengo mucho cariño a mis compañeros del primer trabajo.",
+     "I'm very fond of my coworkers from my first job."
+    ],
+    [
+     "Aunque es un piso pequeño, le tenemos mucho cariño.",
+     "Even though it's a small apartment, we're really attached to it."
+    ],
+    [
+     "Mi abuelo le tenía mucho cariño a su huerto.",
+     "My grandpa was really attached to his vegetable garden."
+    ]
+   ]
+  },
+  {
+   "n": 254,
+   "id": "m254-encarinarse-con",
+   "front": "encariñarse con (alguien/algo)",
+   "back": "to get attached to, to grow fond of (someone or something)",
+   "example": "Me he encariñado con el perro de los vecinos y ahora lo echo de menos.",
+   "exampleEn": "I've gotten attached to the neighbors' dog and now I miss him.",
+   "practice": "No te encariñes con el gatito, que solo lo cuidamos esta semana.",
+   "practiceEn": "Don't get attached to the kitten, we're only looking after it this week.",
+   "notes": "**Very common, everyday, neutral in Spain.** The normal verb for getting attached. It's about the process (growing fond); for the state, use *tenerle cariño a* (#253) or *estar encariñado/a con*. **Always reflexive:** *me encariño, te encariñas, se encariña...*; past *me encariñé*, *me he encariñado*. Regular *-ar* verb, but watch the *ñ*. **Takes *con*:** *encariñarse con alguien*. Trap: *enamorarse* takes *de* (*me enamoré de ella*), *encariñarse* takes *con*. **Common phrases:** *no te encariñes* (don't get attached), *es fácil encariñarse* (it's easy to get attached), *se encariñó con el niño desde el primer día*. **Very common alternative:** *cogerle cariño a* (*le he cogido cariño*), a bit more colloquial and just as frequent. **Related:** *el cariño* (affection), *cariñoso/a* (affectionate). **Other ways:** *estar muy unido/a a* (to be close to), *estar enganchado/a a alguien* (#177, hung up on someone, not healthy). **Bookish:** *apegarse a* / *el apego* sounds like a psychology book; skip it in conversation.",
+   "exAlts": [
+    [
+     "Los niños se encariñaron con la profesora en una semana.",
+     "The kids got attached to the teacher within a week."
+    ],
+    [
+     "Es fácil encariñarse con una ciudad como esta.",
+     "It's easy to grow fond of a city like this."
+    ],
+    [
+     "Al final me encariñé con ese sofá tan feo.",
+     "In the end I grew fond of that ugly couch."
+    ],
+    [
+     "Mi madre se ha encariñado con mi novia más que conmigo.",
+     "My mom has gotten more attached to my girlfriend than to me."
+    ],
+    [
+     "No quiero encariñarme con nadie del equipo, que me voy en junio.",
+     "I don't want to get attached to anyone on the team, I'm leaving in June."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina se encariñó con Duqui el primer día que lo vio.",
+     "Cristina got attached to Duqui the first day she saw him."
+    ],
+    [
+     "Cuando acoges perros, intentas no encariñarte demasiado.",
+     "When you foster dogs, you try not to get too attached."
+    ],
+    [
+     "Nos hemos encariñado con el barrio y ya no queremos mudarnos.",
+     "We've grown fond of the neighborhood and don't want to move anymore."
+    ],
+    [
+     "El abuelo se encariñó con la enfermera que lo cuidaba.",
+     "Grandpa got attached to the nurse who looked after him."
+    ],
+    [
+     "Llevo un mes con esta planta y ya me he encariñado con ella.",
+     "I've had this plant for a month and I've already gotten attached to it."
     ]
    ]
   }
