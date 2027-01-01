@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "headline": "Desde hoy, la jubilación completa llega a los 67 años",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027/",
+          "vocab": [
+            {
+              "es": "la jubilación / jubilarse",
+              "en": "retirement / to retire",
+              "note": "Very common and essential. *Jubilado/a* = retired person, pensioner."
+            },
+            {
+              "es": "cotizar",
+              "en": "to pay social security contributions",
+              "note": "Very common in Spain: *llevo 20 años cotizados*. No everyday alternative."
+            },
+            {
+              "es": "la penalización",
+              "en": "penalty, reduction",
+              "note": "Formal. Everyday: *que te quiten dinero*, *cobrar menos*."
+            },
+            {
+              "es": "entrar en vigor",
+              "en": "to come into force",
+              "note": "Legal/newsy. Everyday: *empezar a aplicarse*, *desde hoy vale*."
+            }
+          ],
+          "text": "Con el año nuevo entra en vigor un cambio importante para quien está pensando en jubilarse: desde el 1 de enero, para cobrar la pensión completa, el 100 %, hay que tener 67 años. Eso sí, todavía se puede jubilar a los 65 sin penalización si has cotizado al menos 38 años y seis meses. Es decir, la edad depende mucho de cuántos años hayas trabajado con contrato. Si tienes familiares cerca de la jubilación, es buen momento para que revisen su vida laboral y hagan números."
+        },
+        {
+          "headline": "Cuarto año seguido con los mismos Presupuestos: un récord en democracia",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027/",
+          "vocab": [
+            {
+              "es": "los Presupuestos Generales del Estado",
+              "en": "the national budget",
+              "note": "Newsy but constant. People just say *los Presupuestos*."
+            },
+            {
+              "es": "prorrogar / la prórroga",
+              "en": "to extend / extension",
+              "note": "Newsy. *Prórroga* is also extra time in football."
+            },
+            {
+              "es": "inédito/a",
+              "en": "unprecedented",
+              "note": "Newsy. Everyday: *nunca visto*, *que no había pasado nunca*."
+            },
+            {
+              "es": "las cuentas",
+              "en": "the accounts, the budget",
+              "note": "Common: *las cuentas públicas*, and at home *hacer cuentas*, *no me salen las cuentas*."
+            }
+          ],
+          "text": "España empieza 2027 con unos Presupuestos Generales del Estado que son, en realidad, los de 2023. Se prorrogan por cuarta vez consecutiva, algo inédito en la democracia española. El nuevo Ejecutivo de Feijóo promete presentar unos Presupuestos propios para la primavera. Será una de sus primeras pruebas: sin Presupuestos nuevos, es difícil poner en marcha muchas políticas."
+        },
+        {
+          "headline": "Cuánto cuesta la cesta de la compra según dónde vivas",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027/",
+          "vocab": [
+            {
+              "es": "la cesta de la compra",
+              "en": "basket of groceries, cost of shopping",
+              "note": "Very common in news and conversation: *la cesta de la compra está por las nubes*."
+            },
+            {
+              "es": "el marisco",
+              "en": "seafood, shellfish",
+              "note": "Very common, especially at Christmas. *Mariscada* = seafood feast."
+            },
+            {
+              "es": "el cerdo",
+              "en": "pork; pig",
+              "note": "Very common. On menus also *cerdo ibérico*, *presa*, *secreto*."
+            },
+            {
+              "es": "estar por las nubes",
+              "en": "to be sky-high (prices)",
+              "note": "Very colloquial and useful: *los pisos están por las nubes*."
+            }
+          ],
+          "text": "La subida de precios no ha sido igual en toda España. Según EFE, el coste de la cesta de la compra cambia mucho de una comunidad a otra. Por ejemplo, en 2026 el marisco fue lo que más subió en Galicia, mientras que en Melilla fue la carne de cerdo. Así que, según dónde hagas la compra, lo que está por las nubes puede ser una cosa u otra."
+        },
+        {
+          "headline": "Llega *Perfectos conocidos*, la continuación nueve años después",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027/",
+          "vocab": [
+            {
+              "es": "el spin-off / la continuación",
+              "en": "spin-off / sequel",
+              "note": "*Secuela* and *continuación* are common. *Spin-off* is used as in English."
+            },
+            {
+              "es": "estrenar / el estreno",
+              "en": "to release / premiere",
+              "note": "Very common: *¿cuándo se estrena?*, *el estreno es el viernes*."
+            },
+            {
+              "es": "la erupción (de un volcán)",
+              "en": "(volcanic) eruption",
+              "note": "Common since La Palma in 2021."
+            },
+            {
+              "es": "salir a la luz",
+              "en": "to come out, be revealed",
+              "note": "Very common: *al final todo sale a la luz*."
+            }
+          ],
+          "text": "Nueve años después de *Perfectos desconocidos*, llega a los cines *Perfectos conocidos*, una especie de spin-off de aquella película. Esta vez los secretos salen a la luz durante la erupción de un volcán, y la historia ya no gira alrededor de un grupo de amigos, sino de una familia. Si te gustó la primera, esta puede ser un buen plan para el primer fin de semana del año, sobre todo con la borrasca Eric trayendo lluvia al norte."
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "stories": [
         {
