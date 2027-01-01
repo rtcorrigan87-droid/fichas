@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30a",
- "updated": "2026-12-30",
+ "version": "2027-01-01a",
+ "updated": "2027-01-01",
  "decks": [
   {
    "id": "fight-club",
@@ -14007,6 +14007,116 @@
     [
      "Llevo un mes con esta planta y ya me he encariñado con ella.",
      "I've had this plant for a month and I've already gotten attached to it."
+    ]
+   ]
+  },
+  {
+   "n": 255,
+   "id": "m255-a-salto-de-mata",
+   "front": "a salto de mata",
+   "back": "(living) from hand to mouth, day to day with no stability; (doing something) haphazardly, on the fly",
+   "example": "Después de perder el trabajo estuvo dos años viviendo a salto de mata.",
+   "exampleEn": "After losing his job he spent two years living from hand to mouth.",
+   "practice": "Organizamos la boda a salto de mata y, aun así, salió genial.",
+   "practiceEn": "We organized the wedding on the fly and it still turned out great.",
+   "notes": "**Fairly common, colloquial idiom, understood by everyone in Spain.** Not archaic or bookish, but it's a set phrase you hear mostly in two combos: **1) *vivir a salto de mata*** = to live hand to mouth, scraping by, with no fixed job, home or plan: *lleva años viviendo a salto de mata*. **2) *hacer algo a salto de mata*** = to do something haphazardly, improvising as you go, with no planning: *estudió a salto de mata*, *vamos a salto de mata*. **Image:** a hare darting out of a bush (*la mata*) whenever it's startled, so always reacting, never planning. **Fixed form:** always *a salto de mata*, never *al salto* or *a saltos*. **More everyday alternatives:** for money, *vivir al día* (very common, a bit softer: spending what you earn) or *ir tirando* (#196, getting by); for improvising, *sobre la marcha* (very common: *lo decidimos sobre la marcha*), *improvisando*, *a lo loco* (colloquial, recklessly), *de cualquier manera* (sloppily). **Related:** *la mata* (bush, shrub; also *una mata de pelo* = a mop of hair), *el matorral* (scrub, thicket). **Opposite:** *con tiempo* (well in advance), *bien planificado*, *tener estabilidad*.",
+   "exAlts": [
+    [
+     "Con contratos de un mes, mucha gente joven vive a salto de mata.",
+     "With one-month contracts, lots of young people live day to day."
+    ],
+    [
+     "No me gusta viajar a salto de mata, prefiero tener los hoteles reservados.",
+     "I don't like traveling on the fly, I'd rather have the hotels booked."
+    ],
+    [
+     "El proyecto se hizo a salto de mata y se nota.",
+     "The project was thrown together haphazardly and it shows."
+    ],
+    [
+     "Mis padres vivieron a salto de mata cuando llegaron a Madrid.",
+     "My parents lived hand to mouth when they first got to Madrid."
+    ],
+    [
+     "Siempre estudiaba a salto de mata, la noche antes del examen.",
+     "He always studied last-minute, the night before the exam."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Me cansé de vivir a salto de mata y busqué un trabajo fijo.",
+     "I got tired of living hand to mouth and looked for a steady job."
+    ],
+    [
+     "Esta empresa funciona a salto de mata, nadie planifica nada.",
+     "This company runs on the fly, nobody plans anything."
+    ],
+    [
+     "De joven viví a salto de mata entre Londres y Berlín.",
+     "When I was young I lived day to day between London and Berlin."
+    ],
+    [
+     "Preparamos la mudanza a salto de mata porque nos avisaron con una semana.",
+     "We packed up for the move in a rush because they only gave us a week's notice."
+    ],
+    [
+     "No quiero que mis hijos crezcan a salto de mata, quiero darles estabilidad.",
+     "I don't want my kids growing up with no stability, I want to give them a steady life."
+    ]
+   ]
+  },
+  {
+   "n": 256,
+   "id": "m256-en-una-esquina",
+   "front": "en una esquina",
+   "back": "on a corner (street, table, outside corner); in a corner",
+   "example": "Quedamos en la esquina de Alcalá con Goya, al lado del banco.",
+   "exampleEn": "Let's meet on the corner of Alcalá and Goya, next to the bank.",
+   "practice": "Me di con la esquina de la mesa y ahora tengo un moratón enorme.",
+   "practiceEn": "I banged into the corner of the table and now I've got a huge bruise.",
+   "notes": "**Very common, everyday, neutral in Spain.** *Feminine:* *la esquina*. **Esquina vs rincón (the key thing):** *la esquina* is the outside corner, the edge that sticks out (street corner, corner of a table, a building, a page). *El rincón* is the inside corner, where two walls meet (*la lámpara está en un rincón del salón*). In casual speech people do say *en una esquina de la habitación*, but *rincón* is the more precise word there. Also: *un rincón* = a nook, a little spot (*un rincón con encanto*). **Prepositions:** *en la esquina* (on the corner), *en la esquina de X con Y* (on the corner of X and Y), *el bar de la esquina* (the corner bar). **Common expressions:** *a la vuelta de la esquina* (just around the corner, also in time: *la Navidad está a la vuelta de la esquina*), *doblar la esquina* (to turn the corner), *hacer esquina* (to be on a corner: *el edificio que hace esquina*), *dar esquinazo a alguien* (colloquial: to give someone the slip, to ditch them), *el saque de esquina* (corner kick; in chat people just say *córner*). **Related forms:** *esquinado/a* (angled; also prickly, hard to deal with, said of a person), *arrinconar* (to corner someone, to push aside), *la rinconera* (corner cabinet or corner sofa). **False friend check:** *el córner* is only football.",
+   "exAlts": [
+    [
+     "Hay una farmacia en la esquina, justo enfrente del metro.",
+     "There's a pharmacy on the corner, right across from the subway."
+    ],
+    [
+     "El perro se quedó sentado en una esquina, esperándome.",
+     "The dog stayed sitting on a corner, waiting for me."
+    ],
+    [
+     "Dobla la esquina y verás el portal a la derecha.",
+     "Turn the corner and you'll see the doorway on the right."
+    ],
+    [
+     "Vivo en el edificio que hace esquina con la plaza.",
+     "I live in the building on the corner of the square."
+    ],
+    [
+     "Escribe tu nombre en la esquina de arriba de la hoja.",
+     "Write your name in the top corner of the page."
+    ]
+   ],
+   "prAlts": [
+    [
+     "Cristina me esperaba fumando en la esquina de su calle.",
+     "Cristina was waiting for me, smoking on the corner of her street."
+    ],
+    [
+     "Las vacaciones están a la vuelta de la esquina.",
+     "The holidays are just around the corner."
+    ],
+    [
+     "Han abierto un bar nuevo en la esquina y siempre está lleno.",
+     "They've opened a new bar on the corner and it's always packed."
+    ],
+    [
+     "Puse el árbol de Navidad en un rincón del salón, no en medio.",
+     "I put the Christmas tree in a corner of the living room, not in the middle."
+    ],
+    [
+     "Le dio esquinazo a su jefe para no tener que quedarse más tarde.",
+     "He gave his boss the slip so he wouldn't have to stay late."
     ]
    ]
   }
